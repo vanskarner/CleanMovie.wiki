@@ -1,7 +1,7 @@
 If you are already familiar with the UML and the class, package, and component diagrams, you can skip to the following topics.
 Here we will take a look at the UML 2.5 standard using the PlantUML tool.
 
-# **CLASS DIAGRAM**
+# **Class Diagram**
 It shows the system classes, their attributes, and the relationships between them to model the static structure of an object-oriented system.
 
 ![BasicRepresentations](https://user-images.githubusercontent.com/39975255/233814038-742faec5-f0d9-437f-9d4d-f1c55514512a.png)
@@ -23,14 +23,14 @@ It shows the system classes, their attributes, and the relationships between the
 
 ![Realization](https://user-images.githubusercontent.com/39975255/233814181-5e78748b-00cb-4e31-a03e-1cfac05ef54b.png)
 
-# **PACKAGE DIAGRAM**
+# **Package Diagram**
 A package diagram is a graphical representation of how a software system is organized. This type of diagram uses packages to group related elements, which helps to understand the structure of the system and how they relate to each other.
 
 The following diagram shows the same relationship seen in a different way:
 
 ![BasicRepresentationDependencies](https://user-images.githubusercontent.com/39975255/233858883-2eaad94a-1179-4e39-a617-b794d833ed34.png)
 
-# **COMPONENT DIAGRAM**
+# **Component Diagram**
 It represents the structure and relationships between the different components of a software system. This diagram shows how components are connected to each other through interfaces and connectors, and is used to visualize the system architecture and show the relationships and communications between components. Additionally, the component diagram can be used in different stages of the software development life cycle to aid in system planning, design, and maintenance.
 
 ![BasicRepresentation](https://user-images.githubusercontent.com/39975255/233859153-322cfd1d-be32-4e5d-b56f-1402ce4002ab.png)
