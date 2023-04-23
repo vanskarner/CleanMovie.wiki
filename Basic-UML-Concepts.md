@@ -24,4 +24,18 @@ It shows the system classes, their attributes, and the relationships between the
 ![Realization](https://user-images.githubusercontent.com/39975255/233814181-5e78748b-00cb-4e31-a03e-1cfac05ef54b.png)
 
 # **PACKAGE DIAGRAM**
+A package diagram is a graphical representation of how a software system is organized. This type of diagram uses packages to group related elements, which helps to understand the structure of the system and how they relate to each other.
+
+The following diagram shows the same relationship seen in a different way:
+
+![BasicRepresentationDependencies](https://user-images.githubusercontent.com/39975255/233858883-2eaad94a-1179-4e39-a617-b794d833ed34.png)
+
 # **COMPONENT DIAGRAM**
+It represents the structure and relationships between the different components of a software system. This diagram shows how components are connected to each other through interfaces and connectors, and is used to visualize the system architecture and show the relationships and communications between components. Additionally, the component diagram can be used in different stages of the software development life cycle to aid in system planning, design, and maintenance.
+
+![BasicRepresentation](https://user-images.githubusercontent.com/39975255/233859153-322cfd1d-be32-4e5d-b56f-1402ce4002ab.png)
+![GeneralDependencies](https://user-images.githubusercontent.com/39975255/233859152-3649f432-b423-41a0-ae5d-d50e3ac1468e.png)
+
+The following diagram shows the same as the previous one but showing interfaces:
+
+![DependenciesShowingInterfaces](https://user-images.githubusercontent.com/39975255/233859193-58bcd70b-fab2-4913-aed7-d80d9565657e.png)
