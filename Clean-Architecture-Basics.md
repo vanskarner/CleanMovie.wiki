@@ -1,0 +1,1 @@
+It is necessary to review the following topics before approaching the concept of clean architecture
