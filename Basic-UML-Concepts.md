@@ -1,7 +1,7 @@
 If you are already familiar with the UML and the class, package, and component diagrams, you can skip to the following topics.
 Here we will take a look at the UML 2.5 standard using the PlantUML tool.
 
-# **Class diagram**
+# **CLASS DIAGRAM**
 It shows the system classes, their attributes, and the relationships between them to model the static structure of an object-oriented system.
 
 ![BasicRepresentations](https://user-images.githubusercontent.com/39975255/233814038-742faec5-f0d9-437f-9d4d-f1c55514512a.png)
@@ -22,3 +22,6 @@ It shows the system classes, their attributes, and the relationships between the
 4. **Realization**: This relationship is used to represent the implementation of an interface by a class or component, and is similar to inheritance, but refers to the implementation of interfaces rather than the class hierarchy. This relationship allows code reuse and the clear definition of contracts in software design.
 
 ![Realization](https://user-images.githubusercontent.com/39975255/233814181-5e78748b-00cb-4e31-a03e-1cfac05ef54b.png)
+
+# **PACKAGE DIAGRAM**
+# **COMPONENT DIAGRAM**
