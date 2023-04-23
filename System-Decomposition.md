@@ -1,4 +1,7 @@
 Any system must be decomposed into:
+
+![SystemDecomposition](https://user-images.githubusercontent.com/39975255/233870283-58628262-777c-4c02-8b10-78ef4dcd41fa.png)
+
 1. **Politics**: Business rules and procedures, represents the value of the system.
 
 	Here are:
