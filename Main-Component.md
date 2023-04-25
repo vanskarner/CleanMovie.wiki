@@ -9,9 +9,9 @@ Here we have the Gradle module dependency and the component diagram of the packa
 Why is this dependency different from the component diagram? If in the end the app Gradle module ends up using software elements from the localData and remoteData modules, as shown in the code:
 
 ```java
-package com.vanskarner.cleanmovie.di; //Aqui Estamos en el modulo app
-import com.vanskarner.localdata.LocalDataModule; // Aquí hay dependencia
-import com.vanskarner.remotedata.RemoteDataModule; // Aquí hay dependencia
+package com.vanskarner.cleanmovie.di; // Here we are in the app module
+import com.vanskarner.localdata.LocalDataModule; // Here is a dependency
+import com.vanskarner.remotedata.RemoteDataModule; // Here is a dependency
 
 @Singleton
 @Component(modules = {
