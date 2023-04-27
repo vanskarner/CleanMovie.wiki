@@ -1,5 +1,3 @@
-<sup>Note: These approaches were adapted according to the project's context.</sup>
-
 When we have to design and apply an architectural style to the project, we can come across these approaches:
 
 # Package by Layer
@@ -23,7 +21,8 @@ We separate the source code based on domain-related characteristics, also known 
 # Ports and Adapters
 We organize the code taking into account that the codebase is only composed of an interior (domain) and an exterior (infrastructure). It is very similar to the package-by-layer approach in its second form, but it uses the concepts of ports and adapters from the [Hexagonal Architecture](https://web.archive.org/web/20060711221010/http://alistair.cockburn.us:80/index.php/Hexagonal_architecture)
 
-![port-adapters3](https://user-images.githubusercontent.com/39975255/234708452-c15b68e0-e7c6-4456-bbb6-0c2c2e343e2e.png)
+![port-adapters3](https://user-images.githubusercontent.com/39975255/234996771-e55e2d33-c841-48d1-9678-72f838c4afc9.png)
+
 
 # Package by Component
 This approach consists of separating the code based on its accessibility and grouping all responsibilities related to a component in a single Java package. We separate the business logic and persistence code into a single component, while maintaining separation of concerns within the component. 
@@ -60,6 +59,6 @@ If we compare all the approaches seen, we arrive at this:
 | Package by Layer | Package by Feature | Port and Adapters | Package by Component |
 | ------------- | ------------- | ------------- | ------------- | 
 |:white_check_mark: It is good for applications that are small or in their early stages.|:white_check_mark: Directly exposes the purpose of the business domain.|:white_check_mark: Simplicity in the organization.|:white_check_mark: This is a hybrid approach of all the above, minimizing their shortcomings.|
-|:x: Difficult to scale: If the software grows in scale and complexity, it will have to be modularized much more.|:white_check_mark: Ease of locating code related to a domain.|:x: The infrastructure code could bypass the domain and call another part of the application code.|:white_check_mark: When you need to use some kind of service, there is only one possible destination.|
+|:x: Difficult to scale.|:white_check_mark: Ease of locating code related to a domain.|:x: The infrastructure code could bypass the domain and call another part of the application code.|:white_check_mark: When you need to use some kind of service, there is only one possible destination.|
 |:x: Does not reveal the main purpose of the system.|❌ It is possible to cheat and skip levels.||:white_check_mark: It is similar to what could end up towards a Service-Oriented Architecture.|
 |:x: It's easy to introduce undesirable dependencies.||||
