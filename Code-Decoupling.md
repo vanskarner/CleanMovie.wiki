@@ -60,5 +60,5 @@ If we compare all the approaches seen, we arrive at this:
 | ------------- | ------------- | ------------- | ------------- | 
 |:white_check_mark: It is good for applications that are small or in their early stages.|:white_check_mark: Directly exposes the purpose of the business domain.|:white_check_mark: Simplicity in the organization.|:white_check_mark: This is a hybrid approach of all the above, minimizing their shortcomings.|
 |:x: Difficult to scale.|:white_check_mark: Ease of locating code related to a domain.|:x: The infrastructure code could bypass the domain and call another part of the application code.|:white_check_mark: When you need to use some kind of service, there is only one possible destination.|
-|:x: Does not reveal the main purpose of the system.|❌ It is possible to cheat and skip levels.||:white_check_mark: It is similar to what could end up towards a Service-Oriented Architecture.|
+|:x: Does not reveal the main purpose of the system.|❌ It is possible to cheat and skip levels.|||
 |:x: It's easy to introduce undesirable dependencies.||||
