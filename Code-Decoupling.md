@@ -9,7 +9,7 @@ We can find two ways in this approach:
 1. Paquete by Layer - Strict: Layers depend only on the adjacent lower layer. Dependency arrows should always point downwards.
 1. Paquete by Layer: In this way, layers depend on high-level policies. The project uses this approach in its branch: [package_per_layer](https://github.com/vanskarner/CleanMovie/tree/package_per_layer)
 
-You may disagree with these ways, but let's not forget the central idea of this approach: _"Separating the code from a technical perspective,"_ which is precisely what we see in each image and how it is divided.
+The central idea of this approach is: _"To separate the code from a technical perspective,"_ and that is precisely what is visualized in each diagram.
 
 | Package Per Layer - Strict | Package Per Layer |
 | ------------- | ------------- | 
@@ -26,7 +26,9 @@ We organize the code taking into account that the codebase is only composed of a
 ![port-adapters3](https://user-images.githubusercontent.com/39975255/234708452-c15b68e0-e7c6-4456-bbb6-0c2c2e343e2e.png)
 
 # Package by Component
-This approach consists of separating the code based on its accessibility and grouping all responsibilities related to a component in a single Java package. This approach involves separating business logic and persistence code into a single component, while maintaining separation of concerns within the component. This way, the user interface is kept separate from the overall components, making it easier to manage and maintain the code.
+This approach consists of separating the code based on its accessibility and grouping all responsibilities related to a component in a single Java package. We separate the business logic and persistence code into a single component, while maintaining separation of concerns within the component. 
+
+The code related to the user interface is kept separate from the general components, which facilitates code management and maintenance.
 
 ![package-per-component3](https://user-images.githubusercontent.com/39975255/234708582-55110224-dbe3-45c4-a210-61c3397edf68.png)
 
@@ -45,15 +47,19 @@ If you mark all classes as public types, the approach you use to organize the co
 |![withoutEncapsulation](https://user-images.githubusercontent.com/39975255/234713740-545b7c6f-bdd2-427b-8a77-5e5a6d47732e.png)|![WithEncapsulation](https://user-images.githubusercontent.com/39975255/234709960-034ee398-60ac-4d29-9088-4c9bbbf2845a.png)|
 
 ## The discipline is not enough
-To comply with these approaches and ensure that only the necessary parts of the code are visible, we need more than just "discipline" to meet the intended architectural style.
+To meet these approaches and ensure that only certain parts of the code are accessible from others, we need more than just _"discipline"_ to realize this architectural principle. There needs to be a way to specify, for example, that presenters should not be able to directly access repositories. To achieve this, we have the following options:
 
-Si bien se puede recurrir a herramientas de análisis estático posteriores a la compilación para garantizar esta encapsulación (NDepend, Structure101, Checkstyle, y otros), se recomienda siempre apoyarse en el compilador de ser posible.
+* Using static analysis tools ([NDepend](https://www.ndepend.com/), [Structure101](https://structure101.com/), [Checkstyle](https://checkstyle.sourceforge.io/), and others). (Not convenient)
+* Using the compiler. (Preferable)
+
+It is always recommended to rely on the compiler whenever possible to comply with these architectural principles.
 
 # Comparison
 If we compare all the approaches seen, we arrive at this:
 
 | Package by Layer | Package by Feature | Port and Adapters | Package by Component |
 | ------------- | ------------- | ------------- | ------------- | 
-|:x: Difficult to scale: If the software grows in scale and complexity, it will have to be modularized much more. | ❌ It is possible to cheat and skip levels: the presenter could call the repository |:x: There are real-world performance, complexity, and maintenance issues associated with decomposing in this way |:white_check_mark: This is a hybrid approach of all the above, minimizing their shortcomings. |
-|:x: Does not reveal the main purpose of the system |||:white_check_mark: When you need to use some kind of service, there is only one possible destination.|
-|:x: It's easy to introduce undesirable dependencies. |||:white_check_mark: It is similar to what could end up towards a Service-Oriented Architecture.|
+|:white_check_mark: It is good for applications that are small or in their early stages.|:white_check_mark: Directly exposes the purpose of the business domain.|:white_check_mark: Simplicity in the organization.|:white_check_mark: This is a hybrid approach of all the above, minimizing their shortcomings.|
+|:x: Difficult to scale: If the software grows in scale and complexity, it will have to be modularized much more.|:white_check_mark: Ease of locating code related to a domain.|:x: The infrastructure code could bypass the domain and call another part of the application code.|:white_check_mark: When you need to use some kind of service, there is only one possible destination.|
+|:x: Does not reveal the main purpose of the system.|❌ It is possible to cheat and skip levels.||:white_check_mark: It is similar to what could end up towards a Service-Oriented Architecture.|
+|:x: It's easy to introduce undesirable dependencies.||||
