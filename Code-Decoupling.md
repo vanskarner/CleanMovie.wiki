@@ -33,9 +33,9 @@ This approach consists of separating the code based on its accessibility and gro
 The project has an attempt of this approach in its main branch: [package_per_component](https://github.com/vanskarner/CleanMovie/tree/package_per_component)
 
 ### Observation
-Although the essence of this approach consists in: "Grouping business logic and persistence code into a single component", I personally believe it is more appropriate to say: "Grouping all related responsibilities into a single component, keeping out anything related to the user interface or delivery mechanisms." I mention this because there may be other concepts besides persistence code that could be contained in that coarse-grained component.
+Although the essence of this approach consists in: _"Grouping business logic and persistence code into a single component"_, I personally believe it is more appropriate to say: _"Grouping all related responsibilities into a single component, keeping out anything related to the user interface or delivery mechanisms."_ I mention this because there may be other concepts besides persistence code that could be contained in that coarse-grained component.
 
-### Encapsulation
+# Encapsulation
 If you have noticed in the previous diagrams, there are classes that have a gray color. This is to highlight that they should not be visible to other packages and thus keep details hidden or only show what is necessary.
 
 If you mark all classes as public types, the approach you use to organize the code will be useless. They will only be mechanisms for organization instead of encapsulation.
@@ -44,7 +44,12 @@ If you mark all classes as public types, the approach you use to organize the co
 | ------------- | ------------- | 
 |![withoutEncapsulation](https://user-images.githubusercontent.com/39975255/234713740-545b7c6f-bdd2-427b-8a77-5e5a6d47732e.png)|![WithEncapsulation](https://user-images.githubusercontent.com/39975255/234709960-034ee398-60ac-4d29-9088-4c9bbbf2845a.png)|
 
-### Comparison
+## The discipline is not enough
+To comply with these approaches and ensure that only the necessary parts of the code are visible, we need more than just "discipline" to meet the intended architectural style.
+
+Si bien se puede recurrir a herramientas de análisis estático posteriores a la compilación para garantizar esta encapsulación (NDepend, Structure101, Checkstyle, y otros), se recomienda siempre apoyarse en el compilador de ser posible.
+
+# Comparison
 If we compare all the approaches seen, we arrive at this:
 
 | Package by Layer | Package by Feature | Port and Adapters | Package by Component |
