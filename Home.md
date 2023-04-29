@@ -1,1 +1,2 @@
-HIDDENCAT Welcome to the CleanMovie wiki!
+Welcome to the CleanMovie wiki!
+Documentation in process...
