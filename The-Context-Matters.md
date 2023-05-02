@@ -24,14 +24,14 @@ Reality implies that, apart from the service, some classes and interfaces necess
 
 In the package diagram we can see that the MovieLocalRepository interface is visible, and not only that, if we delve deeper into the code of the movie package we will see that there are more elements within the movie component that should not be visible as shown in the image on the right.
 
-The Dagger modules, scopes, qualifiers, and other configuration elements are exceptions because they belong to the [main component](https://github.com/vanskarner/CleanMovie/wiki/Main-Component).
+The dagger modules, scopes, qualifiers, and other configuration elements are exceptions because they belong to the [Main Component](https://github.com/vanskarner/CleanMovie/wiki/Main-Component).
 
 ## The problem is not Java
 The quick answer could be: "Java is the problem because it does not offer more ways to hide elements within the module, unlike Kotlin which offers the 'internal' keyword to specify that a member is visible within the module where it is defined but not outside of it."
 
 The previous statement is not entirely true, although encapsulation in Java 8 (the language used by all modules in the project) has limitations, we could opt for [Java 9 and its module system](https://www.oracle.com/corporate/features/understanding-java-9-modules.html), which guarantees the encapsulation required by the chosen approach. However, the reality is that Android does not support Java 9's module system (at least as of the date of this guide). Understanding the context involves being aware of the most suitable options for the specific environment, such as using Kotlin instead of Java.
 
-In addition to that, with Kotlin, we have a better way of handling asynchronous flows without resorting to external libraries (such as RxJava), among other benefits. This does not mean that Java is useless, as it is widely used in enterprise applications with clean architecture. We could say that Java is very useful, but not in this context.
+In addition to that, with Kotlin, we have a better way of handling asynchronous flows without resorting to external libraries (such as RxJava), among other benefits. This does not mean that Java is useless, as it is widely used in enterprise applications with clean architecture. We could say that _Java is very useful, but not in this context_.
 
 ## Pseudosolutions
 If, despite knowing the context, we wanted to continue with our current development and comply with the chosen approach, we could consider:
