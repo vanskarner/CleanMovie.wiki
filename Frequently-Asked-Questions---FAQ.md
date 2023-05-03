@@ -4,4 +4,7 @@ No, Inject al igual que Named, Provider (No confundir con Provides de dagger), Q
 
 Podemos encontrar `javax.inject` en: https://mvnrepository.com/artifact/javax.inject/javax.inject
 
-1. ¿?
+1. ¿Que diferencia hay entre Rxjava y las Coroutines en la arquitectura limpia?
+Rxjava es una librería y las Coroutines son una extensión de kotlin, y en la arquitectura limpia tenemos por característica: "Independiente de Marcos de Trabajo". Esto supone que el uso de Coroutines cumple con esta característica porque es una extensión de kotlin, mientras que Rxjava no lo hace.
+
+Con esto no quiero decir que no uses Rxjava, sino úsalo pero del lado del detalle.
