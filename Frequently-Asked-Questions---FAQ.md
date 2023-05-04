@@ -26,7 +26,7 @@ RxJava es genial, simplifica enormemente el manejo de flujos asíncronos y ahorr
   <img src="https://user-images.githubusercontent.com/39975255/236076417-395ec4df-fa7f-45ac-aa26-a765533c2023.png" alt="Inject-Qualifier" style="display: block; margin: auto;">
 </p>
 
-El uso de estas anotaciones del paquete `javax.inject` no infringe ninguna regla, aunque si considero que seria mas limpio que se ubiquen en módulos de configuración (módulos dagger). 
+El uso de estas anotaciones del paquete `javax.inject` no infringe ninguna regla, aunque si considero que seria _"mas limpio"_ que se ubiquen en módulos de configuración (módulos dagger). 
 
 Por ejemplo de la imagen, si quisiéramos que UpcomingPresenter no tenga conocimiento de las anotaciones, cambiamos de @Binds a @Provides en el modulo UpcomingModule y ponemos sus dependencias así:
 
@@ -51,7 +51,7 @@ public abstract class UpcomingModule {
    //...
 }
 ```
-Y así el presentador quedaría libre de anotaciones(incluyendo inject), esto también se puede aplicar para los demás componentes(casos de uso, implementaciones de repositorios,etc):
+Y así el presentador quedaría libre de anotaciones (se podría hacer lo mismo con los casos de uso, implementaciones repositorios, etc):
 
 ```java
 class UpcomingPresenter implements UpcomingContract.presenter {
@@ -76,6 +76,6 @@ class UpcomingPresenter implements UpcomingContract.presenter {
     }
 }
 ```
-El uso de @Provides permite que el módulo Dagger sea el único que conozca estas anotaciones; sin embargo, la razón por la que se recomienda @Binds es porque genera menos código y es más eficiente que @Provides. Además, se usa para indicarle a Dagger qué implementación debería tener una interfaz, como se detalla aquí.
+El uso de @Provides permite que el módulo Dagger sea el único que conozca estas anotaciones; sin embargo, la razón por la que se recomienda @Binds es porque genera menos código y es más eficiente que @Provides. Además, se usa para indicarle a Dagger qué implementación debería tener una interfaz.
 
-Personalmente me inclino más por @Provides, ya que libera a las clases de conocer estas anotaciones, aunque me gustaría que no tuviera esas desventajas.
+Ambas soluciones son válidas, pero prefiero @Provides porque libera a las clases de conocer estas anotaciones, aunque me gustaría que no tuviera esas desventajas.
