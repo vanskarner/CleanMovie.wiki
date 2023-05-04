@@ -89,3 +89,7 @@ Ambas soluciones son válidas, pero prefiero @Provides porque libera a las clase
 El problema de poner todo el código en un solo modulo(app) es que no podríamos mostrar solo lo necesario entre componentes. Tendríamos escenarios donde el presentador pueda acceder directamente al repositorio y esto sin navegar por el dominio, es decir, podríamos saltarnos niveles.
 
 Aunque es recomendable comenzar un proyecto con un solo módulo, a medida que este evoluciona y crece con la participación de múltiples programadores, se vuelve cada vez más importante la modularización. Por lo tanto, la modularización ayuda a mejorar la escalabilidad, legibilidad, calidad del código, capacidad de mantenimiento y apoya con la separación de preocupaciones. 
+
+¿Una arquitectura utiliza solo un un paradigma de programación?
+
+Absolutamente no. La idea de que todo es un objeto (programación orientada a objetos) es una falacia, en el proyecto a veces necesitamos simples estructuras de datos y en otras partes es mas útil usar la programación funcional. Los lenguajes multiparadigma son un ejemplo de la necesidad de integrar todos estos modelos conceptuales.
