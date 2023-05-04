@@ -79,3 +79,13 @@ class UpcomingPresenter implements UpcomingContract.presenter {
 El uso de @Provides permite que el módulo Dagger sea el único que conozca estas anotaciones; sin embargo, la razón por la que se recomienda @Binds es porque genera menos código y es más eficiente que @Provides. Además, se usa para indicarle a Dagger qué implementación debería tener una interfaz.
 
 Ambas soluciones son válidas, pero prefiero @Provides porque libera a las clases de conocer estas anotaciones, aunque me gustaría que no tuviera esas desventajas.
+
+¿Por qué en el proyecto recurriste a la modularización en vez de solo usar el modulo app y mantener la separación preocupaciones dentro de este único modulo?
+
+|Package by Layer|Package by Component|
+|-|-|
+|![image](https://user-images.githubusercontent.com/39975255/236336171-80ff4298-4dbc-48b3-a704-e13b5a4ed7a4.png)|![image](https://user-images.githubusercontent.com/39975255/236336203-0286a9bd-18b1-4286-b0eb-122e7e4c3a59.png)|
+
+El problema de poner todo el código en un solo modulo(app) es que no podríamos mostrar solo lo necesario entre componentes. Tendríamos escenarios donde el presentador pueda acceder directamente al repositorio y esto sin navegar por el dominio, es decir, podríamos saltarnos niveles.
+
+Aunque es recomendable comenzar un proyecto con un solo módulo, a medida que este evoluciona y crece con la participación de múltiples programadores, se vuelve cada vez más importante la modularización. Por lo tanto, la modularización ayuda a mejorar la escalabilidad, legibilidad, calidad del código, capacidad de mantenimiento y apoya con la separación de preocupaciones. 
