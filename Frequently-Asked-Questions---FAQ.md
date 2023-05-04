@@ -93,3 +93,9 @@ Aunque es recomendable comenzar un proyecto con un solo módulo, a medida que es
 ¿Una arquitectura utiliza solo un un paradigma de programación?
 
 Absolutamente no. La idea de que todo es un objeto (programación orientada a objetos) es una falacia, en el proyecto a veces necesitamos simples estructuras de datos y en otras partes es mas útil usar la programación funcional. Los lenguajes multiparadigma son un ejemplo de la necesidad de integrar todos estos modelos conceptuales.
+
+¿Podemos considerar que los conceptos ligados(SOLID, desacoplamiento de código, etc) a una arquitectura limpia se consideren como sobreingeniería y no justifiquen su beneficio?
+
+WTF!😖, por supuesto que no. Todos los conceptos tratados en la arquitectura limpia apuntan, en general, a reducir el costo de vida útil del sistema y aumentan la productividad del programador o del equipo de desarrollo.
+
+Podemos resumirlo a: "La simplicidad es importante, pero no siempre es la mejor solución a largo plazo".
