@@ -99,3 +99,7 @@ Absolutamente no. La idea de que todo es un objeto (programación orientada a ob
 WTF!😖, por supuesto que no. Todos los conceptos tratados en la arquitectura limpia apuntan, en general, a reducir el costo de vida útil del sistema y aumentan la productividad del programador o del equipo de desarrollo.
 
 Podemos resumirlo a: "La simplicidad es importante, pero no siempre es la mejor solución a largo plazo".
+
+En el contexto de Android, ¿Cómo se interpreta la idea "Apoyarse en el compilador para cumplir con el enfoque elegido"?
+
+En Android, Gradle es la herramienta utilizada para construir proyectos y compilar el código fuente de una aplicación en un archivo APK. Por lo tanto, podemos utilizar Gradle para cumplir con el enfoque elegido, pero también podemos recurrir a las características o capacidades del lenguaje, como el uso de 'internal' en Kotlin para encapsular elementos dentro de un módulo.
