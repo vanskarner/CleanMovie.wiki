@@ -103,3 +103,13 @@ Podemos resumirlo a: "La simplicidad es importante, pero no siempre es la mejor 
 En el contexto de Android, ¿Cómo se interpreta la idea "Apoyarse en el compilador para cumplir con el enfoque elegido"?
 
 En Android, Gradle es la herramienta utilizada para construir proyectos y compilar el código fuente de una aplicación en un archivo APK. Por lo tanto, podemos utilizar Gradle para cumplir con el enfoque elegido, pero también podemos recurrir a las características o capacidades del lenguaje, como el uso de 'internal' en Kotlin para encapsular elementos dentro de un módulo.
+
+¿Que significa que una arquitectura esta acoplada o dependa de un framework?
+
+Por ejemplo, si en los servicios del componente movie establezco que las funciones devuelvan tipos de Rxjava, estaré obligando a los componentes que usen movie a depender de RxJava:
+
+| componentes | código |
+|-|-|
+|![image](https://user-images.githubusercontent.com/39975255/236359079-02c98c0d-f418-4b79-a795-6d51be3c340f.png)|![image](https://user-images.githubusercontent.com/39975255/236359470-90afac26-3888-404d-90e0-581619f1fc3b.png)|
+
+Por otro lado, es perfectamente valido usar librerías o framework del lado del detalle y no representar una dependencia, como por ejemplo en implementaciones.
