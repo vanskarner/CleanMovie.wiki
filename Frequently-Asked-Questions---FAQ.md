@@ -113,3 +113,18 @@ Por ejemplo, si en los servicios del componente movie establezco que las funcion
 |![image](https://user-images.githubusercontent.com/39975255/236359079-02c98c0d-f418-4b79-a795-6d51be3c340f.png)|![image](https://user-images.githubusercontent.com/39975255/236359470-90afac26-3888-404d-90e0-581619f1fc3b.png)|
 
 Por otro lado, es perfectamente valido usar librerías o framework del lado del detalle y no representar una dependencia, como por ejemplo en implementaciones.
+
+¿Cuál es la importancia de las pruebas en el contexto de la arquitectura limpia?¿Las pruebas siguen la regla de dependencia?
+
+Las pruebas permiten garantizar la calidad del software, validar los cambios, mantener la integridad arquitectónica y facilitar la refactorización; además, al igual que otros componentes, las pruebas también siguen la regla de dependencia y su función es respaldar el desarrollo. Las razones sobre la importancia de las pruebas en una arquitectura limpia se pueden resumir en lo siguiente:
+
+* Verificación de la funcionalidad: Las pruebas permiten verificar que el software cumpla con los requisitos funcionales establecidos. A través de pruebas exhaustivas, se pueden detectar y corregir errores en el código antes de que el sistema se implemente en producción.
+
+* Validación de la integridad de los cambios: Las pruebas ayudan a garantizar que los cambios o modificaciones realizados en el software no introduzcan nuevos errores o causen efectos no deseados en otras partes del sistema. Al ejecutar pruebas después de cada cambio, se puede verificar que el sistema siga funcionando correctamente.
+
+* Mantenimiento de la arquitectura limpia: Las pruebas son una herramienta efectiva para garantizar que la arquitectura limpia se mantenga intacta a lo largo del tiempo. Al tener pruebas unitarias, de integración y de aceptación, se pueden identificar problemas de diseño, violaciones de principios y malas prácticas arquitectónicas. Esto ayuda a mantener la modularidad, la escalabilidad y la legibilidad del código a medida que el proyecto evoluciona.
+
+* Documentación viva: Las pruebas actúan como una forma de documentación viva del sistema. Proporcionan ejemplos concretos de cómo se espera que funcione cada componente y cómo interactúan entre sí. Esto facilita la comprensión del sistema por parte de los desarrolladores, los equipos de pruebas y otros miembros del equipo.
+
+* Facilita la refactorización: La arquitectura limpia fomenta la refactorización continua para mejorar la calidad del código. Las pruebas permiten realizar cambios en el diseño o la implementación sin temor a introducir errores. Al ejecutar las pruebas después de la refactorización, se puede asegurar que el sistema siga funcionando correctamente.
+
