@@ -8,23 +8,23 @@ The problem with putting all the code in a single module (app) is that it wouldn
 
 Initially, it is recommended to have a project with a single module; however, as it evolves and grows with the involvement of multiple programmers, modularization becomes increasingly important. Therefore, modularization helps improve scalability, code readability, code quality, maintainability, and facilitates separation of concerns.
 
-### 2. **Could the annotation `@Inject` in classes be considered a form of dependency on Dagger?**
+### 2. **Could the _@Inject_ annotation on classes be considered a form of dependency towards Dagger?**
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/39975255/236037283-b1ead30a-df39-44f4-b7a8-4a9b629fac94.png" alt="Descripción de la imagen" style="display: block; margin: auto;">
 </p>
 
-No, `@Inject`, along with `@Named`, `Provider` (not to be confused with Dagger's @Provides), `@Qualifier`, `@Scope`, and `@Singleton`, belong to the standard Java extension package known as javax and provide additional functionalities beyond those included in the Java base package.
+No, **_@Inject_**, along with **_@Named_**, **_Provider_** (not to be confused with Dagger's @Provides), **_@Qualifier_**, **_@Scope_**, and **_@Singleton_**, belong to the standard Java extension package known as javax and provide additional functionalities beyond those included in the Java base package.
 
-You can find `javax.inject` at: https://mvnrepository.com/artifact/javax.inject/javax.inject
+You can find **_javax.inject_** at: https://mvnrepository.com/artifact/javax.inject/javax.inject
 
-### 3. **Wouldn't it be cleaner if classes were not aware of annotations?**
+### 3. **Wouldn't it be _"cleaner"_ if classes were not aware of annotations?**
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/39975255/236076417-395ec4df-fa7f-45ac-aa26-a765533c2023.png" alt="Inject-Qualifier" style="display: block; margin: auto;">
 </p>
 
-The use of these annotations from the `javax.inject` package does not violate any rules, although I do consider it would be _"cleaner"_ to place them in configuration modules (Dagger modules). For example, in the given scenario, if we wanted [UpcomingPresenter](https://github.com/vanskarner/CleanMovie/blob/package_per_component/app/src/main/java/com/vanskarner/cleanmovie/features/movie/upcoming/UpcomingPresenter.java) to be unaware of the annotations, we would change from @Binds to @Provides in the [UpcomingModule](https://github.com/vanskarner/CleanMovie/blob/package_per_component/app/src/main/java/com/vanskarner/cleanmovie/features/movie/upcoming/UpcomingModule.java) module and define its dependencies as follows:
+The use of these annotations from the **_javax.inject_** package does not violate any rules, although I do consider it would be _"cleaner"_ to place them in configuration modules (Dagger modules). For example, in the given scenario, if we wanted [UpcomingPresenter](https://github.com/vanskarner/CleanMovie/blob/package_per_component/app/src/main/java/com/vanskarner/cleanmovie/features/movie/upcoming/UpcomingPresenter.java) to be unaware of the annotations, we would change from **_@Binds_** to **_@Provides_** in the [UpcomingModule](https://github.com/vanskarner/CleanMovie/blob/package_per_component/app/src/main/java/com/vanskarner/cleanmovie/features/movie/upcoming/UpcomingModule.java) module and define its dependencies as follows:
 
 ```java
 @Module
@@ -72,13 +72,13 @@ class UpcomingPresenter implements UpcomingContract.presenter {
     }
 }
 ```
-The use of @Provides allows the Dagger module to be the only one aware of these annotations; however, the reason why @Binds is recommended is that it generates less code and is more efficient than @Provides. Additionally, @Binds is used to indicate to Dagger which implementation should be used for an interface.
+The use of **_@Provides_** allows the Dagger module to be the only one aware of these annotations; however, the reason why **_@Binds_** is recommended is that it generates less code and is more efficient than **_@Provides_**. Additionally, **_@Binds_** is used to indicate to Dagger which implementation should be used for an interface.
 
-Both solutions are valid, although I consider @Provides to be _"cleaner"_ because it frees the classes from knowing these annotations. However, I would like it to not have these disadvantages.
+Both solutions are valid, although I consider **_@Provides_** to be _"cleaner"_ because it frees the classes from knowing these annotations. However, I would like it to not have these disadvantages.
 
 ### 4. **What is the difference between RxJava and Coroutines in the clean architecture?**
 
-RxJava is a library, while Coroutines are a Kotlin extension, and if we recall, clean architecture is characterized by being "Framework-Independent". In the case of Coroutines, this is not a problem, whereas integrating RxJava into the architecture does pose a problem because it is a library.
+RxJava is a library, while Coroutines are a Kotlin extension, and if we recall, clean architecture is characterized by being "Independent of Frameworks". In the case of Coroutines, this is not a problem, whereas integrating RxJava into the architecture does pose a problem because it is a library.
 
 Uncle Bob talks about RxJava (2015) in: https://blog.cleancoder.com/uncle-bob/2015/08/06/LetTheMagicDie.html
 
@@ -86,7 +86,7 @@ Uncle Bob talks about RxJava (2015) in: https://blog.cleancoder.com/uncle-bob/20
 
 The problem with this is that if there is a need to change frameworks or if the framework becomes discontinued, it will require making a significant number of changes throughout the entire project. Therefore, it is important to evaluate whether the cost of the change justifies the benefits obtained.
 
-RxJava is great, as it greatly simplifies the handling of asynchronous flows and saves a lot of time. However, let's not forget the [characteristics of a clean architecture](https://github.com/vanskarner/CleanMovie/wiki/Characteristics-of-a-Modern-Clean-Architecture). With this, I don't mean to say that you shouldn't use RxJava, but rather that you can use it on the implementation details side.
+RxJava is great, as it greatly simplifies the handling of asynchronous flows and saves a lot of time. However, let's not forget the [characteristics of a clean architecture](https://github.com/vanskarner/CleanMovie/wiki/Characteristics-of-a-Modern-Clean-Architecture). With this, I don't mean that you shouldn't use RxJava, but that you can use it on the detail side.
 
 ### 6. **What does it mean for an architecture to be tightly coupled or dependent on a framework?**
 
