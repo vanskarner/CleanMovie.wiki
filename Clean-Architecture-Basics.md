@@ -1,6 +1,10 @@
 It is necessary to review the following topics before approaching the concept of clean architecture
 
+![example4](https://github.com/vanskarner/CleanMovie/assets/39975255/fe27f99c-c7b7-436e-8a88-6e94c8ef7878)
+
+
 # Domain
+
 El dominio representa el conocimiento y la expertise del negocio en sí mismo, independientemente de cualquier tecnología o infraestructura externa. En el dominio existe 2 tipos de reglas de negocio:
 
 ## Business Entities
@@ -28,13 +32,15 @@ A continuación, considera los siguientes aspectos relacionados con los casos de
 
 
 # Interface adapters
-Aquí residen los patrones MVC, MVP y MVVM, además contiene los adaptadores para transformar datos desde formatos externos hacia el formato interno.
+Aquí residen los patrones MVC, MVP y MVVM, también están presentes los adaptadores para transformar datos al formato mas conveniente.
 
 |Example|
+|:---:|
 ||
-||
+|Aqui vemos el clásico patrón MVP, además delegamos la responsabilidad al formateo de los datos a la clase llamada Mapper|
 
-# Details
+# Technical Infrastructure
+Aqui
 
 # Objects VS Data Strcutures
 # Data mappers
