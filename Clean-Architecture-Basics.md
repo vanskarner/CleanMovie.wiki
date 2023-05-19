@@ -47,7 +47,19 @@ Representa el detalle y se componen de frameworks, librerías y herramientas.
 |![TI_UML](https://github.com/vanskarner/CleanMovie/assets/39975255/c55a7a06-9564-4d1f-b03e-63c7c34311e7)|
 |Un CustomView puede ser una Activity, Fragment u otro tipo. Por otro lado, un CustomRepository podría hacer uso de los métodos proporcionados por RoomDatabase. Ambos elementos forman parte del framework de Android.|
 
-# Objects VS Data Strcutures
+# Objects VS Data Structures
+Este tema esta redactado en base al post del tio Bob(2019): [Classes vs. Data Structures](https://blog.cleancoder.com/uncle-bob/2019/06/16/ObjectsAndDataStructures.html) y también sobre el capitulo **Objetos y estructuras de datos** del libro Clean Code(2008).
+
+Es importante conocer y diferenciar el propósito de cada elemento. Para facilitar esto, utilizaremos el siguiente diagrama donde representamos formas geométricas tanto en el contexto de los objetos como en las estructuras de datos.
+
+|Objects and data structures trying to represent the same thing|
+|:---:|
+|![DataStructureVSObject](https://github.com/vanskarner/CleanMovie/assets/39975255/431242cc-a7a9-4318-9a3d-a517fc6e45cb)|
+|Objeto: De este lado notamos que las implementaciones mantienen sus atributos privados. Aquí es fácil agregar nuevos tipos sin cambiar las funciones existentes, si queremos agregar la Figura triangulo, solo implementaríamos de Figura, y los datos encapsulados serian base y altura necesarios para calcular el área. Sin embargo, es difícil agregar nuevas funciones a un conjunto existente, por ejemplo, si quisiéramos agregar la función en Figura llamada perímetro, tendríamos que hacer cambios en cada Figura para implementar dicha función.|
+|Estructura de datos:|
+
+Esta es una representación de figuras 
+
 # Data mappers
 # How to cross the boundaries between layers
 # SOLID Principles
