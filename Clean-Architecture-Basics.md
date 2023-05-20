@@ -60,7 +60,7 @@ Es importante conocer y diferenciar el propósito de cada elemento. Para facilit
 
 Entonces conforme a lo anterior visto, podemos deducir que los dos elementos o conceptos son opuestos, y por lo tanto podemos resumirlo en esta tabla:
 
-||Objetos |Estructuras de datos|
+|| 📦 Objetos| ℹ️ Estructuras de datos|
 |---|---|---|
 |**Descripcion**|Es un conjunto de funciones que operan sobre elementos de datos encapsulados, mostrando comportamiento y ocultando sus datos|Es un conjunto cohesivo de elementos de datos que carecen de comportamiento significativo, generalmente usado para el intercambio de información|
 |**Detalle**|Es fácil agregar nuevos tipos sin cambiar las funciones existentes. Sin embargo, es difícil agregar nuevas funciones a un conjunto existente.|Es fácil agregar nuevas funciones, solo se agregan. Sin embargo, es difícil agregar nuevos tipos, porque se debe cambiar cada función.|
