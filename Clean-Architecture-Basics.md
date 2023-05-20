@@ -15,9 +15,7 @@ Representa las reglas de negocio generales, criticas o independientes de la apli
 |La clase Préstamo es una entidad de negocio que contiene atributos como el monto prestado, la tasa de interés y el plazo en meses. Estos atributos se utilizan para calcular el interés, por lo tanto la entidad expone comportamiento.|
 
 ## Use Cases
-Representa las reglas de negocio especificas de la aplicación. Son reglas que describen la forma en que se usa un sistema automatizado.
-
-Los casos de uso no se refieren a la apariencia del sistema desde la perspectiva del usuario, sino que definen cómo interactúan los usuarios con las [Entidades](https://github.com/vanskarner/CleanMovie/wiki/Clean-Architecture-Basics#business-entities) involucradas en el sistema
+Representa las reglas de negocio especificas de la aplicación y describen la forma en que se usa un sistema automatizado. Los casos de uso no se refieren a la apariencia del sistema desde la perspectiva del usuario, sino que especifican cómo interactúan los usuarios con las [Entidades](https://github.com/vanskarner/CleanMovie/wiki/Clean-Architecture-Basics#business-entities) involucradas en el sistema
 
 |Example|
 |:---:|
@@ -37,7 +35,7 @@ Aquí residen los patrones MVC, MVP y MVVM, también están presentes los adapta
 |Example|
 |:---:|
 |![InterfaceAdaptersUMLpng](https://github.com/vanskarner/CleanMovie/assets/39975255/3c117348-7360-4daa-a850-9451e44f80af)|
-|Aquí podemos observar el clásico patrón MVP. Además, delegamos la responsabilidad del formateo de los datos a una clase llamada Mapper, la cual será utilizada por el presentador.|
+|Aquí podemos observar el clásico patrón MVP. Además, delegamos la responsabilidad del formateo de los datos a la clase llamada Mapper, la cual es un adaptador y será utilizada por el presentador.|
 
 # Technical Infrastructure
 Representa el detalle y se componen de frameworks, librerías y herramientas.
@@ -45,20 +43,28 @@ Representa el detalle y se componen de frameworks, librerías y herramientas.
 |Example|
 |:---:|
 |![TI_UML](https://github.com/vanskarner/CleanMovie/assets/39975255/c55a7a06-9564-4d1f-b03e-63c7c34311e7)|
-|Un CustomView puede ser una Activity, Fragment u otro tipo. Por otro lado, un CustomRepository podría hacer uso de los métodos proporcionados por RoomDatabase. Ambos elementos forman parte del framework de Android.|
+|Un CustomView puede ser una Activity, Fragment u otro tipo. Por otro lado, un CustomRepository podría hacer uso de los métodos proporcionados por RoomDatabase. En este ejemplo, ambos elementos forman parte del framework de Android.|
 
 # Objects VS Data Structures
 Este tema esta redactado en base al post del tio Bob(2019): [Classes vs. Data Structures](https://blog.cleancoder.com/uncle-bob/2019/06/16/ObjectsAndDataStructures.html) y también sobre el capitulo **Objetos y estructuras de datos** del libro Clean Code(2008).
 
-Es importante conocer y diferenciar el propósito de cada elemento. Para facilitar esto, utilizaremos el siguiente diagrama donde representamos formas geométricas tanto en el contexto de los objetos como en las estructuras de datos.
+Es importante conocer y diferenciar el propósito de cada elemento. Para facilitar esto, utilizaremos el siguiente diagrama donde representamos formas geométricas tanto en el contexto de los objetos como en las estructuras de datos:
 
 |Objects and data structures trying to represent the same thing|
 |:---:|
 |![DataStructureVSObject](https://github.com/vanskarner/CleanMovie/assets/39975255/431242cc-a7a9-4318-9a3d-a517fc6e45cb)|
-|Objeto: De este lado notamos que las implementaciones mantienen sus atributos privados. Aquí es fácil agregar nuevos tipos sin cambiar las funciones existentes, si queremos agregar la Figura triangulo, solo implementaríamos de Figura, y los datos encapsulados serian base y altura necesarios para calcular el área. Sin embargo, es difícil agregar nuevas funciones a un conjunto existente, por ejemplo, si quisiéramos agregar la función en Figura llamada perímetro, tendríamos que hacer cambios en cada Figura para implementar dicha función.|
-|Estructura de datos:|
 
-Esta es una representación de figuras 
+* Objetos: De este lado, notamos que las implementaciones mantienen sus atributos como privados. Aquí es fácil agregar nuevos tipos sin tener que modificar las funciones existentes. Por ejemplo, si deseamos agregar la figura "triángulo", solo tendríamos que implementarla de Figura y los datos encapsulados serían la base y la altura necesarios para calcular el área. Sin embargo, es difícil agregar nuevas funciones a un conjunto existente. Por ejemplo, si quisiéramos añadir la función "perímetro" en "Figura", tendríamos que realizar cambios en cada una de las figuras existentes para implementar dicha función.
+
+* Estructuras de datos: De este lado, resulta difícil agregar nuevos tipos de figuras utilizando solo estructuras de datos, ya que implicaría realizar cambios en cada función correspondiente. Por ejemplo, si tenemos dos tipos de figuras, como un círculo y un cuadrado, y deseamos agregar un nuevo tipo, como un triángulo, sería necesario modificar la función de cálculo del área. Esta situación se volvería aún más problemática si tuviéramos muchas más funciones relacionadas. No obstante, resulta sencillo agregar nuevas funciones. Siguiendo el ejemplo, si quisiéramos incorporar el cálculo del perímetro, simplemente lo añadiríamos a Figura, sin generar mayores inconvenientes.
+
+Entonces conforme a lo anterior visto, podemos deducir que los dos elementos o conceptos son opuestos, y por lo tanto podemos resumirlo en esta tabla:
+
+||Objetos |Estructuras de datos|
+|---|---|---|
+|**Descripcion**|Es un conjunto de funciones que operan sobre elementos de datos encapsulados, mostrando comportamiento y ocultando sus datos|Es un conjunto cohesivo de elementos de datos que carecen de comportamiento significativo, generalmente usado para el intercambio de información|
+|**Detalle**|Es fácil agregar nuevos tipos sin cambiar las funciones existentes. Sin embargo, es difícil agregar nuevas funciones a un conjunto existente.|Es fácil agregar nuevas funciones, solo se agregan. Sin embargo, es difícil agregar nuevos tipos, porque se debe cambiar cada función.|
+|**Ejemplos**|Casos de uso, Entidades de negocio, etc|DTO, Tablas de base de datos, modelos, etc|
 
 # Data mappers
 # How to cross the boundaries between layers
