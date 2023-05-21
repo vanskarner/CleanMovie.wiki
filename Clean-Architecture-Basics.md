@@ -79,6 +79,12 @@ A grandes rasgos podemos definir a los mapeadores de datos como una técnica o p
 Usa el mapper donde tengas la necesidad de convertir de un formato a otro. Por ejemplo, en las dos ramas de este repositorio, notaran que el mapper no solo se limita al modulo de presentación(app) sino también esta presente en los otros módulos.
 
 # How to cross the boundaries between layers
+Para garantizar la comunicación entre las diferentes capas, se necesita cruzar los límites. Presentamos 2 enfoques:
+
+![BorderCrossing](https://github.com/vanskarner/CleanMovie/assets/39975255/d480964c-f314-497d-9986-7951d33affbc)
+
+
+
 # SOLID Principles
 # Presenters and Humble Objects
 # Duplication
