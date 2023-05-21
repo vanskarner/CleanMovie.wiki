@@ -67,6 +67,17 @@ Entonces conforme a lo anterior visto, podemos deducir que los dos elementos o c
 |**Ejemplos**|Casos de uso, Entidades de negocio, etc|DTO, Tablas de base de datos, modelos, etc|
 
 # Data mappers
+Este tema lo puedes encontrar en el libro Patterns of Enterprise Application Architecture(2002) de Martin Fowler y también aparece como una entrada en su blog titulado [Data Mapper](https://martinfowler.com/eaaCatalog/dataMapper.html).
+
+A grandes rasgos podemos definir a los mapeadores de datos como una técnica o patrón de diseño que se utiliza para convertir datos de un formato a otro, es decir, es un adaptador. Su propósito es realizar la transformación de datos, separando la responsabilidad de mapeo de los objetos o estructuras de datos originales.
+
+|Example|
+|:---:|
+![Mapper](https://github.com/vanskarner/CleanMovie/assets/39975255/16c55af9-2241-4bd6-a9b4-eb33eb514de8) 
+|Aquí tenemos una clase llamada Mapper que tiene un constructor privado y un método estático público, donde recibe como parámetro una instancia del tipo A y lo convierte a una del tipo B, también es valido tener ambos métodos: [A -> B] y [B -> A]. El mapper no necesariamente tiene que ser estático como en este ejemplo; se pueden emplear otras formas, siempre y cuando se considere el propósito del mapper.|
+
+Usa el mapper donde tengas la necesidad de convertir de un formato a otro. Por ejemplo, en las dos ramas de este repositorio, notaran que el mapper no solo se limita al modulo de presentación(app) sino también esta presente en los otros módulos.
+
 # How to cross the boundaries between layers
 # SOLID Principles
 # Presenters and Humble Objects
