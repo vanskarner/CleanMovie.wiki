@@ -79,11 +79,14 @@ A grandes rasgos podemos definir a los mapeadores de datos como una técnica o p
 Usa el mapper donde tengas la necesidad de convertir de un formato a otro. Por ejemplo, en las dos ramas de este repositorio, notaran que el mapper no solo se limita al modulo de presentación(app) sino también esta presente en los otros módulos.
 
 # How to cross the boundaries between layers
-Para garantizar la comunicación entre las diferentes capas, se necesita cruzar los límites. Presentamos 2 enfoques:
+Para garantizar la comunicación entre las diferentes capas, se necesita cruzar los límites. Tenemos 2 formas:
 
-![BorderCrossing](https://github.com/vanskarner/CleanMovie/assets/39975255/d480964c-f314-497d-9986-7951d33affbc)
+|Flow of control crosses the boundary|Crossing the boundary against the flow of control|
+|:---:|:---:|
+|![BorderCrossing1](https://github.com/vanskarner/CleanMovie/assets/39975255/a5a9f57a-6c28-41fb-a75b-42b2a977c008)|![CrossingBoundary2](https://github.com/vanskarner/CleanMovie/assets/39975255/e6027153-f389-4502-9621-15d128e4eb00)|
+|Es un cruce simple de un nivel inferior a un nivel superior. En el ejemplo, Customer solicita usar el método de la interfaz Servicio y para usarlo necesita a su vez debe conocer también a Data.|Aquí el limite se cruza contra el flujo de control donde un nivel superior necesita invocar un servicio de nivel inferior. En el ejemplo, la capa de nivel superior declara lo que necesita y la capa de nivel inferior lo implementa|
 
-
+Aqui no se trata que una forma sea superior a la otra, sino de dónde se deben utilizar. Por ejemplo, la primera forma podría emplearse con el Presenter y los casos de uso, mientras que la segunda forma se puede usar con los casos de uso y la fuente de datos.
 
 # SOLID Principles
 # Presenters and Humble Objects
