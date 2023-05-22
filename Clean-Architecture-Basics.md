@@ -89,7 +89,7 @@ Para garantizar la comunicación entre las diferentes capas, se necesita cruzar 
 Aqui no se trata que una forma sea superior a la otra, sino de dónde se deben utilizar. Por ejemplo, la primera forma podría emplearse con el Presenter y los casos de uso, mientras que la segunda forma se puede usar con los casos de uso y la fuente de datos.
 
 ## Flujo de control
-El flujo de control se refiere a la secuencia de instrucciones que se ejecutan en un sistema, determinando el orden y la forma en que se ejecutan las operaciones. Por lo tanto, cuando se dice que cruzamos el límite contra el flujo de control, se refiere en el ejemplo que el flujo de control se produce del nivel superior al nivel inferior(->) mientras que el cruce o dependencia va en dirección opuesta(<-).
+El flujo de control se refiere a la secuencia de instrucciones que se ejecutan en un sistema, determinando el orden y la forma en que se ejecutan las operaciones. Por lo tanto, cuando se dice que cruzamos el límite contra el flujo de control, se refiere en el ejemplo que el flujo de control se produce del nivel superior al nivel inferior :arrow_right:, mientras que el cruce o dependencia va en dirección opuesta :arrow_left:.
 
 # SOLID Principles
 # Presenters and Humble Objects
