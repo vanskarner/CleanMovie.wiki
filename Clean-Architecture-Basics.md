@@ -92,6 +92,48 @@ Aqui no se trata que una forma sea superior a la otra, sino de dónde se deben u
 El flujo de control se refiere a la secuencia de instrucciones que se ejecutan en un sistema, determinando el orden y la forma en que se ejecutan las operaciones. Por lo tanto, cuando se dice que cruzamos el límite contra el flujo de control, se refiere en el ejemplo que el flujo de control se produce del nivel superior al nivel inferior :arrow_right:, mientras que el cruce o dependencia va en dirección opuesta :arrow_left:.
 
 # SOLID Principles
+Son **pautas de diseño a nivel de código** para escribir software que promueven la modularidad, extensibilidad y mantenibilidad. Tenemos 5 principios:
+
+## Single Responsibility Principle
+Establece que cada clase, modulo o componente de software debe tener una única responsabilidad clara y específica, esto implica que no debe tener dependencias o responsabilidades adicionales que no estén relacionadas con su propósito principal.
+
+|Incorrect example|Correct example|
+|:---:|:---:|
+|![S-Incorrect](https://github.com/vanskarner/CleanMovie/assets/39975255/49fdc520-71a9-4aea-9a61-67340be57e13)|![S-Correct](https://github.com/vanskarner/CleanMovie/assets/39975255/ec5bdfe5-0c4f-400f-9f4b-61b365d12de1)|
+|Aqui la clase Trabajador tiene métodos que le dan más de una responsabilidad y que no están directamente relacionados con su propósito principal, como es el caso de los metodos generar reporte y calcular salario.|Para cumplir este principio, se ha delegado la responsabilidad a las clases Generador de reportes y Calculadora de Compensación que dependerán de la clase Worker para ejecutar sus respectivos métodos. Ahora cada clase tiene una única responsabilidad clara y especifica|
+
+## Open-Closed Principle
+Establece como objetivo extender el comportamiento de una manera fácil, sin tener un alto impacto frente al cambio o sin modificar el código existente.
+
+|Incorrect example|Correct example|
+|:---:|:---:|
+|![O-Incorrect](https://github.com/vanskarner/CleanMovie/assets/39975255/55115359-effb-40f1-bc5d-97a5ce60c109)|![O-Correct](https://github.com/vanskarner/CleanMovie/assets/39975255/f2e3dea0-6345-4328-874f-d659f27a4c0b)|
+|Tenemos relacionadas la clase Iphone y Especificacion, a su vez Especificacion cuenta con atributos propios de cada modelo de Iphone y del metodo mostrar especificaciones. El problema aquí radica si se requiere nuevas especificaciones diferentes a las establecidas (como tipo de cámara, resistencia al agua, etc.), entonces habría que realizar modificaciones al código, violando este principio|Para cumplir este principio, se ha creado la interface Model que tiene el método mostrar especificaciones, luego cada vez que aparezca un nuevo modelo solo debe implementar de Model como se ve en los modelos Plus y Pro|
+
+## Liskov’s Substitution Principle
+El objetivo del principio es asegurar que una subclase pueda usarse como su superclase sin generar efectos indeseables o errores en el comportamiento del programa en su conjunto.
+
+|Incorrect example|Correct example|
+|:---:|:---:|
+|![L-Incorrect](https://github.com/vanskarner/CleanMovie/assets/39975255/7fbeea31-cccf-43cc-a676-4cc1cc2271b9)|![L-Correct](https://github.com/vanskarner/CleanMovie/assets/39975255/e4263512-39b6-4338-9efd-fb2fb50eb405)|
+|Disponemos de la representación de aves y sus métodos mas comunes, a simple vista se obtiene el comportamiento esperado del método volar cuando el tipo de Ave es Paloma o Cuervo, pero si es Pingüino entonces se produce un comportamiento inesperado ya que la clase Pingüino no debería tener implementado el método volar. Se incumple el hecho de que una subclase(pinguino) pueda usarse como su superclase(Ave).|Para cumplir este principio, se ha añadido la interface Ave Voladora que contiene el método volar y ahora solo las aves que posean la capacidad de volar implementarian esta interface, por otro lado, la clase Pingüino solo implementaría de Ave|
+
+## Interface Segregation Principle
+Este principio establece que las interfaces deben ser específicas y coherentes para cada cliente, evitando la inclusión de funcionalidades innecesarias o confusas.
+
+|Incorrect example|Correct example|
+|:---:|:---:|
+|![I-Incorrect](https://github.com/vanskarner/CleanMovie/assets/39975255/6f660c49-d0a3-4aeb-bf76-d41b9112f254)|![I-Correct](https://github.com/vanskarner/CleanMovie/assets/39975255/f6f2907b-1ddc-49b6-b80e-e1c2b44f83ec)|
+|En el ejemplo, tenemos la interface Repositorio y dos clases que implementan esta interface, sin embargo, el método getRemoteItems no se usa en LocalRepository y el metodo getLocalItems no se usa en RemoteRepository, esto denota un incumplimiento de este principio|Para cumplir este principio, es necesario crear otra interface para dividir mejor las funcionalidades para cada implementación. Ahora tenemos la interface Repositorio Local y Reposito Remoto y sus implementaciones con sus métodos son específicos y coherentes.|
+
+## Dependency Inversion Principle
+Este principio establece que las reglas de negocio no deben depender directamente de aquellos módulos o componentes encargados de detalles de implementación.
+
+|Incorrect example|Correct example|
+|:---:|:---:|
+|![D-Incorrect](https://github.com/vanskarner/CleanMovie/assets/39975255/abbd4482-73ab-4013-a6bd-89efb36f5734)|![D-Correct](https://github.com/vanskarner/CleanMovie/assets/39975255/d01e2151-7aad-4706-b220-c0fe2ef3488e)|
+|En el ejemplo, el caso de uso llama directamente a CustomRemoteRepository y al hacerlo es consciente de sus detalles de implementación como el uso frameworks o librerías para llevar a cabo sus funciones, violando este principio.|Para cumplir este principio, usamos una interface RemoteRepository como abstracción para evitar depender de los detalles y ahora son los detalles como CustomRemoteRepository que dependen de la política de alto nivel.|
+
 # Presenters and Humble Objects
 # Duplication
 # How to Request and Respond
