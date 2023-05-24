@@ -1,13 +1,41 @@
-1. [Home](https://github.com/vanskarner/CleanMovie/wiki)
-1. [Previous Considerations](https://github.com/vanskarner/CleanMovie/wiki/Previous-Considerations)
-1. [Basic UML Concepts](https://github.com/vanskarner/CleanMovie/wiki/Basic-UML-Concepts)
-1. [System Decomposition](https://github.com/vanskarner/CleanMovie/wiki/System-Decomposition)
-1. [Clean Architecture Basics](https://github.com/vanskarner/CleanMovie/wiki/Clean-Architecture-Basics)
-1. [Characteristics of a Modern Clean Architecture](https://github.com/vanskarner/CleanMovie/wiki/Characteristics-of-a-Modern-Clean-Architecture)
-1. [MVC, MVP and MVVM are NOT Architectures](https://github.com/vanskarner/CleanMovie/wiki/MVC,-MVP-and-MVVM-are-NOT-Architectures)
-1. [Main Component](https://github.com/vanskarner/CleanMovie/wiki/Main-Component)
-1. [Code Decoupling](https://github.com/vanskarner/CleanMovie/wiki/Code-Decoupling)
-1. [The Context Matters](https://github.com/vanskarner/CleanMovie/wiki/The-Context-Matters)
-1. [Not everything should be square](https://github.com/vanskarner/CleanMovie/wiki/Not-everything-should-be-square)
-1. [FAQ](https://github.com/vanskarner/CleanMovie/wiki/Frequently-Asked-Questions---FAQ)
-1. [Conclusions](https://github.com/vanskarner/CleanMovie/wiki/Conclusions)
+#### Home
+----------
+#### Previous Considerations
+* Tools
+* Basic UML Concepts
+----------
+#### Explanation of the Cover Diagram
+----------
+#### Project Summary
+----------
+#### Breakdown of the Clean Architecture
+* Key Concepts
+	* SOLID Principles
+	* Objects VS Data Structures
+	* Data mappers	
+	* Presenters and Humble Objects
+	* Duplication
+* General Layers
+	* Domain
+	* Interface adapters
+	* Technical Infrastructure
+* Boundaries
+	* How to cross the boundaries between layers
+	* Threads
+* Main Component
+* Code Decoupling
+* Transition from layers to components
+	* Principles of Component Cohesion
+	* Principles of Component Coupling
+* Tests
+----------
+#### Characteristics of a Modern Clean Architecture
+----------
+#### MVC, MVP and MVVM are NOT Architectures
+----------
+#### The Context Matters
+----------
+#### Not everything should be square
+----------
+#### FAQ
+----------
