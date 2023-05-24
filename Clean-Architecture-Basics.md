@@ -145,6 +145,4 @@ La duplicación de ciertos elementos de software no necesariamente implican una 
 
 Evite caer en la tentación de eliminar automáticamente la duplicación en el código y asegúrese de que sea una duplicación verdadera. De lo contrario, resultará difícil separarlos más adelante.
 
-# How to Request and Respond
-# Threads
 # Testing and Architecture
