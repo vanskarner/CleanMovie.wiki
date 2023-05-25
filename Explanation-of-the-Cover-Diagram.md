@@ -1,0 +1,61 @@
+Para representar el tema de Arquitectura Limpia he mostrado el siguiente diagrama:
+
+![CleanArchitectureCover](https://user-images.githubusercontent.com/39975255/238495291-b1e694e8-42bc-4d2e-ae50-324b9f883be9.png)
+
+Este es el significado de cada parte:
+
+# Principal
+Esta representación básicamente tiene el mismo significado que el post original del Tío Bob sobre Arquitectura limpia. Por lo tanto, no hay mucho que agregar, excepto que se han ordenado de forma conveniente los elementos para poder dar pie a los otros diagramas.
+
+<p align="center">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/fbafd3e1-2333-47d7-b2c9-7b703f13a1f8" alt="CoverDiagram_Principal" style="display: block; margin: auto;">
+</p>
+
+:white_square_button: Capas o Niveles
+
+Los cuadrados representan visualmente las capas o niveles de una arquitectura de forma simplificada, donde el nivel de abstracción aumenta a medida que te adentras. Por lo que, los cuadrados externos tienen un bajo nivel, mientras que los internos tienen un alto nivel.
+
+:arrow_right: Reglas de dependencia
+
+* Los cuadrados mas externos representa los detalles y los cuadrados internos representan las políticas.
+* Las flechas representan las dependencias del código que deben apuntar solo hacia adentro.
+* Las capas internas no deben tener conocimiento de los componentes de capas externas, incluyendo los formatos de datos utilizados.
+
+# Data Flow
+El flujo de datos en una arquitectura se refiere al movimiento y procesamiento de información a través de los diferentes niveles del sistema, desde la entrada de datos hasta su salida o utilización en acciones específicas dentro del sistema. Este flujo de datos no es el mismo flujo que la regla de dependencia.
+
+<p align="center">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/fca2f4e2-58b2-4445-8e78-8f3fca22c08c" alt="CoverDiagram_DataFlow" style="display: block; margin: auto;">
+</p>
+
+Por ejemplo, al utilizar una aplicación móvil puedes distinguir este flujo:
+
+1. La interfaz de usuario(UI) llama al método del Presenter o ViewModel.
+1. El Presenter o ViewModel ejecuta el caso de uso.
+1. El caso de uso para llevar a cabo su tarea llama al repositorio.
+1. El repositorio devuelve datos de un origen de datos.
+1. La información ya procesada regresa a la interfaz de usuario(UI).
+
+# Layers
+
+<p align="center">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/be880c89-753f-47a9-b7aa-00c57c5b6004" alt="CoverDiagram_Layers" style="display: block; margin: auto;">
+</p>
+
+# Crossing Boundaries
+
+<p align="center">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/97a923f3-c4f0-4762-80ef-6079b433edc3" alt="CoverDiagram_CrossingBoundaries" style="display: block; margin: auto;">
+</p>
+
+# Transition
+
+<p align="center">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/ef612009-6deb-43f8-9592-e9e1116da776" alt="CoverDiagram_Transition" style="display: block; margin: auto;">
+</p>
+
+# Design
+
+<p align="center">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/fec388b8-5e65-4102-9276-cecb12e43e44" alt="CoverDiagram_Transition" style="display: block; margin: auto;">
+</p>
