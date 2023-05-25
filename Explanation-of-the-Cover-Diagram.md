@@ -22,7 +22,7 @@ Los cuadrados representan visualmente las capas o niveles de una arquitectura de
 * Las capas internas no deben tener conocimiento de los componentes de capas externas, incluyendo los formatos de datos utilizados.
 
 # Data Flow
-El flujo de datos en una arquitectura se refiere al movimiento y procesamiento de información a través de los diferentes niveles del sistema, desde la entrada de datos hasta su salida o utilización en acciones específicas dentro del sistema. Este flujo de datos no es el mismo flujo que la regla de dependencia.
+El flujo de datos en una arquitectura se refiere al movimiento y procesamiento de información a través de los diferentes niveles del sistema, desde la entrada de datos hasta su salida o utilización en acciones específicas dentro del sistema. El flujo de datos y la regla de dependencia no son lo mismo.
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/fca2f4e2-58b2-4445-8e78-8f3fca22c08c" alt="CoverDiagram_DataFlow" style="display: block; margin: auto;">
@@ -37,10 +37,20 @@ Por ejemplo, al utilizar una aplicación móvil puedes distinguir este flujo:
 1. La información ya procesada regresa a la interfaz de usuario(UI).
 
 # Layers
+Si hacemos un corte horizontal a la representación principal, podemos encontrar capas mas representativas para un sistema en comparación de la forma simplificada del diagrama principal. 
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/be880c89-753f-47a9-b7aa-00c57c5b6004" alt="CoverDiagram_Layers" style="display: block; margin: auto;">
 </p>
+
+Podemos distinguir, a partir del diagrama, lo siguiente:
+
+* La **capa de presentación** contiene tanto la infraestructura técnica(UI, Web, Devices), como los adaptadores de interfaz(Controller, Presenter, ViewModel). Aquí se encuentra los patrones MVC - MVP y MVVM, además de los adaptadores.
+
+* La **capa de dominio** contiene las reglas de negocio de la aplicación(Use Cases) y de la empresa(Entities).
+
+* La **capa de persistencia** contienen tanto los adaptadores de interfaz(Gateways), como la infraestructura técnica(DB).
+
 
 # Crossing Boundaries
 
