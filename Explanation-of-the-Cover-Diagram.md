@@ -53,10 +53,18 @@ Podemos distinguir, a partir del diagrama, lo siguiente:
 
 
 # Crossing Boundaries
+Esta es una representación simplificada de como cruzar los limites entre las capas mas representativas de un sistema.
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/97a923f3-c4f0-4762-80ef-6079b433edc3" alt="CoverDiagram_CrossingBoundaries" style="display: block; margin: auto;">
 </p>
+
+A partir del diagrama, se puede distinguir que:
+
+* Tanto la capa de presentación :arrow_down: como la capa de persistencia :arrow_up: apunta hacia la capa de dominio.
+* Para el intercambio de información, las estructuras de datos cruzan los limites. Esta estructuras de datos no deben contener dependencias que violen la regla de dependencia.
+* En lugar de que la capa de presentación llame directamente al caso de uso, se propone realizarlo a través de una abstracción (Services Abstraction), que sigue un enfoque de ejecución basado en servicios.
+* La capa de dominio no necesita saber los detalles de implementación de las demás capas, solo expone una interfaz bien definida con los servicios que necesita, como es el caso del repositorio(Repository Abstraction).
 
 # Transition
 
