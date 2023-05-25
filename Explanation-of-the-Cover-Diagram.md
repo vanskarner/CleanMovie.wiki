@@ -67,10 +67,21 @@ A partir del diagrama, se puede distinguir que:
 * La capa de dominio no necesita saber los detalles de implementación de las demás capas, solo expone una interfaz bien definida con los servicios que necesita, como es el caso del repositorio(Repository Abstraction).
 
 # Transition
+Todos los diagramas anteriores basados en capas ayudan a entender el propósito y la interacción de cada nivel en un arquitectura; sin embargo, para lograr una representación más apropiada de la arquitectura de un sistema, se requiere emplear un enfoque basado en componentes. De hecho, la descomposición en capas de presentación, dominio y persistencia, tienen un mayor significado si son vistos como componentes.
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/ef612009-6deb-43f8-9592-e9e1116da776" alt="CoverDiagram_Transition" style="display: block; margin: auto;">
 </p>
+
+Por lo tanto, podemos concluir lo siguiente:
+
+* Un componente es una unidad autónoma y reemplazable que encapsula la funcionalidad de una parte específica del sistema. Un enfoque basado en componentes significa:
+
+	* Autonomía: Porque se tiene la capacidad de funcionar y ser probado de manera independiente.
+	* Reutilización: Porque puede ser usado en múltiples contextos y aplicaciones, sin necesidad de modificaciones significativas.
+	* Encapsulación: Porque se oculta su implementación interna y exponer solo interfaces bien definidas hacia el consumidor.
+* Un componente define servicios que ofrece a sus consumidores a través de interfaces proporcionadas, al mismo tiempo que especifica los servicios que requiere a través de interfaces requeridas.
+* La regla de dependencia continúa vigente, tanto en las relaciones entre los componentes, conociendo el papel que desempeña cada componente dentro del sistema, como en la organización internamente de cada componente, manteniendo la separación de preocupaciones.
 
 # Design
 
