@@ -1,11 +1,9 @@
-Para representar el tema de Arquitectura Limpia he mostrado el siguiente diagrama:
-
 ![CleanArchitectureCover](https://user-images.githubusercontent.com/39975255/238495291-b1e694e8-42bc-4d2e-ae50-324b9f883be9.png)
 
-Este es el significado de cada parte:
+El diagrama anterior, de mi autoría, representa el tema de Arquitectura Limpia y su significado es el siguiente:
 
 # Principal
-Esta representación básicamente tiene el mismo significado que el post original del Tío Bob sobre Arquitectura limpia. Por lo tanto, no hay mucho que agregar, excepto que se han ordenado de forma conveniente los elementos para poder dar pie a los otros diagramas.
+Esta representación básicamente tiene el mismo significado que el post original del Tío Bob sobre [Arquitectura limpia](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html). Por lo tanto, no hay mucho que agregar, excepto que se han ordenado de forma conveniente los elementos para poder dar pie a los otros diagramas.
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/fbafd3e1-2333-47d7-b2c9-7b703f13a1f8" alt="CoverDiagram_Principal" style="display: block; margin: auto;">
@@ -28,13 +26,13 @@ El flujo de datos en una arquitectura se refiere al movimiento y procesamiento d
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/fca2f4e2-58b2-4445-8e78-8f3fca22c08c" alt="CoverDiagram_DataFlow" style="display: block; margin: auto;">
 </p>
 
-Por ejemplo, al utilizar una aplicación móvil puedes distinguir este flujo:
+Por ejemplo, al utilizar una aplicación móvil se puede distinguir este flujo:
 
-1. La interfaz de usuario(UI) llama al método del Presenter o ViewModel.
+1. La interfaz de usuario (UI) llama al método del Presenter o ViewModel.
 1. El Presenter o ViewModel ejecuta el caso de uso.
 1. El caso de uso para llevar a cabo su tarea llama al repositorio.
 1. El repositorio devuelve datos de un origen de datos.
-1. La información ya procesada regresa a la interfaz de usuario(UI).
+1. La información ya procesada regresa a la interfaz de usuario (UI).
 
 # Layers
 Si hacemos un corte horizontal a la representación principal, podemos encontrar capas mas representativas para un sistema en comparación de la forma simplificada del diagrama principal. 
@@ -45,12 +43,11 @@ Si hacemos un corte horizontal a la representación principal, podemos encontrar
 
 Podemos distinguir, a partir del diagrama, lo siguiente:
 
-* La **capa de presentación** contiene tanto la infraestructura técnica(UI, Web, Devices), como los adaptadores de interfaz(Controller, Presenter, ViewModel). Aquí se encuentra los patrones MVC - MVP y MVVM, además de los adaptadores.
+* La **capa de presentación** contiene tanto la infraestructura técnica (UI, Web, Devices) como los adaptadores de interfaz (Controller, Presenter, ViewModel). Aquí se encuentra los patrones MVC - MVP y MVVM, además de los adaptadores.
 
-* La **capa de dominio** contiene las reglas de negocio de la aplicación(Use Cases) y de la empresa(Entities).
+* La **capa de dominio** contiene las reglas de negocio de la aplicación (Use Cases) y de la empresa (Entities).
 
-* La **capa de persistencia** contienen tanto los adaptadores de interfaz(Gateways), como la infraestructura técnica(DB).
-
+* La **capa de persistencia** contienen tanto los adaptadores de interfaz (Gateways) como la infraestructura técnica (DB).
 
 # Crossing Boundaries
 Esta es una representación simplificada de como cruzar los limites entre las capas mas representativas de un sistema.
@@ -73,22 +70,21 @@ Todos los diagramas anteriores basados en capas ayudan a entender el propósito 
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/ef612009-6deb-43f8-9592-e9e1116da776" alt="CoverDiagram_Transition" style="display: block; margin: auto;">
 </p>
 
-Por lo tanto, podemos concluir lo siguiente:
+A partir de la descripción anterior, se desprende lo siguiente:
 
 * Un componente es una unidad autónoma y reemplazable que encapsula la funcionalidad de una parte específica del sistema. Un enfoque basado en componentes significa:
 
-	* Autonomía: Porque se tiene la capacidad de funcionar y ser probado de manera independiente.
+	* Autonomía: Porque tiene la capacidad de funcionar y ser probado de manera independiente.
 	* Reutilización: Porque puede ser usado en múltiples contextos y aplicaciones, sin necesidad de modificaciones significativas.
-	* Encapsulación: Porque se oculta su implementación interna y exponer solo interfaces bien definidas hacia el consumidor.
+	* Encapsulación: Porque oculta su implementación interna y expone sus servicios al consumidor a través de interfaces bien definidas.
+
 * Un componente define servicios que ofrece a sus consumidores a través de interfaces proporcionadas, al mismo tiempo que especifica los servicios que requiere a través de interfaces requeridas.
-* La regla de dependencia continúa vigente, tanto en las relaciones entre los componentes, conociendo el papel que desempeña cada componente dentro del sistema, como en la organización internamente de cada componente, manteniendo la separación de preocupaciones.
+* La regla de dependencia continúa vigente, tanto en las relaciones entre los componentes(conociendo el rol de cada componente en el sistema) como en la organización internamente de cada componente (manteniendo la separación de preocupaciones).
 
 # Design
-Para el diseño de la arquitectura de un sistema, se necesita aplicar tanto los principios SOLID a nivel de código como los principios de componentes a nivel de las partes del sistema. Los principios SOLID siguen siendo relevantes actualmente, de hecho muchos de los principios de componentes se podrían considerar extensiones de los principios SOLID.
+Para el diseño de la arquitectura de un sistema, se necesita aplicar tanto los Principios SOLID a nivel de código como los Principios de Componentes a nivel de las partes del sistema. Los Principios SOLID siguen siendo relevantes actualmente, de hecho muchos de los Principios de Componentes se podrían considerar extensiones de los Principios SOLID.
 
-<p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/fec388b8-5e65-4102-9276-cecb12e43e44" alt="CoverDiagram_Transition" style="display: block; margin: auto;">
-</p>
+<p align="center"> <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/fec388b8-5e65-4102-9276-cecb12e43e44" alt="CoverDiagram_Design" style="display: block; margin: auto;"> </p>
 
 Es importante considerar lo siguiente:
 
@@ -98,16 +94,18 @@ Es importante considerar lo siguiente:
   * LSP: Liskov’s Substitution Principle
   * ISP: Interface Segregation Principle
   * DIP: Dependency Inversion Principle
-* Uso de Principios de componentes
+* Uso de Principios de Componentes
   * Principios de Cohesión
     * REP: Principio de Equivalencia de Reutilización/Liberación
     * CCP: Principio Común de Cierre
     * CRP: Principio Común de Reutilización
   * Principios de Acoplamiento
-    * ADP: Principio de las dependencias acíclicas
-    * SDP: Principio de dependencias estables 
-    * SAP: Principio de abstracciones estables
-* Influencia de los principios SOLID en los principios de componentes:
+    * ADP: Principio de las Dependencias Acíclicas
+    * SDP: Principio de Dependencias Estables
+    * SAP: Principio de Abstracciones Estables
+* Influencia de los Principios SOLID en los Principios de Componentes:
   * CCP es una extensión de SRP
   * CRP es una extensión de ISP
   * SAP es una extensión de DIP
+***
+Para obtener un conocimiento mas detallado, te recomiendo revisar el apartado Breakdown of the Clean Architecture 😉.
