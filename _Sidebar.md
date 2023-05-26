@@ -4,7 +4,7 @@
 * Tools
 * Basic UML Concepts
 ----------
-#### Explanation of the Cover Diagram
+#### [Explanation of the Cover Diagram](https://github.com/vanskarner/CleanMovie/wiki/Explanation-of-the-Cover-Diagram)
 ----------
 #### Project Summary
 ----------
