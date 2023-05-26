@@ -84,7 +84,30 @@ Por lo tanto, podemos concluir lo siguiente:
 * La regla de dependencia continúa vigente, tanto en las relaciones entre los componentes, conociendo el papel que desempeña cada componente dentro del sistema, como en la organización internamente de cada componente, manteniendo la separación de preocupaciones.
 
 # Design
+Para el diseño de la arquitectura de un sistema, se necesita aplicar tanto los principios SOLID a nivel de código como los principios de componentes a nivel de las partes del sistema. Los principios SOLID siguen siendo relevantes actualmente, de hecho muchos de los principios de componentes se podrían considerar extensiones de los principios SOLID.
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/fec388b8-5e65-4102-9276-cecb12e43e44" alt="CoverDiagram_Transition" style="display: block; margin: auto;">
 </p>
+
+Es importante considerar lo siguiente:
+
+* Uso de Principios SOLID:
+  * SRP: Single Responsibility Principle
+  * OCP: Open-Closed Principle
+  * LSP: Liskov’s Substitution Principle
+  * ISP: Interface Segregation Principle
+  * DIP: Dependency Inversion Principle
+* Uso de Principios de componentes
+  * Principios de Cohesión
+    * REP: Principio de Equivalencia de Reutilización/Liberación
+    * CCP: Principio Común de Cierre
+    * CRP: Principio Común de Reutilización
+  * Principios de Acoplamiento
+    * ADP: Principio de las dependencias acíclicas
+    * SDP: Principio de dependencias estables 
+    * SAP: Principio de abstracciones estables
+* Influencia de los principios SOLID en los principios de componentes:
+  * CCP es una extensión de SRP
+  * CRP es una extensión de ISP
+  * SAP es una extensión de DIP
