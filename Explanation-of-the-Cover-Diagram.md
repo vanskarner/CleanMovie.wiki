@@ -108,4 +108,4 @@ Es importante considerar lo siguiente:
   * CRP es una extensión de ISP
   * SAP es una extensión de DIP
 ***
-Para obtener un conocimiento mas detallado, te recomiendo revisar el apartado Breakdown of the Clean Architecture 😉.
+Para obtener un conocimiento mas detallado, te recomiendo revisar el apartado **Breakdown of the Clean Architecture** 😉.
