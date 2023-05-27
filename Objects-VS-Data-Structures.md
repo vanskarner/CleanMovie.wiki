@@ -17,3 +17,20 @@ Entonces conforme a lo anterior visto, podemos deducir que los dos elementos o c
 |Descripción|Es un conjunto de funciones que operan sobre elementos de datos encapsulados, mostrando comportamiento y ocultando sus datos|Es un conjunto cohesivo de elementos de datos que carecen de comportamiento significativo, generalmente usado para el intercambio de información|
 |Detalle|Es fácil agregar nuevos tipos sin cambiar las funciones existentes. Sin embargo, es difícil agregar nuevas funciones a un conjunto existente.|Es fácil agregar nuevas funciones, solo se agregan. Sin embargo, es difícil agregar nuevos tipos, porque se debe cambiar cada función.|
 |Ejemplos|Casos de uso, Entidades de negocio, etc|DTO, Tablas de base de datos, modelos, etc|
+
+## Sobre Estructuras de datos
+En una arquitectura limpia, cuando se menciona que las estructuras de datos: _carecen de comportamiento significativo_, no se refiere a que no tengan métodos, sino que sus métodos se limitan a interactuar y manipular los elementos almacenados en lugar de realizar acciones específicas. Por ejemplo, otras estructuras de datos como arreglos, listas enlazadas y tablas hash contienen métodos, pero estos métodos están diseñados para facilitar la interacción y manipulación de los elementos almacenados; es decir, sus métodos _carecen de comportamiento significativo_.
+
+Aquí te presento algunos ejemplos de estructuras de datos simples:
+
+|Ejemplo 1|Ejemplo 2|Ejemplo 3|Ejemplo 4|
+|:---:|:---:|:---:|:---:|
+|![DataStructure_1](https://github.com/vanskarner/CleanMovie/assets/39975255/0c61b60a-2121-4bd6-8636-c97ff9cf7b41)|![DataStructure_2](https://github.com/vanskarner/CleanMovie/assets/39975255/cd98d316-9067-42da-b417-a923c08b9871)|![DataStructure_3](https://github.com/vanskarner/CleanMovie/assets/39975255/9c16a1b1-3d98-4b54-85c8-2d83e2634469)|![DataStructure_4](https://github.com/vanskarner/CleanMovie/assets/39975255/799d86e9-df1a-4d7f-a299-b3e34aa32041)|
+
+Por lo tanto, a partir de la descripción previa y los ejemplos mostrados, se puede distinguir lo siguiente:
+
+* Es preferible escoger los ejemplos 1 y 3 como sus alternativas.
+* En el ejemplo 2, puedes ver que hay un método que devuelve la misma estructura de datos.
+* El ejemplo 4 es curioso, porque se puede decir que parece mas un objeto porque sus atributos son privados; sin embargo, no aporta ningún comportamiento y los métodos que tiene están destinados solo a interactuar con sus elementos. 
+* En los elementos de las estructuras de datos no deben contener dependencias hacia objetos. En cambio, es posible tener una estructura de datos dentro de otra (aunque se sugiere que sea lo más simple posible).
+* En todos los casos, las estructuras de datos no deben tener métodos que conviertan de un formato a otro. No funcionan como un mapeador.
