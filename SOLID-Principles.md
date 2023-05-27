@@ -24,3 +24,19 @@ El objetivo del principio es asegurar que una subclase pueda usarse como su supe
 |:---:|:---:|
 |![L-Incorrect](https://github.com/vanskarner/CleanMovie/assets/39975255/7fbeea31-cccf-43cc-a676-4cc1cc2271b9)|![L-Correct](https://github.com/vanskarner/CleanMovie/assets/39975255/e4263512-39b6-4338-9efd-fb2fb50eb405)|
 |Disponemos de la representación de aves y sus métodos más comunes. El comportamiento del método `fly()` es esperado en las aves como Paloma y Cuervo, pero es inesperado en el caso del Pingüino, ya que no debería tener implementado dicho método. Esto incumple el principio, ya que la subclase (Pingüino) no se puede usar como su superclase (Ave).|Para cumplir este principio, se ha añadido la interface _FlyingBird_ que contiene el método `fly()` y ahora solo las aves que posean la capacidad de volar implementarían esta interface, por otro lado, la clase Pingüino solo implementaría de Ave|
+
+# Interface Segregation Principle
+Este principio establece que las interfaces deben ser específicas y coherentes para cada cliente, evitando la inclusión de funcionalidades innecesarias o confusas.
+
+|Ejemplo Incorrecto|Ejemplo Correcto|
+|:---:|:---:|
+|![I-Incorrect](https://github.com/vanskarner/CleanMovie/assets/39975255/6f660c49-d0a3-4aeb-bf76-d41b9112f254)|![I-Correct](https://github.com/vanskarner/CleanMovie/assets/39975255/f6f2907b-1ddc-49b6-b80e-e1c2b44f83ec)|
+|Tenemos la interface _Repository_ y dos clases que la implementan; sin embargo, el método `getRemoteItems()` no se usa en _LocalRepository_ y el método `getLocalItems()` no se usa en _RemoteRepository_. Esto indica un incumplimiento de este principio.|Para cumplir este principio, es necesario crear otra interface para dividir mejor las funcionalidades para cada implementación. Ahora tenemos la interface _LocalRepository_ y _RemoteRepository_, junto con sus respectivas implementaciones, donde los métodos son específicos y coherentes.|
+
+# Dependency Inversion Principle
+Este principio establece que las reglas de negocio no deben depender directamente de aquellos módulos o componentes encargados de detalles de implementación.
+
+|Ejemplo Incorrecto|Ejemplo Correcto|
+|:---:|:---:|
+|![D-Incorrect](https://github.com/vanskarner/CleanMovie/assets/39975255/abbd4482-73ab-4013-a6bd-89efb36f5734)|![D-Correct](https://github.com/vanskarner/CleanMovie/assets/39975255/d01e2151-7aad-4706-b220-c0fe2ef3488e)|
+|El caso de uso llama directamente a _CustomRemoteRepository_, lo cual implica que está consciente de los detalles de implementación de dicha clase, como el uso de frameworks o librerías para llevar a cabo sus funciones. Esto viola el principio mencionado.|Para cumplir este principio, usamos una interface _RemoteRepository_ como abstracción para evitar depender de los detalles específicos de implementación. Ahora son los detalles, como _CustomRemoteRepository_, los que dependen de la política de alto nivel.|
