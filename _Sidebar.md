@@ -12,7 +12,7 @@
 * Key Concepts
 	* [SOLID Principles](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles)
 	* [Objects vs Data Structures](https://github.com/vanskarner/CleanMovie/wiki/Objects-vs-Data-Structures)
-	* Data mappers
+	* [Data Mapper](https://github.com/vanskarner/CleanMovie/wiki/Data-Mapper)
 	* Presenters and Humble Objects
 	* Duplication
 * General Layers
