@@ -23,9 +23,13 @@ En una arquitectura limpia, cuando se menciona que las estructuras de datos _car
 
 Aquí te presento algunos ejemplos de estructuras de datos simples:
 
-|Ejemplo 1|Ejemplo 2|Ejemplo 3|Ejemplo 4|
-|:---:|:---:|:---:|:---:|
+|Ejemplo 1|Ejemplo 2|
+|:---:|:---:|
 |![DataStructure_1](https://github.com/vanskarner/CleanMovie/assets/39975255/0c61b60a-2121-4bd6-8636-c97ff9cf7b41)|![DataStructure_2](https://github.com/vanskarner/CleanMovie/assets/39975255/cd98d316-9067-42da-b417-a923c08b9871)|![DataStructure_3](https://github.com/vanskarner/CleanMovie/assets/39975255/9c16a1b1-3d98-4b54-85c8-2d83e2634469)|![DataStructure_4](https://github.com/vanskarner/CleanMovie/assets/39975255/799d86e9-df1a-4d7f-a299-b3e34aa32041)|
+
+|Ejemplo 3|Ejemplo 4|
+|:---:|:---:|
+|![DataStructure_3](https://github.com/vanskarner/CleanMovie/assets/39975255/9c16a1b1-3d98-4b54-85c8-2d83e2634469)|![DataStructure_4](https://github.com/vanskarner/CleanMovie/assets/39975255/799d86e9-df1a-4d7f-a299-b3e34aa32041)|
 
 Por lo tanto, a partir de la descripción previa y los ejemplos mostrados, se puede distinguir lo siguiente:
 
