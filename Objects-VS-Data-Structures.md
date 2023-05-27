@@ -19,7 +19,7 @@ Entonces conforme a lo anterior visto, podemos deducir que los dos elementos o c
 |Ejemplos|Casos de uso, Entidades de negocio, etc|DTO, Tablas de base de datos, modelos, etc|
 
 ## Sobre Estructuras de datos
-En una arquitectura limpia, cuando se menciona que las estructuras de datos: _carecen de comportamiento significativo_, no se refiere a que no tengan métodos, sino que sus métodos se limitan a interactuar y manipular los elementos almacenados en lugar de realizar acciones específicas. Por ejemplo, otras estructuras de datos como arreglos, listas enlazadas y tablas hash contienen métodos, pero estos métodos están diseñados para facilitar la interacción y manipulación de los elementos almacenados; es decir, sus métodos _carecen de comportamiento significativo_.
+En una arquitectura limpia, cuando se menciona que las estructuras de datos _carecen de comportamiento significativo_, no se refiere a que no tengan métodos, sino que sus métodos se limitan a interactuar y manipular los elementos almacenados en lugar de realizar acciones específicas. Por ejemplo, otras estructuras de datos como arreglos, listas enlazadas y tablas hash contienen métodos, pero estos métodos están diseñados para facilitar la interacción y manipulación de los elementos almacenados; es decir, sus métodos _carecen de comportamiento significativo_.
 
 Aquí te presento algunos ejemplos de estructuras de datos simples:
 
@@ -30,7 +30,7 @@ Aquí te presento algunos ejemplos de estructuras de datos simples:
 Por lo tanto, a partir de la descripción previa y los ejemplos mostrados, se puede distinguir lo siguiente:
 
 * Es preferible escoger los ejemplos 1 y 3 como sus alternativas.
-* En el ejemplo 2, puedes ver que hay un método que devuelve la misma estructura de datos.
-* El ejemplo 4 es curioso, porque se puede decir que parece mas un objeto porque sus atributos son privados; sin embargo, no aporta ningún comportamiento y los métodos que tiene están destinados solo a interactuar con sus elementos. 
-* En los elementos de las estructuras de datos no deben contener dependencias hacia objetos. En cambio, es posible tener una estructura de datos dentro de otra (aunque se sugiere que sea lo más simple posible).
+* En el ejemplo 2, hay un método que devuelve la misma estructura de datos con valores por defecto.
+* El ejemplo 4 es curioso, porque se puede decir que parece mas un objeto porque sus atributos son privados; sin embargo, no aporta ningún comportamiento y los métodos que tiene están destinados solo a interactuar con sus elementos. Por lo general evite usar esta forma.
+* Las estructuras de datos no deben contener dependencias hacia objetos. En cambio, es posible tener una estructura de datos dentro de otra (aunque se sugiere que sea lo más simple posible).
 * En todos los casos, las estructuras de datos no deben tener métodos que conviertan de un formato a otro. No funcionan como un mapeador.
