@@ -14,7 +14,7 @@
 	* [Objects vs Data Structures](https://github.com/vanskarner/CleanMovie/wiki/Objects-vs-Data-Structures)
 	* [Data Mapper](https://github.com/vanskarner/CleanMovie/wiki/Data-Mapper)
 	* Presenters and Humble Objects
-	* Duplication
+	* [Duplication](https://github.com/vanskarner/CleanMovie/wiki/Duplication)
 * General Layers
 	* Domain
 	* Interface adapters
