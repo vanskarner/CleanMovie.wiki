@@ -16,9 +16,9 @@
 	* Presenters and Humble Objects
 	* [Duplication](https://github.com/vanskarner/CleanMovie/wiki/Duplication)
 * General Layers
-	* Domain
-	* Interface adapters
-	* Technical Infrastructure
+	* [Domain](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#domain)
+	* [Interface adapters](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#interface-adapters)
+	* [Technical Infrastructure](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#interface-adapters)
 * Boundaries
 	* How to cross the boundaries between layers
 	* Threads
