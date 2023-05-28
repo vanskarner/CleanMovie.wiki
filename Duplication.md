@@ -1,4 +1,4 @@
-La duplicación de ciertos elementos de software no necesariamente implican una violación al principio DRY (Don't Repeat Yourself) mencionada en el libro The Pragmatic Programmer (1999) de Andrew Hunt and David Thomas. Existen 2 tipos de duplicación:
+La duplicación de ciertos elementos de software no necesariamente implican una violación al principio DRY (Don't Repeat Yourself) mencionada en el libro **The Pragmatic Programmer (1999)** de Andrew Hunt and David Thomas. Existen 2 tipos de duplicación:
 
 ||Duplicación Verdadera | Duplicación Falsa |
 |:---:|---|---|
