@@ -20,8 +20,8 @@
 	* [Interface adapters](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#interface-adapters)
 	* [Technical Infrastructure](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#interface-adapters)
 * Boundaries
-	* How to cross the boundaries between layers
-	* Threads
+	* [How to cross the boundaries between layers](https://github.com/vanskarner/CleanMovie/wiki/Boundaries#how-to-cross-the-boundaries-between-layers)
+	* [Threads](https://github.com/vanskarner/CleanMovie/wiki/Boundaries#threads)
 * Main Component
 * Code Decoupling
 * Transition from layers to components
