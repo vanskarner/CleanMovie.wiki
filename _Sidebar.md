@@ -23,7 +23,7 @@
 	* [How to cross the boundaries between layers](https://github.com/vanskarner/CleanMovie/wiki/Boundaries#how-to-cross-the-boundaries-between-layers)
 	* [Threads](https://github.com/vanskarner/CleanMovie/wiki/Boundaries#threads)
 * [Main Component](https://github.com/vanskarner/CleanMovie/wiki/Main-Component)
-* Code Decoupling
+* [Code Decoupling](https://github.com/vanskarner/CleanMovie/wiki/The-Code-Decoupling)
 * Transition from layers to components
 	* Principles of Component Cohesion
 	* Principles of Component Coupling
