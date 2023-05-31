@@ -27,7 +27,7 @@
 * Transition from layers to components
 	* Principles of Component Cohesion
 	* Principles of Component Coupling
-* Tests
+* [Testing](https://github.com/vanskarner/CleanMovie/wiki/Testing)
 ----------
 #### Characteristics of a Modern Clean Architecture
 ----------
