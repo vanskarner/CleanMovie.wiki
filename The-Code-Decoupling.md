@@ -32,7 +32,9 @@ Agrupación de todas las responsabilidades relacionadas con un componente en un 
 | Package by Component |
 | :---: |
 |![ByComponent](https://github.com/vanskarner/CleanMovie/assets/39975255/cb104bb7-1f47-4234-a9b7-0b7c9673c3dd)|
-| Las reglas de negocio (lógica empresarial) y el código de persistencia residen en un solo paquete para ofrecer servicios únicamente a través de una interfaz (abstracción). Esta interface se puede llamar **componente**, pero también considero valido llamarlo **servicio**, porque eso es justamente lo que ofrece un componente. El proyecto tiene un intento de este enfoque en su rama principal: [package_by_component](https://github.com/vanskarner/CleanMovie/tree/package_per_component) |
+| Las reglas de negocio (lógica empresarial) y el código de persistencia residen en un solo paquete para ofrecer servicios únicamente a través de una interfaz (abstracción). Esta interface se puede llamar **componente**, pero también considero valido llamarlo **servicio**, porque eso es justamente lo que ofrece un componente. |
+
+El proyecto tiene un intento de este enfoque en su rama principal: [package_by_component](https://github.com/vanskarner/CleanMovie/tree/package_per_component)
 
 ### Observation
 Aunque la esencia de este enfoque consiste en **"Agrupar la lógica empresarial y el código de persistencia en un solo componente"**, personalmente considero más apropiado decir **"Agrupar todas las responsabilidades relacionadas en un solo componente, excluyendo todo lo relacionado con la interfaz de usuario y los mecanismos de entrega"**. Menciono esto porque podría haber otros conceptos además del código de persistencia que podrían estar contenidos en ese componente de grano grueso.
