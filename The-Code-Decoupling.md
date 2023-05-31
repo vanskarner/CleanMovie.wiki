@@ -1,4 +1,4 @@
-Cuando tenemos que diseñar y aplicar un estilo arquitectónico al proyecto, podemos encontrarnos con estos enfoques:
+Al diseñar y aplicar un estilo arquitectónico al sistema, podemos recurrir a los siguientes enfoques:
 
 # Package by Layer
 Separamos nuestro código fuente en función de lo que hace desde una perspectiva técnica. Se distingue 2 formas:
@@ -8,10 +8,10 @@ Separamos nuestro código fuente en función de lo que hace desde una perspectiv
 | ![ByLayerStrict](https://github.com/vanskarner/CleanMovie/assets/39975255/113b378a-b01b-4017-887a-f6152922f2d8)| ![ByLayer](https://github.com/vanskarner/CleanMovie/assets/39975255/2d58dfbd-81d7-4469-b443-3086eda4e523) |
 | Las capas dependen únicamente de la capa inferior adyacente. Las flechas de dependencia siempre apuntan hacia abajo. | Las capas dependen de las políticas de alto nivel. El proyecto utiliza este enfoque en su rama: [package_by_layer](https://github.com/vanskarner/CleanMovie/tree/package_by_layer) |
 
-La idea central de este enfoque es: "Separar el código desde una perspectiva técnica", y eso es precisamente lo que se visualiza en cada diagrama.
+La idea central de este enfoque es: **"Separar el código desde una perspectiva técnica"**, y eso es precisamente lo que se visualiza en cada diagrama.
 
 # Package by Feature
-Separamos el código fuente en función de las características relacionadas con el dominio, también conocido como **organización por función de dominio** . Todo se coloca en un solo paquete en lugar de dividirse en múltiples paquetes.
+Separamos el código fuente en función de las características relacionadas con el dominio. Todo se coloca en un solo paquete en lugar de dividirse en múltiples paquetes.
 
 |Package by Feature|
 |:---:|
@@ -24,7 +24,7 @@ Organizamos el código teniendo en cuenta que el código base solo está compues
 |Ports and Adapters|
 |:---:|
 |![PortsAdapters](https://github.com/vanskarner/CleanMovie/assets/39975255/4a0fdc1e-280e-4377-a5f0-7625f6fabeda)|
-|Este ejemplo es similar al enfoque de paquete por capa en su segunda forma, pero utiliza los conceptos de puertos y adaptadores de la [arquitectura hexagonal .](https://web.archive.org/web/20060711221010/http://alistair.cockburn.us:80/index.php/Hexagonal_architecture)|
+|Este ejemplo es similar al enfoque de paquete por capa en su segunda forma, pero utiliza los conceptos de puertos y adaptadores de la [Arquitectura Hexagonal .](https://web.archive.org/web/20060711221010/http://alistair.cockburn.us:80/index.php/Hexagonal_architecture)|
 
 # Package by Component
 Agrupación de todas las responsabilidades relacionadas con un componente en un único paquete, con una visión centrada en el servicio. La lógica empresarial y el código de persistencia residen en un solo componente general, manteniendo la separación de preocupaciones dentro de este componente y separándolo del código relacionado con la interfaz de usuario.
