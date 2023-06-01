@@ -37,5 +37,5 @@
 ----------
 #### Not everything should be square
 ----------
-#### FAQ
+#### [FAQ](https://github.com/vanskarner/CleanMovie/wiki/Frequently-Asked-Questions-(FAQ))
 ----------
