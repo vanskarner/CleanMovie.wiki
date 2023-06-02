@@ -33,7 +33,7 @@
 ----------
 #### MVC, MVP and MVVM are NOT Architectures
 ----------
-#### The Context Matters
+#### [The Context Matters](https://github.com/vanskarner/CleanMovie/wiki/The-Context-Matters)
 ----------
 #### Not everything should be square
 ----------
