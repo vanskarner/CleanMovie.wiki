@@ -1,4 +1,4 @@
-En mi experiencia, he observado que con frecuencia se produce confusión al tratar a MVC, MVP y MVVM como arquitecturas de software en lugar de patrones de diseño. Lo he visto tanto en el desarrollo móvil como en el desarrollo web. Es importante destacar que estos patrones no definen una arquitectura completa, sino solo son una parte en la arquitectura de un software.
+Es común confundir a MVC, MVP y MVVM como arquitecturas de software en lugar de patrones de diseño, tanto en el desarrollo móvil como en el desarrollo web. Por lo tanto, es importante destacar que estos patrones no definen una arquitectura completa, sino que son simplemente una parte dentro de la arquitectura de un software.
 
 El siguiente diagrama es una representación simplificada de los patrones mas comúnmente usados:
 
@@ -37,15 +37,11 @@ John Gossman, principal creador de MVVM, en el título de su artículo práctica
 Microsoft aborda en detalle este patrón en el siguiente enlace (2022): https://learn.microsoft.com/en-us/dotnet/architecture/maui/mvvm
 
 ## Rastreando las posibles causas
+Posiblemente una de las razones mas comunes sea una interpretación anticipada de algunas personas al leer sobre temas de software. Por ejemplo, en los blogs de algunos de los expertos en el campo de desarrollo de software, podemos encontrar lo siguiente:
 
-Posiblemente una de las razones mas comunes sea una interpretación anticipada de los lectores al leer sobre temas de arquitectura. Por ejemplo, en los blogs de algunos de los expertos en el campo de desarrollo de software, podemos encontrar lo siguiente:
+<blockquote><p>MVP is an architecture that first appeared in IBM and more visibly at Taligent during the 1990's.</p><footer>- Martin Fowler,<cite><a href="https://martinfowler.com/eaaDev/uiArchs.html"> GUI Architectures</a></cite>, 2006</footer></blockquote>
 
-https://martinfowler.com/eaaDev/uiArchs.html#Model-view-presentermvp
-### Descripción de MVC como arquitectura en The Clean Architecture
-Humildemente creo que una de las razones que llevó a muchas personas a llamar _"Arquitectura"_ a estos patrones fue la siguiente línea en el tema de los **Adaptadores de Interfaz**
+<blockquote><p>It is this layer, for example, that will wholly contain the MVC architecture of a GUI.</p><footer>- Robert C. Martin (Uncle Bob), <cite><a href="https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html">The Clean Architecture</a></cite>,2012</footer></blockquote>
 
-<blockquote><p>It is this layer, for example, that will wholly contain the MVC architecture of a GUI.</p><footer>- Robert C. Martin (Uncle Bob), <cite><a href="https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html">The Clean Architecture</a></cite></footer></blockquote>
+Si nos enfocamos únicamente en los fragmentos "MVP is an architecture" y "the MVC architecture" de ambas citas, se podría concluir de manera anticipada que los autores se refieren a MVP y MVC como una arquitectura, después de todo. No obstante, es fundamental considerar la idea completa, ya que tanto Martin Fowler como Uncle Bob hacen referencia a la arquitectura de una GUI (Graphical User Interface), que constituye un enfoque estructurado para organizar y presentar información en relación con la GUI, representando tan solo una parte del sistema.
 
-Si nos enfocamos únicamente en el fragmento 'the MVC architecture', se podría concluir de manera anticipada que el autor se refiere a MVC como una arquitectura al final de cuentas. Sin embargo, es fundamental considerar la idea completa, es decir, 'the MVC architecture of a GUI', para comprender que se refiere a un enfoque estructurado para organizar y entregar información en relación a la interfaz gráfica de usuario. Dentro del ámbito de la arquitectura de un sistema, esto representa simplemente solo el detalle especifico de una parte del sistema que funciona como un mecanismo de entrega.
-
-Personalmente, pienso que hubiera sido mejor haber elegido otra forma de describir esa parte para evitar generar ambigüedad.
