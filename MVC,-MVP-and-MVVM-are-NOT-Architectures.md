@@ -4,10 +4,10 @@ El siguiente diagrama es una representación simplificada de los patrones mas co
 
 ![mvc-mvp-mvvm](https://github.com/vanskarner/CleanMovie/assets/39975255/5ecc14ee-4207-448a-a02e-8f170bc834db)
 
-## Razones de la confusión
+# Razones de la confusión
 Estas son posiblemente las principales razones por las cuales MVC, MVP y MVVM son denominados y considerados erróneamente como arquitecturas:
 
-### Terminología ambigua
+## Terminología ambigua
 La terminología utilizada en el desarrollo de software puede ser confusa y ambigua. A veces, los términos "patrón de diseño" y "arquitectura" se utilizan indistintamente, lo que puede llevar a una interpretación errónea para algunos lectores. Por ejemplo, en los blogs de algunos de los expertos en el campo de desarrollo de software, podemos encontrar lo siguiente:
 
 <blockquote><p>MVP is an architecture that first appeared in IBM and more visibly at Taligent during the 1990's.</p><footer>- Martin Fowler,<cite><a href="https://martinfowler.com/eaaDev/uiArchs.html"> GUI Architectures</a></cite>, 2006</footer></blockquote>
@@ -16,7 +16,7 @@ La terminología utilizada en el desarrollo de software puede ser confusa y ambi
 
 Si nos enfocamos únicamente en los fragmentos "MVP is an architecture" y "the MVC architecture" de ambas citas, se podría concluir de manera anticipada que los autores se refieren a MVP y MVC como una arquitectura, después de todo. No obstante, es fundamental considerar la idea completa, ya que tanto Martin Fowler como Uncle Bob hacen referencia a la "arquitectura de una GUI" (Graphical User Interface), que constituye un enfoque estructurado para organizar y presentar información en relación con la GUI, representando tan solo una parte del sistema de software.
 
-### Similitudes base
+## Similitudes en su base
 MVC, MVP y MVVM comparten ciertas características con la bases de la arquitectura, como la separación de responsabilidades y la organización de componentes, representando una guía para estructurar el código en aplicaciones. Estas similitudes pueden llevar a creer erróneamente que estos patrones constituyen una arquitectura completa por sí solos.
 
 # MVC, MVP y MVVM son patrones
