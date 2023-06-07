@@ -14,7 +14,7 @@ Principios que determinan la asignación de clases u otros artefactos de softwar
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
 </blockquote>
 
-Un componente debe estar compuesto por artefactos de software que comparten un propósito y una razón significativa para estar juntos, lo que permite que se publiquen de manera conjunta.
+Un componente debe estar compuesto por artefactos de software que comparten un propósito y una razón significativa para estar juntos para su publicación.
 
 ### CCP: Principio Común de Cierre
 <blockquote>
@@ -22,10 +22,28 @@ Un componente debe estar compuesto por artefactos de software que comparten un p
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
 </blockquote>
 
-Un componente debe tener el mínimo de cambios posibles frente a un cambio de requisitos, teniendo en cuenta una estrategia de cierre. 
+Un componente debe tener una estrategia de cierre para reducir al mínimo los cambios posibles frente a un cambio de requisitos.
 
 Este principio es una extensión de SRP, ya que se alinea con la afirmación: _"Un componente no debe tener múltiples razones para cambiar"_. Además, se relaciona con OCP, ya que se alinea con la afirmación: _"Reúne en un mismo componente aquello que esté cerrado a los mismos tipos de cambio"_.
 
 ### CRP: Principio Común de Reutilización
+<blockquote>
+<p>Don’t force users of a component to depend on things they don’t need.</p>
+<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
+</blockquote>
+
+Un componente debe contener artefactos de software que tiendan a ser reutilizados juntos, mientras que aquellos que no estén vinculados estrechamente entre sí no deben formar parte del componente.
+
+Este principio es una extension de ISP, ya que se alinea con la afirmación: _"No dependan de componentes que tienen clases o módulos que no necesite"_.
+
+### Tension Diagram of the Cohesion Principles
+
+El siguiente diagrama se creo en base al diagrama que se presenta en el libro "Clean Architecture" (2017) de Uncle Bob y solo se añadió algunos elementos. 
+
+![TensionDiagramCohesionPrinciples](https://github.com/vanskarner/CleanMovie/assets/39975255/6571f418-2417-44e4-8b82-1d52c891e8e1)
+
+Este diagrama representa los efectos conflictivos de los 3 principios de cohesión a la hora de estructurar componentes y nos sirve para identificar y equilibrar ciertas preocupaciones arquitectónicas. Es importante destacar la estructura de los componentes deben responder a la necesidad actual que esta mas relacionada con la forma en que se desarrolla y utiliza el proyecto que con su funcionalidad real.
+
+Por lo tanto, los componentes se ubicarán en diferentes posiciones del diagrama a medida que el sistema de software evolucione y madure con el tiempo.
 
 ## Principles of Component Coupling
