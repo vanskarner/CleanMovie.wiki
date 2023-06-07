@@ -48,3 +48,16 @@ El siguiente diagrama se creo en base al diagrama que se presenta en el libro "C
 Es importante destacar que la estructura de los componentes deben responder a la necesidad actual que esta mas relacionada con la forma en que se desarrolla y utiliza el proyecto que con su funcionalidad real. Por lo tanto, los componentes se ubicarán en diferentes posiciones del diagrama a medida que el sistema de software evolucione y madure con el tiempo.
 
 ## Principles of Component Coupling
+Principios que definen como se relacionan los componentes.
+
+### ADP: Principio de las dependencias acíclicas
+<blockquote>
+<p>Allow no cycles in the component dependency graph.</p>
+<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
+</blockquote>
+
+La relación de dependencia entre componentes debe estar libre de ciclos, ya sea mediante la creación de un nuevo componente o aplicando la inversión de dependencias a medida que la aplicación crece.
+
+### SDP: Principio de dependencias estables 
+### SAP: Principio de abstracciones estables
+
