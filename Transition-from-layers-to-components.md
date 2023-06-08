@@ -58,10 +58,11 @@ Principios que definen como se relacionan los componentes.
 
 La relación de dependencia entre componentes debe estar libre de ciclos, ya sea mediante la creación de un nuevo componente o aplicando la inversión de dependencias a medida que la aplicación crece.
 
-| Violación del principio | Solución 1: Crear un nuevo componente | Solución 2: Inversión de dependencias |
-| :---: | :---: | :---: |
-|![image](https://github.com/vanskarner/CleanMovie/assets/39975255/d42718b7-695d-4415-b0a4-81ab09344d13)|![image](https://github.com/vanskarner/CleanMovie/assets/39975255/96f578a6-9e67-4be1-829f-ab046149f3d9)|![image](https://github.com/vanskarner/CleanMovie/assets/39975255/6f8c50fc-1bfc-4bb5-841a-3a3c8fd637fa)|
-| Hay una un ciclo entre los componentes User, Image Analysis y Authorization que debe romperse. Es importante destacar que esta es solo una simple representación para ejemplificar el concepto. | Para romper este ciclo se puede crear un nuevo componente, y en este componente se ubica los elementos comunes para Image Analysis y Authorization, ahora dependerán ambos del nuevo componente Permissions | Otra forma para romper este ciclo es recurrir a la inversión de dependencias, en donde Image Analysis declara los servicios (Permissions) que necesita y otro componente (Authorization) las implementa. |
+|  | Representación |
+| --- | --- |
+| Violación del principio: Hay una un ciclo entre los componentes User, Image Analysis y Authorization que debe romperse. Es importante destacar que esta es solo una simple representación para ejemplificar el concepto. | ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/d42718b7-695d-4415-b0a4-81ab09344d13) |
+| Crear un nuevo componente: Para romper este ciclo se puede crear un nuevo componente, y en este componente se ubica los elementos comunes para Image Analysis y Authorization, ahora dependerán ambos del nuevo componente Permissions | ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/96f578a6-9e67-4be1-829f-ab046149f3d9) | 
+| Inversión de dependencias: Otra forma para romper este ciclo es recurrir a la inversión de dependencias, en donde Image Analysis declara los servicios (Permissions) que necesita y otro componente (Authorization) las implementa. | ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/6f8c50fc-1bfc-4bb5-841a-3a3c8fd637fa) | 
 
 ### SDP: Principio de dependencias estables 
 ### SAP: Principio de abstracciones estables
