@@ -56,7 +56,7 @@ Principios que definen como se relacionan los componentes.
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
 </blockquote>
 
-La relación de dependencia entre componentes debe estar libre de ciclos, ya sea mediante la creación de un nuevo componente o aplicando la inversión de dependencias para romper los ciclos.
+La dependencia entre componentes debe estar libre de ciclos, ya sea mediante la creación de un nuevo componente o aplicando la inversión de dependencias para romper los ciclos.
 
 | Violación del principio | Solución 1: Crear un nuevo componente |
 | :---: | :---: |
@@ -69,5 +69,22 @@ La relación de dependencia entre componentes debe estar libre de ciclos, ya sea
 | Otra forma de romper este ciclo es recurrir a la inversión de dependencias, donde el componente Image Analysis declara los servicios (Permissions) que necesita, y otro componente (Authorization) los implementa. |
 
 ### SDP: Principio de dependencias estables 
-### SAP: Principio de abstracciones estables
+<blockquote>
+<p>Depend in the direction of stability.</p>
+<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
+</blockquote>
 
+Cualquier componente volátil no debería depender de otro componente difícil de cambiar, ya que también se volverá complicado cambiarlo. La estabilidad es la métrica en SDP, donde un componente es estable cuando varios componentes dependen de él, y es inestable cuando no tiene componentes que lo utilicen.
+
+| Ejemplos |
+| :---: |
+| ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/4f75d249-c96a-4d96-907b-6b14197080bc) |
+
+Esta es la métrica para SDP:
+
+| | Expresión |
+| --- | --- |
+| Fórmula  | $I=\displaystyle\frac{Fan-out}{Fan-in + Fan-out}$ |
+| Especificacion | I: Instability <br> Fan-in: Number of external classes with incoming dependencies <br> Fan-out: Number of internal classes with outgoing dependencies<br><br>**Where**: <br>I : range [0,1] <br> I = 0 : Maximum stable component <br> I = 1 : Maximum unstable component |
+
+### SAP: Principio de abstracciones estables
