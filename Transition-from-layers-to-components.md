@@ -82,15 +82,14 @@ Cualquier componente volátil no debería depender de otro componente difícil d
 
 Esta es la métrica para SDP:
 
-| Metrica | Ejemplo: Aplicando la métrica en el componente User |
-| :---: | :---: |
-| $I=\displaystyle\frac{Fan-out}{Fan-in + Fan-out}$ | ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/9af34f0f-26e3-4a69-b0f4-5620fdd9c774) |
-| I: Instability <br> Fan-in: Number of external classes with incoming dependencies <br> Fan-out: Number of internal classes with outgoing dependencies<br><br>**Where**: <br>I : range [0,1] <br> I = 0 : Maximum stable component <br> I = 1 : Maximum unstable component | Fan-in: 3<br>Fan-out:1<br> $I=\displaystyle\frac{1}{3 + 1}$ -> $\displaystyle\frac{1}{4}$ -> 0.25|
-
-
-| | Expresión |
+| Formula| Descripción |
 | --- | --- |
-| Fórmula  | $I=\displaystyle\frac{Fan-out}{Fan-in + Fan-out}$ |
-| Especificacion | I: Instability <br> Fan-in: Number of external classes with incoming dependencies <br> Fan-out: Number of internal classes with outgoing dependencies<br><br>**Where**: <br>I : range [0,1] <br> I = 0 : Maximum stable component <br> I = 1 : Maximum unstable component |
+| $I=\displaystyle\frac{Fan-out}{Fan-in + Fan-out}$ | **I**: Instability <br> **Fan-in**: Number of external classes with incoming dependencies <br> **Fan-out**: Number of internal classes with outgoing dependencies<br><br>**Where**: <br>I : range [0,1] <br> I = 0 : Maximum stable component <br> I = 1 : Maximum unstable component |
+
+| Ejemplo: Aplicando la métrica en el componente User |
+| --- |
+|![image](https://github.com/vanskarner/CleanMovie/assets/39975255/9af34f0f-26e3-4a69-b0f4-5620fdd9c774)|
+|El valor de **Fan-in** es 3<br>El valor de **Fan-out** es 1<br><br>Por lo tanto:  $I=\displaystyle\frac{1}{3 + 1}$ -> $\displaystyle\frac{1}{4}$ -> 0.25<br><br>El componente User tiene una inestabilidad de 0.25 |
+
 
 ### SAP: Principio de abstracciones estables
