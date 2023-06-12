@@ -74,22 +74,22 @@ La dependencia entre componentes debe estar libre de ciclos, ya sea mediante la 
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
 </blockquote>
 
-Cualquier componente volátil no debería depender de otro componente difícil de cambiar, ya que también se volverá complicado cambiarlo. La estabilidad es la métrica en SDP, donde un componente es estable cuando varios componentes dependen de él, y es inestable cuando no tiene componentes que lo utilicen.
+Cualquier componente volátil no debería depender de otro componente difícil de cambiar, ya que también se volverá complicado cambiarlo.
 
-| Ejemplos |
-| :---: |
-| ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/4f75d249-c96a-4d96-907b-6b14197080bc) |
+SDP apunta a la estabilidad, donde un componente se considera estable cuando varios otros componentes dependen de él, mientras que se considera inestable cuando no tiene componentes que lo utilicen. Para este propósito, SDP cuenta con la fórmula llamada _**Inestabilidad (I)**_ y establece que <u>la métrica _**I**_ de un componente debe ser mayor que la métrica _**I**_ de los componentes de los cuales depende</u>.
 
-Esta es la métrica para SDP:
 
-| Formula| Descripción |
+| Métrica en SDP | Descripción |
 | --- | --- |
 | $I=\displaystyle\frac{Fan-out}{Fan-in + Fan-out}$ | **I**: Instability <br> **Fan-in**: Number of external classes with incoming dependencies <br> **Fan-out**: Number of internal classes with outgoing dependencies<br><br>**Where**: <br>I : range [0,1] <br> I = 0 : Maximum stable component <br> I = 1 : Maximum unstable component |
 
+| Ejemplos: Componentes Estables e Inestables |
+| :---: |
+| ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/4f75d249-c96a-4d96-907b-6b14197080bc) |
+
 | Ejemplo: Aplicando la métrica en el componente User |
 | --- |
-|![image](https://github.com/vanskarner/CleanMovie/assets/39975255/9af34f0f-26e3-4a69-b0f4-5620fdd9c774)|
-|El valor de **Fan-in** es 3<br>El valor de **Fan-out** es 1<br><br>Por lo tanto:  $I=\displaystyle\frac{1}{3 + 1}$ -> $\displaystyle\frac{1}{4}$ -> 0.25<br><br>El componente User tiene una inestabilidad de 0.25 |
-
+| ![ApplyingMetricInUser](https://github.com/vanskarner/CleanMovie/assets/39975255/ba15692d-9877-4ee3-a308-3b94167bba90) |
+| Métrica en Componente User:<br>El valor de **Fan-in** es 3<br>El valor de **Fan-out** es 1<br>Por lo tanto:  $I=\displaystyle\frac{1}{3 + 1}$ -> $\displaystyle\frac{1}{4}$ -> 0.25<br><br>El componente User tiene una inestabilidad de 0.25 |
 
 ### SAP: Principio de abstracciones estables
