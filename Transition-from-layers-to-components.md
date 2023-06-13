@@ -90,10 +90,10 @@ SDP apunta a la estabilidad, donde un componente se considera estable cuando var
 | Ejemplo: Aplicando la métrica en el componente User |
 | --- |
 | ![ApplyingMetricInUser](https://github.com/vanskarner/CleanMovie/assets/39975255/137312a4-ee26-4bd0-a00f-f4256a97745b) |
-| Métrica en Componente User:<br>El valor de **Fan-in** es 3<br>El valor de **Fan-out** es 1<br>Por lo tanto:  $I=\displaystyle\frac{1}{3 + 1}$ -> $\displaystyle\frac{1}{4}$ -> 0.25 <br><br>Es útil al diagramar ubicar los componentes cambiables (inestables) en la parte superior, como se muestra con los componentes de Presentación y Persistencia, porque si notamos flechas que apuntan hacia arriba, supondrían una violación al SDP. Esto se debe a que los componentes estables no deberían depender de componentes inestables. |
+| Métrica en Componente User:<br>El valor de **Fan-in** es 3<br>El valor de **Fan-out** es 1<br>Por lo tanto:  $I=\displaystyle\frac{1}{3 + 1}$ -> $\displaystyle\frac{1}{4}$ -> 0.25 <br><br>Es útil al diagramar ubicar los componentes cambiables (inestables) en la parte superior, como se muestra con los componentes de Presentación y Persistencia, porque si notamos flechas que apuntan hacia arriba, supondrían una violación al SDP y también de ADP. Esto se debe a que los componentes estables no deberían depender de componentes inestables. |
 
 |Violación de SDP |
 | :---: |
-|Imagina que tenemos un componente que se ha diseñado para ser Flexible, es decir, que se pueda reemplazar con facilidad cuando se requiera.Sin embargo deci |
+| Imagina que estas a cargo del componente Authentication, el cual es un componente diseñado para ser flexible y fácil de cambiar cuando sea necesario, sin embargo poco después alguien a cargo del componente User establece una dependencia hacia Authentication, ocasionando que cualquier cambio que se haga en Authentication pase tambien por otros cambios en los demas componentes. |
 
-### SAP: Principio de abstracciones estables
+### ADP: Principio de abstracciones estables
