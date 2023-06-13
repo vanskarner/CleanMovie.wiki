@@ -83,13 +83,17 @@ SDP apunta a la estabilidad, donde un componente se considera estable cuando var
 | --- | --- |
 | $I=\displaystyle\frac{Fan-out}{Fan-in + Fan-out}$ | **I**: Instability <br> **Fan-in**: Number of external classes with incoming dependencies <br> **Fan-out**: Number of internal classes with outgoing dependencies<br><br>**Where**: <br>I : range [0,1] <br> I = 0 : Maximum stable component <br> I = 1 : Maximum unstable component |
 
-| Ejemplos: Componentes Estables e Inestables |
+| Ejemplo: Componente Estable e Inestable |
 | :---: |
 | ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/4f75d249-c96a-4d96-907b-6b14197080bc) |
 
 | Ejemplo: Aplicando la métrica en el componente User |
 | --- |
-| ![ApplyingMetricInUser](https://github.com/vanskarner/CleanMovie/assets/39975255/ba15692d-9877-4ee3-a308-3b94167bba90) |
-| Métrica en Componente User:<br>El valor de **Fan-in** es 3<br>El valor de **Fan-out** es 1<br>Por lo tanto:  $I=\displaystyle\frac{1}{3 + 1}$ -> $\displaystyle\frac{1}{4}$ -> 0.25<br><br>El componente User tiene una inestabilidad de 0.25 |
+| ![ApplyingMetricInUser](https://github.com/vanskarner/CleanMovie/assets/39975255/137312a4-ee26-4bd0-a00f-f4256a97745b) |
+| Métrica en Componente User:<br>El valor de **Fan-in** es 3<br>El valor de **Fan-out** es 1<br>Por lo tanto:  $I=\displaystyle\frac{1}{3 + 1}$ -> $\displaystyle\frac{1}{4}$ -> 0.25 <br><br>Es útil al diagramar ubicar los componentes cambiables (inestables) en la parte superior, como se muestra con los componentes de Presentación y Persistencia, porque si notamos flechas que apuntan hacia arriba, supondrían una violación al SDP. Esto se debe a que los componentes estables no deberían depender de componentes inestables. |
+
+|Violación de SDP |
+| :---: |
+|Imagina que tenemos un componente que se ha diseñado para ser Flexible, es decir, que se pueda reemplazar con facilidad cuando se requiera.Sin embargo deci |
 
 ### SAP: Principio de abstracciones estables
