@@ -58,14 +58,14 @@ Principios que definen como se relacionan los componentes.
 
 La dependencia entre componentes debe estar libre de ciclos, ya sea mediante la creación de un nuevo componente o aplicando la inversión de dependencias para romper los ciclos.
 
-| Violación del principio | Solución 1: Crear un nuevo componente |
-| :---: | :---: |
-| ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/d42718b7-695d-4415-b0a4-81ab09344d13) | ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/96f578a6-9e67-4be1-829f-ab046149f3d9) |
+| Violación de ADP | Solución 1: Crear un nuevo componente |
+| --- | --- |
+| <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/d42718b7-695d-4415-b0a4-81ab09344d13" alt="ADP Violation" style="display: block; margin: auto;"></p> | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/96f578a6-9e67-4be1-829f-ab046149f3d9" alt="ADP Solution 1" style="display: block; margin: auto;"></p> |
 | Las flechas rojas denotan un ciclo entre los componentes User, Image Analysis y Authorization. Es importante destacar que esta es solo una simple representación para ejemplificar el concepto. | Para romper este ciclo, se puede crear un nuevo componente en el cual se ubicarían los elementos comunes para Image Analysis y Authorization. De esta manera, ambos componentes dependerían del nuevo componente Permissions |
 
 | Solución 2: Inversión de dependencias |
-| :---: |
-| ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/6f8c50fc-1bfc-4bb5-841a-3a3c8fd637fa) |
+| --- |
+| <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6f8c50fc-1bfc-4bb5-841a-3a3c8fd637fa" alt="ADP Solution 2" style="display: block; margin: auto;"></p> |
 | Otra forma de romper este ciclo es recurrir a la inversión de dependencias, donde el componente Image Analysis declara los servicios (Permissions) que necesita, y otro componente (Authorization) los implementa. |
 
 ### SDP: Principio de dependencias estables 
@@ -92,8 +92,14 @@ SDP apunta a la estabilidad, donde un componente se considera estable cuando var
 | ![ApplyingMetricInUser](https://github.com/vanskarner/CleanMovie/assets/39975255/137312a4-ee26-4bd0-a00f-f4256a97745b) |
 | Métrica en Componente User:<br>El valor de **Fan-in** es 3<br>El valor de **Fan-out** es 1<br>Por lo tanto:  $I=\displaystyle\frac{1}{3 + 1}$ -> $\displaystyle\frac{1}{4}$ -> 0.25 <br><br>Es útil al diagramar ubicar los componentes cambiables (inestables) en la parte superior, como se muestra con los componentes de Presentación y Persistencia, porque si notamos flechas que apuntan hacia arriba, supondrían una violación al SDP y también de ADP. Esto se debe a que los componentes estables no deberían depender de componentes inestables. |
 
-|Violación de SDP |
-| :---: |
-| Imagina que estas a cargo del componente Authentication, el cual es un componente diseñado para ser flexible y fácil de cambiar cuando sea necesario, sin embargo poco después alguien a cargo del componente User establece una dependencia hacia Authentication, ocasionando que cualquier cambio que se haga en Authentication pase tambien por otros cambios en los demas componentes. |
+| Violación de SDP |
+| --- |
+| El componente Authentication es un componente diseñado para ser fácilmente modificable (inestable) cuando sea necesario. Sin embargo, alguien a cargo del componente User ha establecido una dependencia hacia Authentication, lo cual provoca que cualquier cambio en Authentication tenga un impacto en User y en sus dependientes. Además, si comparamos las métricas de 0.33 para User y de 1 para Authentication, esto indica una violación de SDP |
+| <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/16b4cce7-e5b5-41d0-b741-6b58bf169d0b" alt="SDP Violation" style="display: block; margin: auto;"></p> |
 
-### ADP: Principio de abstracciones estables
+| Solución al problema anterior |
+| --- |
+| Podemos solucionar este problema aplicando la inversión de dependencias, lo que resultaría en la creación de un nuevo componente abstracto llamado GeneralServices. En este componente abstracto, colocamos la abstracción que utilizará User y la que implementará Authentication, de manera que las métricas para cada componente concuerdan. Estos componentes abstractos son una táctica común en lenguajes de tipado estático como C# y Java, pero no existen en lenguajes de tipado dinámico como JavaScript y Python, ya que no lo requieren. |
+| <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/37c59b92-2ba7-4f90-b52d-4bf9188b7966" alt="SDP Solution" style="display: block; margin: auto;"></p> |
+
+### SAP: Principio de abstracciones estables
