@@ -108,7 +108,6 @@ SDP apunta a la estabilidad, donde un componente se considera estable cuando var
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
 </blockquote>
 
-Un componente estable encapsula las políticas de alto nivel y debe incluir interfaces, clases abstractas u otros artefactos abstractos que permitan su extensión, con el fin de garantizar un cierto grado de flexibilidad. Por otro lado, un componente inestable debe ser concreto e incluir el software volátil que puede ser cambiado con facilidad.
-
+Un componente estable encapsula las políticas de alto nivel y debe incluir interfaces, clases abstractas u otros artefactos abstractos que permitan su extensión, proporcionando así flexibilidad. Por otro lado, un componente inestable debe ser concreto e incluir el software volátil que se puede cambiar fácilmente.
 
 Este principio en conjunto con SDP son una extensión de DIP para los componentes.
