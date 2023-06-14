@@ -78,7 +78,6 @@ Cualquier componente volátil no debería depender de otro componente difícil d
 
 SDP apunta a la estabilidad, donde un componente se considera estable cuando varios otros componentes dependen de él, mientras que se considera inestable cuando no tiene componentes que lo utilicen. Para este propósito, SDP cuenta con la fórmula llamada _**Inestabilidad (I)**_ y establece que <u>la métrica _**I**_ de un componente debe ser mayor que la métrica _**I**_ de los componentes de los cuales depende</u>.
 
-
 | Métrica en SDP | Descripción |
 | --- | --- |
 | $I=\displaystyle\frac{Fan-out}{Fan-in + Fan-out}$ | **I**: Instability <br> **Fan-in**: Number of external classes with incoming dependencies <br> **Fan-out**: Number of internal classes with outgoing dependencies<br><br>**Where**: <br>I : range [0,1] <br> I = 0 : Maximum stable component <br> I = 1 : Maximum unstable component |
@@ -111,3 +110,9 @@ SDP apunta a la estabilidad, donde un componente se considera estable cuando var
 Un componente estable encapsula las políticas de alto nivel y debe incluir interfaces, clases abstractas u otros artefactos abstractos que permitan su extensión, proporcionando así flexibilidad. Por otro lado, un componente inestable debe ser concreto e incluir el software volátil que se puede cambiar fácilmente.
 
 Este principio en conjunto con SDP son una extensión de DIP para los componentes.
+
+SAP cuenta con la fórmula Abstractness (A) y su valor representa la proporción de interfaces y clases abstractas en un componente en relación al número total de clases en el componente.
+
+| Métrica en SAP | Descripción |
+| --- | --- |
+| $A=\displaystyle\frac{Na}{Nc}$ | **A**: Abstractness<br> **Na**: Number of abstract classes and interfaces in the component <br> **Nc**: Number of classes in the component<br><br>**Where**: <br>A : range [0,1] <br> A = 0 : El componente no tiene clases abstractas <br> A = 1 : El componente solo contiene clases abstractas |
