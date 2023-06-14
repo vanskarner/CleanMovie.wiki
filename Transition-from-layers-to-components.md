@@ -103,3 +103,12 @@ SDP apunta a la estabilidad, donde un componente se considera estable cuando var
 | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/37c59b92-2ba7-4f90-b52d-4bf9188b7966" alt="SDP Solution" style="display: block; margin: auto;"></p> |
 
 ### SAP: Principio de abstracciones estables
+<blockquote>
+<p>A component should be as abstract as it is stable.</p>
+<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
+</blockquote>
+
+Un componente estable encapsula las políticas de alto nivel y debe incluir interfaces, clases abstractas u otros artefactos abstractos que permitan su extensión, con el fin de garantizar un cierto grado de flexibilidad. Por otro lado, un componente inestable debe ser concreto e incluir el software volátil que puede ser cambiado con facilidad.
+
+
+Este principio en conjunto con SDP son una extensión de DIP para los componentes.
