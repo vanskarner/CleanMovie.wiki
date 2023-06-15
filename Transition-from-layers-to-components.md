@@ -115,4 +115,23 @@ SAP cuenta con la fórmula Abstractness (A) y su valor representa la proporción
 
 | Métrica en SAP | Descripción |
 | --- | --- |
-| $A=\displaystyle\frac{Na}{Nc}$ | **A**: Abstractness<br> **Na**: Number of abstract classes and interfaces in the component <br> **Nc**: Number of classes in the component<br><br>**Where**: <br>A : range [0,1] <br> A = 0 : El componente no tiene clases abstractas <br> A = 1 : El componente solo contiene clases abstractas |
+| $A=\displaystyle\frac{Na}{Nc}$ | **A**: Abstractness<br> **Na**: Number of abstract classes and interfaces in the component <br> **Nc**: Number of classes in the component<br><br>**Where**: <br>A : range [0,1] <br> A = 0 : Maximum concrete component <br> A = 1 : Maximum abstract component |
+
+### Instability/Abstractness Graph
+Este gráfico nos permite saber a qué zonas debemos apuntar (zona verde) y qué zonas debemos evitar (zona roja) al distribuir las métricas de los componentes basándonos en los principios de inestabilidad y abstracción.
+
+![Inestabilidad-Abstraccion](https://github.com/vanskarner/CleanMovie/assets/39975255/aa2c97a8-0ad0-46f4-a76a-ed717a829c3d)
+
+**Zonas de Exclusión**: Por lo general evite que sus componentes se encuentren en la zona de dolor y la zona Inutilidad.
+* Zona de dolor: Los componentes ubicados aquí son difíciles de cambiar y extender. En esta área se pueden encontrar esquemas de bases de datos, bibliotecas de utilidades, entre otros.
+* Zona de Inutilidad: Los componentes ubicados aquí son entidades de software sin usar porque son muy abstractos y sin dependientes. En esta área se pueden encontrar interfaces que nunca fueron implementadas.
+
+**La Secuencia Principal**: Es la zona más deseable donde se deben ubicar los componentes. Debemos apuntar a los extremos de la secuencia principal (puntos verdes) o cerca de esta (línea verde).
+
+Los componentes ubicados en la secuencia principal mantienen un equilibrio necesario que se puede medir:
+
+| Métrica Distancia de la Secuencia Principal | Descripción |
+| --- | --- |
+| $D= \left\|A+I-1\right\|$ | **D**: Distancia de la Secuencia Principal <br> **A**: Métrica SAP<br>**I**: Métrica SDP<br><br>**Where**: <br>D : range [0,1] <br> D = 0 : El componente está directamente en la secuencia principal <br> D = 1 : El componente está lo más lejos posible de la secuencia principal |
+
+Si la métrica D de un componente es cercano a cero, es recomendable revisarlo y, de ser necesario, reestructurarlo.
