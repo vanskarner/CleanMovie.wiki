@@ -88,7 +88,7 @@ SDP apunta a la estabilidad, donde un componente se considera estable cuando var
 
 | Ejemplo: Aplicando la métrica en el componente User |
 | --- |
-| ![ApplyingMetricInUser](https://github.com/vanskarner/CleanMovie/assets/39975255/137312a4-ee26-4bd0-a00f-f4256a97745b) |
+| ![ApplyingSDP](https://github.com/vanskarner/CleanMovie/assets/39975255/7e3c67ac-f3d0-4e81-9043-3eadbb584472) |
 | Métrica en Componente User:<br>El valor de **Fan-in** es 3<br>El valor de **Fan-out** es 1<br>Por lo tanto:  $I=\displaystyle\frac{1}{3 + 1}$ -> $\displaystyle\frac{1}{4}$ -> 0.25 <br><br>Es útil al diagramar ubicar los componentes cambiables (inestables) en la parte superior, como se muestra con los componentes de Presentación y Persistencia, porque si notamos flechas que apuntan hacia arriba, supondrían una violación al SDP y también de ADP. Esto se debe a que los componentes estables no deberían depender de componentes inestables. |
 
 | Violación de SDP |
