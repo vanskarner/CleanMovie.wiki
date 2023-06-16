@@ -140,3 +140,8 @@ Los componentes ubicados en la secuencia principal mantienen un equilibrio neces
 | $D= \left\|A+I-1\right\|$ | **D**: Distancia de la Secuencia Principal <br> **A**: Métrica SAP<br>**I**: Métrica SDP<br><br>**Where**: <br>D : range [0,1] <br> D = 0 : El componente está directamente en la secuencia principal <br> D = 1 : El componente está lo más lejos posible de la secuencia principal |
 
 Si la métrica D de un componente es cercano a cero, es recomendable revisarlo y, de ser necesario, reestructurarlo.
+
+| Ejemplo: Calculando la Métrica de Distancia de la Secuencia Principal en el componente User  |
+| --- |
+| Métrica en Componente User:<br>El valor de **A** es 1<br>El valor de **I** es 0.25<br>Por lo tanto:  $D= \left\|1+0.25-1\right\|$ -> 0.25 |
+| ![DistanciaSecuenciaPrincipal](https://github.com/vanskarner/CleanMovie/assets/39975255/2a65248a-8089-4f6d-90ab-cd01ac588731) |
