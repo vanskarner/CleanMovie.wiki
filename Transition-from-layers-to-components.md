@@ -3,7 +3,7 @@ Como mencioné anteriormente en el tema de [Transición](https://github.com/vans
 Un componente es la agrupación de clases, módulos u otros artefactos de software que tienen un propósito determinado en un sistema y que se vinculan juntos en un solo ejecutable.
 
 # Principios de Componentes
-Uncle Bob, en su libro "Clean Architecture" (2017), menciona que estos principios nos indican "cómo colocar las habitaciones en los edificios", donde el edificio representa el sistema de software y las habitaciones representan los componentes.
+Son principios que nos indican cómo construir y relacionar componentes en un arquitectura. Uncle Bob, en su libro "Clean Architecture: A Craftsman’s Guide to Software Structure and Design" (2017), menciona que estos principios nos indican "cómo colocar las habitaciones en los edificios", donde el edificio representa el sistema de software y las habitaciones representan los componentes.
 
 # Principles of Component Cohesion
 Principios que determinan la asignación de clases u otros artefactos de software en un componente.
@@ -11,7 +11,7 @@ Principios que determinan la asignación de clases u otros artefactos de softwar
 ## REP: Principio de Equivalencia de Reutilización/Liberación
 <blockquote>
 <p>The granule of reuse is the granule of release.</p>
-<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
+<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
 Un componente debe estar compuesto por artefactos de software que comparten un propósito y una razón significativa para estar juntos para su publicación.
@@ -19,7 +19,7 @@ Un componente debe estar compuesto por artefactos de software que comparten un p
 ## CCP: Principio Común de Cierre
 <blockquote>
 <p>Gather into components those classes that change for the same reasons and at the same times. Separate into different components those classes that change at different times and for different reasons.</p>
-<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
+<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
 Un componente debe tener una estrategia de cierre para reducir al mínimo los cambios posibles frente a un cambio de requisitos. Este principio es una extensión de SRP, ya que se alinea con la afirmación: _"Un componente no debe tener múltiples razones para cambiar"_. Además, se relaciona con OCP, ya que se alinea con la afirmación: _"Reúne en un mismo componente aquello que esté cerrado a los mismos tipos de cambio"_.
@@ -27,14 +27,14 @@ Un componente debe tener una estrategia de cierre para reducir al mínimo los ca
 ## CRP: Principio Común de Reutilización
 <blockquote>
 <p>Don’t force users of a component to depend on things they don’t need.</p>
-<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
+<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
 Un componente debe contener artefactos de software que tiendan a ser reutilizados juntos, mientras que aquellos que no estén vinculados estrechamente entre sí no deben formar parte del componente. Este principio es una extensión de ISP, ya que se alinea con la afirmación: _"No dependan de componentes que tienen clases o módulos que no necesite"_.
 
 ## Tension Diagram of the Cohesion Principles
 
-El siguiente diagrama se creo en base al diagrama que se presenta en el libro "Clean Architecture" (2017) de Uncle Bob y solo se añadió algunos elementos. 
+El siguiente diagrama se creo en base al diagrama que se presenta en el libro "Clean Architecture: A Craftsman’s Guide to Software Structure and Design" (2017) de Uncle Bob y solo se añadió algunos elementos. 
 
 | Diagrama |
 | --- |
@@ -49,7 +49,7 @@ Principios que definen como se relacionan los componentes.
 ## ADP: Principio de las dependencias acíclicas
 <blockquote>
 <p>Allow no cycles in the component dependency graph.</p>
-<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
+<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
 La dependencia entre componentes debe estar libre de ciclos, ya sea mediante la creación de un nuevo componente o aplicando la inversión de dependencias para romper los ciclos.
@@ -67,7 +67,7 @@ La dependencia entre componentes debe estar libre de ciclos, ya sea mediante la 
 ## SDP: Principio de dependencias estables 
 <blockquote>
 <p>Depend in the direction of stability.</p>
-<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
+<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
 Cualquier componente volátil no debería depender de otro componente difícil de cambiar, ya que también se volverá complicado cambiarlo. SDP apunta a la estabilidad, donde un componente se considera estable cuando varios otros componentes dependen de él, mientras que se considera inestable cuando no tiene componentes que lo utilicen. 
@@ -77,7 +77,7 @@ Cualquier componente volátil no debería depender de otro componente difícil d
 | ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/4f75d249-c96a-4d96-907b-6b14197080bc) |
 
 ### Métrica de SDP
-SDP cuenta con la fórmula llamada _**Inestabilidad (I)**_ y establece que <u>la métrica _**I**_ de un componente debe ser mayor que la métrica _**I**_ de los componentes de los cuales depende</u>.
+SDP cuenta con la fórmula llamada _**Inestabilidad (I)**_ y establece que la métrica _**I**_ de un componente debe ser mayor que la métrica _**I**_ de los componentes de los cuales depende.
 
 | Métrica en SDP | Descripción |
 | --- | --- |
@@ -101,7 +101,7 @@ SDP cuenta con la fórmula llamada _**Inestabilidad (I)**_ y establece que <u>la
 ## SAP: Principio de abstracciones estables
 <blockquote>
 <p>A component should be as abstract as it is stable.</p>
-<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
+<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
 Un componente estable debe ser abstracto para permitir su extensión a través del uso de interfaces, clases abstractas u otros artefactos abstractos, y está orientado a encapsular políticas de alto nivel.Por otro lado, un componente inestable debe ser concreto e incluir el software volátil que se puede cambiar fácilmente. SAP en conjunto con SDP son una extensión de DIP para los componentes.
