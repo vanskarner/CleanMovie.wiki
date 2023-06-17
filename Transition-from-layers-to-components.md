@@ -104,7 +104,9 @@ SDP cuenta con la fórmula llamada _**Inestabilidad (I)**_ y establece que la m�
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
-Un componente estable debe ser abstracto para permitir su extensión a través del uso de interfaces, clases abstractas u otros artefactos abstractos, y está orientado a encapsular políticas de alto nivel.Por otro lado, un componente inestable debe ser concreto e incluir el software volátil que se puede cambiar fácilmente. SAP en conjunto con SDP son una extensión de DIP para los componentes.
+Un componente estable debe ser abstracto para permitir su extensión a través del uso de interfaces, clases abstractas u otros artefactos abstractos, y está orientado a encapsular políticas de alto nivel. Por otro lado, un componente inestable debe ser concreto e incluir el software volátil que se puede cambiar fácilmente. 
+
+SAP en conjunto con SDP son una extensión de DIP para los componentes.
 
 ### Métrica en SAP
 SAP cuenta con la fórmula Abstractness (A) y su valor representa la proporción de interfaces y clases abstractas en un componente en relación al número total de clases en el componente.
@@ -113,7 +115,7 @@ SAP cuenta con la fórmula Abstractness (A) y su valor representa la proporción
 | --- | --- |
 | $A=\displaystyle\frac{Na}{Nc}$ | **A**: Abstractness<br> **Na**: Number of abstract classes and interfaces in the component <br> **Nc**: Number of classes in the component<br><br>**Where**: <br>A : range [0,1] <br> A = 0 : Maximum concrete component <br> A = 1 : Maximum abstract component |
 
-| Ejemplo calculando la métrica en el componente User |
+| Ejemplo: Calculando la métrica en el componente User |
 | --- |
 | Métrica en Componente User:<br>El valor de **Na** es 3<br>El valor de **Nc** es 3<br>Por lo tanto:  $A=\displaystyle\frac{3}{3}$ -> 1 <br><br>Se puede observar que los componentes "User" y "Publication" son tan estables como abstractos. Esta abstracción les permite ser extendidos y además, estos componentes incluyen las políticas de alto nivel. |
 | ![SAP_Example](https://github.com/vanskarner/CleanMovie/assets/39975255/90556a87-9662-4933-9d40-e448766009ad) |
