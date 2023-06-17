@@ -22,7 +22,7 @@ Un componente debe estar compuesto por artefactos de software que comparten un p
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
-Un componente debe tener una estrategia de cierre para reducir al mínimo los cambios posibles frente a un cambio de requisitos. Este principio es una extensión de SRP, ya que se alinea con la afirmación: _"Un componente no debe tener múltiples razones para cambiar"_. Además, se relaciona con OCP, ya que se alinea con la afirmación: _"Reúne en un mismo componente aquello que esté cerrado a los mismos tipos de cambio"_.
+Un componente debe tener una estrategia de cierre para reducir al mínimo los cambios posibles frente a un cambio de requisitos. Este principio es una extensión de SRP, ya que se alinea con la premisa: _"Un componente no debe tener múltiples razones para cambiar"_. Además, se relaciona con OCP, ya que se alinea con la premisa: _"Reúne en un mismo componente aquello que esté cerrado a los mismos tipos de cambio"_.
 
 ## CRP: Principio Común de Reutilización
 <blockquote>
@@ -30,7 +30,7 @@ Un componente debe tener una estrategia de cierre para reducir al mínimo los ca
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
-Un componente debe contener artefactos de software que tiendan a ser reutilizados juntos, mientras que aquellos que no estén vinculados estrechamente entre sí no deben formar parte del componente. Este principio es una extensión de ISP, ya que se alinea con la afirmación: _"No dependan de componentes que tienen clases o módulos que no necesite"_.
+Un componente debe contener artefactos de software que tiendan a ser reutilizados juntos, mientras que aquellos que no estén vinculados estrechamente entre sí no deben formar parte del componente. Este principio es una extensión de ISP, ya que se alinea con la premisa: _"No dependan de componentes que tienen clases o módulos que no necesite"_.
 
 ## Tension Diagram of the Cohesion Principles
 
@@ -79,11 +79,11 @@ Cualquier componente volátil no debería depender de otro componente difícil d
 ### Métrica de SDP
 SDP cuenta con la fórmula llamada _**Inestabilidad (I)**_ y establece que la métrica _**I**_ de un componente debe ser mayor que la métrica _**I**_ de los componentes de los cuales depende.
 
-| Métrica en SDP | Descripción |
+| Fórmula | Descripción |
 | --- | --- |
 | $I=\displaystyle\frac{Fan-out}{Fan-in + Fan-out}$ | **I**: Instability <br> **Fan-in**: Number of external classes with incoming dependencies <br> **Fan-out**: Number of internal classes with outgoing dependencies<br><br>**Where**: <br>I : range [0,1] <br> I = 0 : Maximum stable component <br> I = 1 : Maximum unstable component |
 
-| Ejemplo: Aplicando la métrica en el componente User |
+| Ejemplo: Calculando la métrica en el componente User |
 | --- |
 | Métrica en Componente User:<br>El valor de **Fan-in** es 3<br>El valor de **Fan-out** es 1<br>Por lo tanto:  $I=\displaystyle\frac{1}{3 + 1}$ -> $\displaystyle\frac{1}{4}$ -> 0.25 <br><br>Es útil al diagramar ubicar los componentes cambiables (inestables) en la parte superior, como se muestra con los componentes de Presentación y Persistencia, porque si notamos flechas que apuntan hacia arriba, supondrían una violación al SDP y también de ADP. Esto se debe a que los componentes estables no deberían depender de componentes inestables. |
 | ![ApplyingSDP](https://github.com/vanskarner/CleanMovie/assets/39975255/7e3c67ac-f3d0-4e81-9043-3eadbb584472) |
@@ -109,11 +109,11 @@ Un componente estable debe ser abstracto para permitir su extensión a través d
 ### Métrica en SAP
 SAP cuenta con la fórmula Abstractness (A) y su valor representa la proporción de interfaces y clases abstractas en un componente en relación al número total de clases en el componente.
 
-| Métrica en SAP | Descripción |
+| Fórmula | Descripción |
 | --- | --- |
 | $A=\displaystyle\frac{Na}{Nc}$ | **A**: Abstractness<br> **Na**: Number of abstract classes and interfaces in the component <br> **Nc**: Number of classes in the component<br><br>**Where**: <br>A : range [0,1] <br> A = 0 : Maximum concrete component <br> A = 1 : Maximum abstract component |
 
-| Ejemplo calculando la metrica en el componente User |
+| Ejemplo calculando la métrica en el componente User |
 | --- |
 | Métrica en Componente User:<br>El valor de **Na** es 3<br>El valor de **Nc** es 3<br>Por lo tanto:  $A=\displaystyle\frac{3}{3}$ -> 1 <br><br>Se puede observar que los componentes "User" y "Publication" son tan estables como abstractos. Esta abstracción les permite ser extendidos y además, estos componentes incluyen las políticas de alto nivel. |
 | ![SAP_Example](https://github.com/vanskarner/CleanMovie/assets/39975255/90556a87-9662-4933-9d40-e448766009ad) |
