@@ -22,9 +22,7 @@ Un componente debe estar compuesto por artefactos de software que comparten un p
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
 </blockquote>
 
-Un componente debe tener una estrategia de cierre para reducir al mínimo los cambios posibles frente a un cambio de requisitos.
-
-Este principio es una extensión de SRP, ya que se alinea con la afirmación: _"Un componente no debe tener múltiples razones para cambiar"_. Además, se relaciona con OCP, ya que se alinea con la afirmación: _"Reúne en un mismo componente aquello que esté cerrado a los mismos tipos de cambio"_.
+Un componente debe tener una estrategia de cierre para reducir al mínimo los cambios posibles frente a un cambio de requisitos. Este principio es una extensión de SRP, ya que se alinea con la afirmación: _"Un componente no debe tener múltiples razones para cambiar"_. Además, se relaciona con OCP, ya que se alinea con la afirmación: _"Reúne en un mismo componente aquello que esté cerrado a los mismos tipos de cambio"_.
 
 ## CRP: Principio Común de Reutilización
 <blockquote>
@@ -32,9 +30,7 @@ Este principio es una extensión de SRP, ya que se alinea con la afirmación: _"
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture</cite>, 2017</footer>
 </blockquote>
 
-Un componente debe contener artefactos de software que tiendan a ser reutilizados juntos, mientras que aquellos que no estén vinculados estrechamente entre sí no deben formar parte del componente.
-
-Este principio es una extension de ISP, ya que se alinea con la afirmación: _"No dependan de componentes que tienen clases o módulos que no necesite"_.
+Un componente debe contener artefactos de software que tiendan a ser reutilizados juntos, mientras que aquellos que no estén vinculados estrechamente entre sí no deben formar parte del componente. Este principio es una extensión de ISP, ya que se alinea con la afirmación: _"No dependan de componentes que tienen clases o módulos que no necesite"_.
 
 ## Tension Diagram of the Cohesion Principles
 
@@ -42,8 +38,8 @@ El siguiente diagrama se creo en base al diagrama que se presenta en el libro "C
 
 | Diagrama |
 | --- |
+| Este diagrama representa los efectos conflictivos de los 3 principios de cohesión a la hora de estructurar componentes y nos sirve para identificar y equilibrar ciertas preocupaciones arquitectónicas. Por ejemplo, si nos centramos únicamente en los principios de CCP y CRP, el resultado será un componente difícil de reutilizar. También se destaca que seguir los principios de REP y CCP aumentan el tamaño del componente, mientras que seguir el principio de CRP hace lo opuesto. |
 |![TensionDiagramCohesionPrinciples](https://github.com/vanskarner/CleanMovie/assets/39975255/6571f418-2417-44e4-8b82-1d52c891e8e1)|
-| Este diagrama representa los efectos conflictivos de los 3 principios de cohesión a la hora de estructurar componentes y nos sirve para identificar y equilibrar ciertas preocupaciones arquitectónicas. Por ejemplo, si nos centramos únicamente en los principios de CCP y CRP, el resultado será un componente difícil de reutilizar. También se destaca que seguir los principios de REP y CCP aumentan el tamaño del componente, mientras que seguir el principio de CRP hace lo opuesto.|
 
 Es importante destacar que la estructura de los componentes deben responder a la necesidad actual que esta mas relacionada con la forma en que se desarrolla y utiliza el proyecto que con su funcionalidad real. Por lo tanto, los componentes se ubicarán en diferentes posiciones del diagrama a medida que el sistema de software evolucione y madure con el tiempo.
 
@@ -60,13 +56,13 @@ La dependencia entre componentes debe estar libre de ciclos, ya sea mediante la 
 
 | Violación de ADP | Solución 1: Crear un nuevo componente |
 | --- | --- |
-| <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/d42718b7-695d-4415-b0a4-81ab09344d13" alt="ADP Violation" style="display: block; margin: auto;"></p> | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/96f578a6-9e67-4be1-829f-ab046149f3d9" alt="ADP Solution 1" style="display: block; margin: auto;"></p> |
 | Las flechas rojas denotan un ciclo entre los componentes User, Image Analysis y Authorization. Es importante destacar que esta es solo una simple representación para ejemplificar el concepto. | Para romper este ciclo, se puede crear un nuevo componente en el cual se ubicarían los elementos comunes para Image Analysis y Authorization. De esta manera, ambos componentes dependerían del nuevo componente Permissions |
+| <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/d42718b7-695d-4415-b0a4-81ab09344d13" alt="ADP Violation" style="display: block; margin: auto;"></p> | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/96f578a6-9e67-4be1-829f-ab046149f3d9" alt="ADP Solution 1" style="display: block; margin: auto;"></p> |
 
 | Solución 2: Inversión de dependencias |
 | --- |
-| <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6f8c50fc-1bfc-4bb5-841a-3a3c8fd637fa" alt="ADP Solution 2" style="display: block; margin: auto;"></p> |
 | Otra forma de romper este ciclo es recurrir a la inversión de dependencias, donde el componente Image Analysis declara los servicios (Permissions) que necesita, y otro componente (Authorization) los implementa. |
+| <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6f8c50fc-1bfc-4bb5-841a-3a3c8fd637fa" alt="ADP Solution 2" style="display: block; margin: auto;"></p> |
 
 ## SDP: Principio de dependencias estables 
 <blockquote>
@@ -76,6 +72,10 @@ La dependencia entre componentes debe estar libre de ciclos, ya sea mediante la 
 
 Cualquier componente volátil no debería depender de otro componente difícil de cambiar, ya que también se volverá complicado cambiarlo. SDP apunta a la estabilidad, donde un componente se considera estable cuando varios otros componentes dependen de él, mientras que se considera inestable cuando no tiene componentes que lo utilicen. 
 
+| Ejemplo: Componente Estable e Inestable |
+| :---: |
+| ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/4f75d249-c96a-4d96-907b-6b14197080bc) |
+
 ### Métrica de SDP
 SDP cuenta con la fórmula llamada _**Inestabilidad (I)**_ y establece que <u>la métrica _**I**_ de un componente debe ser mayor que la métrica _**I**_ de los componentes de los cuales depende</u>.
 
@@ -83,14 +83,10 @@ SDP cuenta con la fórmula llamada _**Inestabilidad (I)**_ y establece que <u>la
 | --- | --- |
 | $I=\displaystyle\frac{Fan-out}{Fan-in + Fan-out}$ | **I**: Instability <br> **Fan-in**: Number of external classes with incoming dependencies <br> **Fan-out**: Number of internal classes with outgoing dependencies<br><br>**Where**: <br>I : range [0,1] <br> I = 0 : Maximum stable component <br> I = 1 : Maximum unstable component |
 
-| Ejemplo: Componente Estable e Inestable |
-| :---: |
-| ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/4f75d249-c96a-4d96-907b-6b14197080bc) |
-
 | Ejemplo: Aplicando la métrica en el componente User |
 | --- |
-| ![ApplyingSDP](https://github.com/vanskarner/CleanMovie/assets/39975255/7e3c67ac-f3d0-4e81-9043-3eadbb584472) |
 | Métrica en Componente User:<br>El valor de **Fan-in** es 3<br>El valor de **Fan-out** es 1<br>Por lo tanto:  $I=\displaystyle\frac{1}{3 + 1}$ -> $\displaystyle\frac{1}{4}$ -> 0.25 <br><br>Es útil al diagramar ubicar los componentes cambiables (inestables) en la parte superior, como se muestra con los componentes de Presentación y Persistencia, porque si notamos flechas que apuntan hacia arriba, supondrían una violación al SDP y también de ADP. Esto se debe a que los componentes estables no deberían depender de componentes inestables. |
+| ![ApplyingSDP](https://github.com/vanskarner/CleanMovie/assets/39975255/7e3c67ac-f3d0-4e81-9043-3eadbb584472) |
 
 | Violación de SDP |
 | --- |
@@ -125,7 +121,9 @@ SAP cuenta con la fórmula Abstractness (A) y su valor representa la proporción
 ## Instability/Abstractness Graph
 Este gráfico nos permite saber a qué zonas debemos apuntar (zona verde) y qué zonas debemos evitar (zona roja) al distribuir las métricas de los componentes basándonos en las métricas de SDP y SAP.
 
-![Inestabilidad-Abstraccion](https://github.com/vanskarner/CleanMovie/assets/39975255/aa2c97a8-0ad0-46f4-a76a-ed717a829c3d)
+<p align="center">
+<img src="https://github.com/vanskarner/CleanMovie/assets/39975255/aa2c97a8-0ad0-46f4-a76a-ed717a829c3d" alt="Instability/Abstractness Graph" style="display: block; margin: auto;">
+</p>
 
 **Zonas de Exclusión**: Por lo general evite que sus componentes se encuentren en la zona de dolor y la zona Inutilidad.
 * Zona de dolor: Los componentes ubicados aquí son difíciles de cambiar y extender. En esta área se pueden encontrar esquemas de bases de datos, bibliotecas de utilidades, entre otros.
