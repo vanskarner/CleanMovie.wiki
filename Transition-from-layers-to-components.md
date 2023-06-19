@@ -34,7 +34,7 @@ Un componente debe contener artefactos de software que tiendan a ser reutilizado
 
 ## Tension Diagram of the Cohesion Principles
 
-El siguiente diagrama se creo en base al diagrama que se presenta en el libro "Clean Architecture: A Craftsman’s Guide to Software Structure and Design" (2017) de Uncle Bob y solo se añadió algunos elementos. 
+El siguiente diagrama se creó en base al que se presenta en el libro "Clean Architecture: A Craftsman’s Guide to Software Structure and Design" (2017) de Uncle Bob y solo se añadió algunos elementos. 
 
 | Diagrama |
 | --- |
@@ -121,13 +121,13 @@ SAP cuenta con la fórmula Abstractness (A) y su valor representa la proporción
 | ![SAP_Example](https://github.com/vanskarner/CleanMovie/assets/39975255/90556a87-9662-4933-9d40-e448766009ad) |
 
 ## Instability/Abstractness Graph
-Este gráfico nos permite saber a qué zonas debemos apuntar (zona verde) y qué zonas debemos evitar (zona roja) al distribuir las métricas de los componentes basándonos en las métricas de SDP y SAP.
+El siguiente gráfico se creó en base al mostrado en el libro "Clean Architecture: A Craftsman’s Guide to Software Structure and Design" (2017) de Uncle Bob. Nos ayuda a identificar las zonas a las que debemos apuntar (zona verde) y las zonas que debemos evitar (zona roja) al distribuir las métricas de los componentes, basándonos en las métricas de SDP y SAP.
 
 <p align="center">
 <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/aa2c97a8-0ad0-46f4-a76a-ed717a829c3d" alt="Instability/Abstractness Graph" style="display: block; margin: auto;">
 </p>
 
-**Zonas de Exclusión**: Por lo general evite que sus componentes se encuentren en la zona de dolor y la zona Inutilidad.
+**Zonas de Exclusión**: Por lo general, evite que sus componentes se encuentren en la zona de dolor y en la zona de inutilidad.
 * Zona de dolor: Los componentes ubicados aquí son difíciles de cambiar y extender. En esta área se pueden encontrar esquemas de bases de datos, bibliotecas de utilidades, entre otros.
 * Zona de Inutilidad: Los componentes ubicados aquí son entidades de software sin usar porque son muy abstractos y sin dependientes. En esta área se pueden encontrar interfaces que nunca fueron implementadas.
 
@@ -157,4 +157,4 @@ Esta métrica representa cuán alejado está un componente de la Secuencia princ
 
 ## Las métricas son referencias
 
-Todas las métricas presentadas no son absolutas, son simplemente referencias a tener en cuenta al analizar los componentes de una arquitectura. Asimismo, todos los ejemplos presentados son meramente ilustrativos, ya que deberían incluir muchos más elementos de software.
+Todas las métricas presentadas no son leyes absolutas, son simplemente referencias a tener en cuenta al analizar los componentes de una arquitectura. Asimismo, todos los ejemplos presentados son meramente ilustrativos, ya que deberían incluir muchos más elementos de software.
