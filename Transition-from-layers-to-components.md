@@ -61,7 +61,7 @@ La dependencia entre componentes debe estar libre de ciclos, ya sea mediante la 
 
 | Solución 2: Inversión de dependencias |
 | --- |
-| Otra forma de romper este ciclo es recurrir a la inversión de dependencias, donde el componente Project declara los servicios que necesita, como en el caso de Permissions, y el componente Authorization implementa ese servicio. |
+| Otra forma de romper este ciclo es recurrir a la inversión de dependencias. Por ejemplo, el componente Project declara los servicios que necesita, como en el caso de Permissions, y el componente Authorization implementa ese servicio. |
 | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/62bb88d2-fb9d-4b90-b58d-cc4ac7c6dd3d" alt="ADP Solution 2" style="display: block; margin: auto;"></p> |
 
 ## SDP: Principio de dependencias estables 
