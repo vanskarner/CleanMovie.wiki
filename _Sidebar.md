@@ -10,11 +10,13 @@
 ----------
 #### Breakdown of the Clean Architecture
 * Key Concepts
-	* [SOLID Principles](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles)
 	* [Objects vs Data Structures](https://github.com/vanskarner/CleanMovie/wiki/Objects-vs-Data-Structures)
 	* [Data Mapper](https://github.com/vanskarner/CleanMovie/wiki/Data-Mapper)
 	* Presenters and Humble Objects
 	* [Duplication](https://github.com/vanskarner/CleanMovie/wiki/Duplication)
+* Design Principles
+	* [SOLID Principles](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles)
+	* [Components Principle](https://github.com/vanskarner/CleanMovie/wiki/Components-Principle)
 * General Layers
 	* [Domain](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#domain)
 	* [Interface adapters](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#interface-adapters)
