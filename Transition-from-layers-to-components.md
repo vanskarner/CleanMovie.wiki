@@ -109,7 +109,7 @@ Un componente estable debe ser abstracto para permitir su extensión a través d
 SAP en conjunto con SDP son una extensión de DIP para los componentes.
 
 ### Métrica en SAP
-SAP cuenta con la fórmula Abstractness (A) y su valor representa la proporción de interfaces y clases abstractas en un componente en relación al número total de clases en el componente.
+SAP cuenta con la fórmula _**Abstractness (A)**_ y su valor representa la proporción de interfaces y clases abstractas en un componente en relación al número total de clases en el componente.
 
 | Fórmula | Descripción |
 | --- | --- |
@@ -117,11 +117,11 @@ SAP cuenta con la fórmula Abstractness (A) y su valor representa la proporción
 
 | Ejemplo: Calculando la métrica en el componente User |
 | --- |
-| Métrica en Componente User:<br>El valor de **Na** es 3<br>El valor de **Nc** es 3<br>Por lo tanto:  $A=\displaystyle\frac{3}{3}$ -> 1 <br><br>Se puede observar que los componentes "User" y "Publication" son tan estables como abstractos. Esta abstracción les permite ser extendidos y además, estos componentes incluyen las políticas de alto nivel. |
+| Métrica en Componente User:<br>El valor de **Na** es 3<br>El valor de **Nc** es 3<br>Por lo tanto:  $A=\displaystyle\frac{3}{3}$ -> 1 <br><br>Se puede observar que los componentes User y Publication son tan estables como abstractos. Esta abstracción les permite ser extendidos y además, estos componentes incluyen las políticas de alto nivel. |
 | ![SAP_Example](https://github.com/vanskarner/CleanMovie/assets/39975255/90556a87-9662-4933-9d40-e448766009ad) |
 
 ## Instability/Abstractness Graph
-El siguiente gráfico se creó en base al mostrado en el libro "Clean Architecture: A Craftsman’s Guide to Software Structure and Design" (2017) de Uncle Bob. Nos ayuda a identificar las zonas a las que debemos apuntar (zona verde) y las zonas que debemos evitar (zona roja) al distribuir las métricas de los componentes, basándonos en las métricas de SDP y SAP.
+El siguiente gráfico se creó en base al mostrado en el libro "Clean Architecture: A Craftsman’s Guide to Software Structure and Design" (2017) de Uncle Bob. Nos ayuda a identificar las zonas a las que debemos apuntar (zona verde) y las zonas que debemos evitar (zona roja) al distribuir las métricas mostradas en SDP y SAP de cada componente.
 
 <p align="center">
 <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/aa2c97a8-0ad0-46f4-a76a-ed717a829c3d" alt="Instability/Abstractness Graph" style="display: block; margin: auto;">
@@ -147,7 +147,7 @@ Esta métrica representa cuán alejado está un componente de la Secuencia princ
 
 | Ejemplo: Calculando D en el Componente User  |
 | --- |
-| Métrica en Componente User:<br>El valor de **A** es 1<br>El valor de **I** es 0.25<br>Por lo tanto:  $D= \left\|1+0.25-1\right\|$ -> 0.25 |
+| Métrica en Componente User:<br>El valor de **A** es 1<br>El valor de **I** es 0.25<br>Por lo tanto: $D= \left\|1+0.25-1\right\|$ -> $\left\|1.25-1\right\|$ -> 0.25 |
 | ![DInComponents](https://github.com/vanskarner/CleanMovie/assets/39975255/2a65248a-8089-4f6d-90ab-cd01ac588731) |
 
 |Ejemplo: Seguimiento del Componente User |
