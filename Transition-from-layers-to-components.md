@@ -76,7 +76,7 @@ Cualquier componente volátil no debería depender de otro componente difícil d
 | :---: |
 | ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/4f75d249-c96a-4d96-907b-6b14197080bc) |
 
-### Métrica de SDP
+### Métrica en SDP
 SDP cuenta con la fórmula llamada _**Inestabilidad (I)**_ y establece que la métrica _**I**_ de un componente debe ser mayor que la métrica _**I**_ de los componentes de los cuales depende.
 
 | Fórmula | Descripción |
