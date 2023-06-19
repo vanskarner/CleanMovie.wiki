@@ -56,13 +56,13 @@ La dependencia entre componentes debe estar libre de ciclos, ya sea mediante la 
 
 | Violación de ADP | Solución 1: Crear un nuevo componente |
 | --- | --- |
-| Las flechas rojas denotan un ciclo entre los componentes User, Image Analysis y Authorization. Es importante destacar que esta es solo una simple representación para ejemplificar el concepto. | Para romper este ciclo, se puede crear un nuevo componente en el cual se ubicarían los elementos comunes para Image Analysis y Authorization. De esta manera, ambos componentes dependerían del nuevo componente Permissions |
-| <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/d42718b7-695d-4415-b0a4-81ab09344d13" alt="ADP Violation" style="display: block; margin: auto;"></p> | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/96f578a6-9e67-4be1-829f-ab046149f3d9" alt="ADP Solution 1" style="display: block; margin: auto;"></p> |
+| Podemos observar que existe un ciclo representado por flechas rojas entre los componentes User, Project y Authorization, por lo que supone una violación a este principio. | Para romper este ciclo, se puede crear un nuevo componente en el cual se ubicarían los elementos comunes para Project y Authorization. De esta manera, ambos componentes dependerían del nuevo componente Permissions |
+| <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/9b14979e-2c5c-4608-aae6-f14c517bda33" alt="ADP Violation" style="display: block; margin: auto;"></p> | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/bbb278f7-cf96-460d-b1ed-aa20acb641d3" alt="ADP Solution 1" style="display: block; margin: auto;"></p> |
 
 | Solución 2: Inversión de dependencias |
 | --- |
-| Otra forma de romper este ciclo es recurrir a la inversión de dependencias, donde el componente Image Analysis declara los servicios (Permissions) que necesita, y otro componente (Authorization) los implementa. |
-| <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6f8c50fc-1bfc-4bb5-841a-3a3c8fd637fa" alt="ADP Solution 2" style="display: block; margin: auto;"></p> |
+| Otra forma de romper este ciclo es recurrir a la inversión de dependencias, donde el componente Project declara los servicios que necesita, como en el caso de Permissions, y el componente Authorization implementa ese servicio. |
+| <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/62bb88d2-fb9d-4b90-b58d-cc4ac7c6dd3d" alt="ADP Solution 2" style="display: block; margin: auto;"></p> |
 
 ## SDP: Principio de dependencias estables 
 <blockquote>
