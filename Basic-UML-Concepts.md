@@ -45,8 +45,9 @@ The following diagram shows the same relationship seen in a different way:
 # **Component Diagram**
 It represents the structure and relationships between the different components of a software system. This diagram shows how components are connected to each other through interfaces and connectors, and is used to visualize the system architecture and show the relationships and communications between components. Additionally, the component diagram can be used in different stages of the software development life cycle to aid in system planning, design, and maintenance.
 
-![BasicRepresentation](https://user-images.githubusercontent.com/39975255/233859153-322cfd1d-be32-4e5d-b56f-1402ce4002ab.png)
-![GeneralDependencies](https://user-images.githubusercontent.com/39975255/233859152-3649f432-b423-41a0-ae5d-d50e3ac1468e.png)
+| Representation | Dependency |
+| :---:| :---: |
+|![BasicRepresentation](https://user-images.githubusercontent.com/39975255/233859153-322cfd1d-be32-4e5d-b56f-1402ce4002ab.png)|![GeneralDependencies](https://user-images.githubusercontent.com/39975255/233859152-3649f432-b423-41a0-ae5d-d50e3ac1468e.png)|
 
 The following diagram shows the same as the previous one but showing interfaces:
 
