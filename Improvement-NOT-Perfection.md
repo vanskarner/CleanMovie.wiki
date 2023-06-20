@@ -22,6 +22,6 @@ Así que básicamente, debemos adaptarnos a la situación. Lo importante es tene
 # Variaciones
 Veamos algunas formas de hacer las cosas de manera diferente:
 
-- Componentes Diferentes: En muchos de los ejemplos mostrados en esta guía, habrán notado el uso del componente presentación, sin embargo, esto no necesariamente debe ser así, podrías tener diferentes componentes ligados a este propósito. Por ejemplo, en vez de tener un componente presentación en tu arquitectura, podrías haber un componente llamado WebPresentation y AppPresentation, o si únicamente existe una versión web compuesta por algunas vistas, podrías nombrar estos componentes como tales vistas. Por lo tanto, la decisión de crear componentes también debe responder a tu necesidad actual.
-- 
+- Componentes diferentes: En muchos de los ejemplos mostrados en esta guía, habrán notado el uso del componente presentación, sin embargo, esto no necesariamente debe ser así, podrías tener diferentes componentes ligados a este propósito. Por ejemplo, en vez de tener un componente presentación en tu arquitectura, podrías haber un componente llamado WebPresentation y AppPresentation, o si únicamente existe una versión web compuesta por algunas vistas, podrías nombrar estos componentes como tales vistas. Por lo tanto, la decisión de crear componentes también debe responder a tu necesidad actual.
 
+- Variaciones en la implementación del código: El código de ambas ramas del proyecto puede ser implementado de diferente manera. Por ejemplo, en vez de un Mapper estático pueden emplear una interface genérica con el método `convert()` y tener diferentes implementaciones deacuerdo a su necesidad, tambien en vez de usar el manejo de errores mostrado en el proyecto pueden usar otro 
