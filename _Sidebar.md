@@ -1,8 +1,8 @@
 #### Home
 ----------
 #### Previous Considerations
-* Tools
-* Basic UML Concepts
+* [Tools](https://github.com/vanskarner/CleanMovie/wiki/Tools)
+* [Basic UML](https://github.com/vanskarner/CleanMovie/wiki/Basic-UML)
 ----------
 #### [Explanation of the Cover Diagram](https://github.com/vanskarner/CleanMovie/wiki/Explanation-of-the-Cover-Diagram)
 ----------
