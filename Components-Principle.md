@@ -1,9 +1,6 @@
-Como mencioné anteriormente en el tema de [Transición](https://github.com/vanskarner/CleanMovie/wiki/Explanation-of-the-Cover-Diagram#transition), el uso de capas ayuda enormemente a comprender el propósito de cada nivel en una arquitectura. Sin embargo, resulta más significativo y representativo pensar en la arquitectura de un sistema de software como un conjunto de componentes que interactúan entre sí.
+Como mencioné anteriormente en el tema de [Transición](https://github.com/vanskarner/CleanMovie/wiki/Explanation-of-the-Cover-Diagram#transition), el uso de capas ayuda enormemente a comprender el propósito de cada nivel en una arquitectura. Sin embargo, resulta más significativo y representativo pensar en la arquitectura de un sistema de software como un conjunto de componentes que interactúan entre sí. Por lo tanto, se puede definir un componente como la agrupación de clases, módulos u otros artefactos de software que tienen un único propósito dentro de un sistema y pueden vincularse con otros componentes en un solo ejecutable. 
 
-Un componente es la agrupación de clases, módulos u otros artefactos de software que tienen un propósito determinado en un sistema y que se vinculan juntos en un solo ejecutable.
-
-# Principios de Componentes
-Son principios que nos indican cómo construir y relacionar componentes en un arquitectura. Uncle Bob, en su libro "Clean Architecture: A Craftsman’s Guide to Software Structure and Design" (2017), menciona que estos principios nos indican "cómo colocar las habitaciones en los edificios", donde el edificio representa el sistema de software y las habitaciones representan los componentes.
+Los principios de componentes nos indican cómo construir y relacionar componentes en un arquitectura. Uncle Bob, en su libro "Clean Architecture: A Craftsman’s Guide to Software Structure and Design" (2017), menciona que estos principios nos indican "cómo colocar las habitaciones en los edificios", donde el edificio representa el sistema de software y las habitaciones representan los componentes.
 
 # Principles of Component Cohesion
 Principios que determinan la asignación de clases u otros artefactos de software en un componente.
