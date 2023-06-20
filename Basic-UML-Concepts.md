@@ -1,5 +1,5 @@
 If you are already familiar with the UML and the class, package, and component diagrams, you can skip to the following topics.
-Here we will see the UML 2.5 standard represented by the PlantUML tool.
+Here we will see the UML 2.5 standard represented by the [PlantUML tool](https://plantuml.com/en/).
 
 # **Class Diagram**
 It shows the system classes, their attributes, and the relationships between them to model the static structure of an object-oriented system.
@@ -8,7 +8,7 @@ It shows the system classes, their attributes, and the relationships between the
   <img src="https://user-images.githubusercontent.com/39975255/233814038-742faec5-f0d9-437f-9d4d-f1c55514512a.png" alt="Basic Class Diagram Representation" style="display: block; margin: auto;">
 </p>
 
-### **Relations**
+## **Relations**
 1. **Association**: It represents a semantic relationship that can occur between objects of specific classes, and is represented by lines connecting the classes involved. Each end can have the type of object that is expected at the end of the relationship, can have multiplicity indicating how many objects can participate in the relationship, and can also be unidirectional or bidirectional.
 
 <p align="center">
