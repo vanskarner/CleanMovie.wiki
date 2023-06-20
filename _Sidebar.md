@@ -26,9 +26,6 @@
 	* [Threads](https://github.com/vanskarner/CleanMovie/wiki/Boundaries#threads)
 * [Main Component](https://github.com/vanskarner/CleanMovie/wiki/Main-Component)
 * [Code Decoupling](https://github.com/vanskarner/CleanMovie/wiki/The-Code-Decoupling)
-* Transition from layers to components
-	* Principles of Component Cohesion
-	* Principles of Component Coupling
 * [Testing](https://github.com/vanskarner/CleanMovie/wiki/Testing)
 ----------
 #### [Features of a Clean Modern Architecture](https://github.com/vanskarner/CleanMovie/wiki/Features-of-a-Clean-Modern-Architecture)
