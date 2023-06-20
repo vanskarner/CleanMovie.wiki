@@ -34,7 +34,7 @@
 ----------
 #### [The Context Matters](https://github.com/vanskarner/CleanMovie/wiki/The-Context-Matters)
 ----------
-#### Not everything should be square
+#### [Improvement NOT Perfection](https://github.com/vanskarner/CleanMovie/wiki/Improvement-NOT-Perfection)
 ----------
 #### [FAQ](https://github.com/vanskarner/CleanMovie/wiki/Frequently-Asked-Questions-(FAQ))
 ----------
