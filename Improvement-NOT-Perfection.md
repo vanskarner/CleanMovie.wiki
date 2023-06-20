@@ -32,8 +32,4 @@ El código de ambas ramas de este repositorio puede variar o hacerse totalmente 
 
 - Variación en los elementos de configuración: Los elementos de configuración se relacionan con el componente Main y pueden variar según su necesidad, por lo que pueden tener diferentes disposiciones.
 
-Llegados a este punto, quiero dar a entender que la implementación puede variar y no representar un problema. Algunas implementaciones serán mejores que otras, y algunas solo serán mejoras en un contexto específico. 
-
-Por lo tanto, es importante tener en cuenta que cualquier cambio o variación que se realice debe considerar los conceptos principales relacionados con la arquitectura limpia. Algunos de estos conceptos se encuentran en la sección "Desglose de la Arquitectura Limpia".
-
 Llegados a este punto, quiero dar a entender que la implementación puede variar y no representar un problema. Algunas implementaciones serán mejores que otras, y algunas solo serán mejoras en un contexto específico. Por lo tanto, es importante tener en cuenta que cualquier cambio o variación que se realice debe considerar los conceptos principales relacionados con la arquitectura limpia, algunos de estos conceptos se encuentran en la sección "Breakdown of the Clean Architecture".
