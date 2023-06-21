@@ -1,12 +1,10 @@
-#### Home
+#### [Home](https://github.com/vanskarner/CleanMovie/wiki)
 ----------
 #### Previous Considerations
 * [Tools](https://github.com/vanskarner/CleanMovie/wiki/Tools)
 * [Basic UML](https://github.com/vanskarner/CleanMovie/wiki/Basic-UML)
 ----------
 #### [Explanation of the Cover Diagram](https://github.com/vanskarner/CleanMovie/wiki/Explanation-of-the-Cover-Diagram)
-----------
-#### Project Summary
 ----------
 #### Breakdown of the Clean Architecture
 * Key Concepts
@@ -27,6 +25,8 @@
 * [Main Component](https://github.com/vanskarner/CleanMovie/wiki/Main-Component)
 * [Code Decoupling](https://github.com/vanskarner/CleanMovie/wiki/The-Code-Decoupling)
 * [Testing](https://github.com/vanskarner/CleanMovie/wiki/Testing)
+----------
+#### Project Summary
 ----------
 #### [Features of a Clean Modern Architecture](https://github.com/vanskarner/CleanMovie/wiki/Features-of-a-Clean-Modern-Architecture)
 ----------
