@@ -1,4 +1,6 @@
-Saludos, soy Luis Olazo, autor de este repositorio y responsable de la redacción de cada uno de los temas presentados. Me he basado en el libro del señor Robert C. Martin (Uncle Bob) titulado 'Clean Architecture: A Craftsman’s Guide to Software Structure and Design' (2017), así como también de otras fuentes y mi propia experiencia para este trabajo.
+![BannerWiki](https://github.com/vanskarner/CleanMovie/assets/39975255/df9633d2-e3d1-4a80-be0c-01fdcc738f5b)
+
+Saludos, soy Luis H. Olazo, autor de este repositorio y responsable de la redacción de cada uno de los temas presentados. Me he basado en el libro del señor Robert C. Martin (Uncle Bob) titulado "Clean Architecture: A Craftsman's Guide to Software Structure and Design" (2017), así como en otras fuentes y mi propia experiencia para este trabajo.
 
 Aquí te presento un resumen de cada apartado:
 
