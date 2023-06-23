@@ -1,0 +1,1 @@
+El código de Humble Object suele ser tan simple que a menudo no nos molestamos en escribir pruebas para él porque puede ser bastante difícil configurar el entorno necesario para ejecutar esas pruebas.
