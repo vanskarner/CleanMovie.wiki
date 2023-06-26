@@ -1,4 +1,5 @@
 EN CONSTRUCCIÓN - FALTA CORREGIR IMPRECISIONES
+
 Este tema lo puedes encontrar en el libro Patterns of Enterprise Application Architecture(2002) de Martin Fowler y también aparece como una entrada en su blog titulado [Data Mapper](https://martinfowler.com/eaaCatalog/dataMapper.html).
 
 A grandes rasgos, podemos definir a los mapeadores de datos como una técnica o patrón de diseño que se utiliza para convertir datos de un formato a otro; es decir, funcionan como adaptadores. Su propósito principal es realizar la transformación de datos, separando la responsabilidad del mapeo de los objetos o estructuras de datos originales.
