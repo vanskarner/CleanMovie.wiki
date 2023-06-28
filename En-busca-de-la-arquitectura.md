@@ -2,4 +2,4 @@ Presento la siguiente imagen como la búsqueda relacionada a la arquitectura a t
 
 ![Personalized Chronology Related to Architecture](https://github.com/vanskarner/CleanMovie/assets/39975255/fc821b3e-be0f-4607-a3e2-dea4785e0570)
 
-Los libros, artículos y hechos marcados en la línea de tiempo mostrada refleja los recursos nombrados en esta wiki y no representa todos los recursos sobre el diseño y desarrollo de software necesarios para la arquitectura a los que se deberían nombrar por lo que no se sienta ofendido si su autor favorito no aparece aquí, solo lo he usado para representar el material de la wiki, estoy seguro que se deberían nombrar muchos más aquí :).
+Los libros, artículos y hechos que se muestran en la línea de tiempo son solo una muestra de los recursos mencionados en esta wiki, y no abarcan la totalidad de los recursos que deberían mencionarse. Es evidente que existen muchos más que podrían ser incluidos aquí 😃.
