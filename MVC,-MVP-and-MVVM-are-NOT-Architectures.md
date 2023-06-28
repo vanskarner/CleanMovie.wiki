@@ -2,7 +2,7 @@ Es común confundir a MVC, MVP y MVVM como arquitecturas de software en lugar de
 
 El siguiente diagrama es una representación simplificada de los patrones mas comúnmente usados:
 
-![mvc-mvp-mvvm](https://github.com/vanskarner/CleanMovie/assets/39975255/5ecc14ee-4207-448a-a02e-8f170bc834db)
+![MVC-MVP-MVVM](https://github.com/vanskarner/CleanMovie/assets/39975255/270e872e-e6d7-4ba1-9b97-80c43f84bcb4)
 
 # Razones de la confusión
 Estas son posiblemente las principales razones por las cuales MVC, MVP y MVVM son denominados y considerados erróneamente como arquitecturas:
