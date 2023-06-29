@@ -41,7 +41,7 @@ graph TD;
 Otros recursos para aprender sobre patrones es el libro "Patterns of Enterprise Application Architecture" (2002) de Martin Fowler y el libro "xUnit Test Patterns: Refactoring Test Code" (2007) de Gerard Meszaros. Por ejemplo en estos libros se encuentran algunos patrones que se mencionan en el libro de Clean Architecture como:
 
 ## Humble Object
-Patrón de diseño que separa el comportamiento difícil de probar (**_objeto humilde_**) del comportamiento fácil de probar (**_objeto inteligente_**), facilitando así las pruebas. 
+Patrón de diseño que separa el comportamiento difícil de probar (**_objeto humilde_**) del comportamiento fácil de probar (**_objeto inteligente_**), facilitando así las pruebas. Este patrón se encuentra en el libro "xUnit Test Patterns: Refactoring Test Code".
 
 ```mermaid
 flowchart LR
@@ -58,8 +58,6 @@ flowchart LR
     style DifficultComponentToTest fill:#CFE4FF
     style Humble fill:#CFE4FF 
 ```
-Este patrón separa la lógica dependiente de recursos externos en un componente, módulo o clase considerado como humilde que contendrá todo el código difícil de probar reducido a funciones puntuales; por otro lado, la lógica restante independiente de recursos externos residirá en un componente, módulo o clase considerado como inteligente que contendrá el comportamiento significativo de la aplicación.
-
 El **_objeto humilde_** contiene el código difícil de probar debido generalmente a su dependencia con recursos externos. Este código difícil de probar normalmente se relaciona con:
 
 - Interacciones con servicios externos:  Llamadas a servicios externos como bases de datos, APIs web u otros sistemas.
@@ -69,8 +67,41 @@ El **_objeto humilde_** contiene el código difícil de probar debido generalmen
 
 El **_objeto inteligente_** contiene el código fácil de probar que se encuentra más cercano a la lógica de la aplicación. Este código fácil de probar se relaciona con los presentadores, casos de uso, y otros.
 
+El patrón separa la lógica dependiente de recursos externos en un componente, módulo o clase considerado como humilde que contendrá todo el código difícil de probar reducido a funciones puntuales; por otro lado, la lógica restante independiente de recursos externos residirá en un componente, módulo o clase considerado como inteligente que contendrá el comportamiento significativo de la aplicación.
+
+## Mapper
+Patrón que establece un objeto que configura una comunicación entre dos objetos independientes. Este patrón se encuentra en el libro "Patterns of Enterprise Application Architecture".
+
+```mermaid
+flowchart LR
+ Service
+ Fee
+ PaymentMapper[Payment Mapper]
+ PaymentPackage["Payment Package"]
+
+ PaymentMapper --> Service
+ PaymentMapper --> Fee
+ PaymentMapper --> PaymentPackage
+```
+Este patrón permite establecer comunicaciones entre dos subsistemas sin crear dependencias directas entre ellos. Un tipo de este mapper que probablemente que hayas visto en varios proyectos es:
+
+- Assembler: Originalmente el libro lo define como un _mapeador entre el objeto de transferencia de datos(DTO) y los objetos de dominio_, pero nos vamos a quedar con la idea central que es convertir de un tipo a otro porque también lo vamos a usar en otras partes en un sistema. Cabe aclarar que aunque este tipo se llama "Assembler", muchos desarrolladores prefieren llamarlo simplemente "Mapper".
+
+```mermaid
+classDiagram
+ Mapper ..> DTO
+ Mapper ..> DomainObject
+
+ class Mapper{
+   + convert(DomainObject): DTO
+   + convert(DTO): DomainObject
+ }
+ class DTO
+ class DomainObject
+```
+
 ## Data Mapper
-Patrón de diseño que separa la lógica de transferencia de datos entre una base de datos y una representación de datos en memoria, manteniendo ambas entidades independientes y ajenas entre sí, así como también ajenas al propio Data Mapper.
+Patrón de diseño que separa la lógica de transferencia de datos entre una base de datos y una representación de datos en memoria, manteniendo ambas entidades independientes y ajenas entre sí, así como también ajenas al propio Data Mapper. Este patrón se encuentra en el libro "Patterns of Enterprise Application Architecture".
 
 ```mermaid
 classDiagram
@@ -90,25 +121,4 @@ classDiagram
     }
     class DatabaseApi
 ```
-Este patrón se encarga de realizar el mapeo entre la representación de datos en memoria y la base de datos, además de gestionar las operaciones que se deben realizar en la base de datos. 
-
-## Mapper
-Patrón que configura una comunicación entre 2 componentes de software independientes.
-
-```mermaid
-flowchart TB
-    c1-->a2
-    subgraph one
-    a1-->a2
-    end
-    subgraph two
-    b1-->b2
-    end
-    subgraph three
-    c1-->c2
-    end
-```
-
-## Assembler Object
-Es probable que hayas visto proyectos con clases cuyos nombres terminen con Mapper que se encargan de convertir de un formato a otro, pues esta función corresponde en realidad al Assembler Object que se describe en libro "Patterns of Enterprise Application Architecture" (2002). El nombre de la clase podria ser mejor Assembler pero los desarrolladores prefirieron usar el terminó mapper.
-
+Este patrón es un tipo de [Mapper]() que se orienta hacia la capa de datos y se encarga de realizar el mapeo entre la representación de datos en memoria y la base de datos, además de gestionar las operaciones a realizar en la base de datos.
