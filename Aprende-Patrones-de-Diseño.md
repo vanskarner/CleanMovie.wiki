@@ -70,34 +70,45 @@ El **_objeto humilde_** contiene el código difícil de probar debido generalmen
 El **_objeto inteligente_** contiene el código fácil de probar que se encuentra más cercano a la lógica de la aplicación. Este código fácil de probar se relaciona con los presentadores, casos de uso, y otros.
 
 ## Data Mapper
-Patrón de diseño que mueve datos entre objetos y una base de datos mientras los mantiene independientes entre sí y del propio mapeador. 
+Patrón de diseño que separa la lógica de transferencia de datos entre una base de datos y una representación de datos en memoria, manteniendo ambas entidades independientes y ajenas entre sí, así como también ajenas al propio Data Mapper.
 
 ```mermaid
-flowchart LR
----
-title: Animal example
----
 classDiagram
-    note "From Duck till Zebra"
-    Animal <|-- Duck
-    note for Duck "can fly\ncan swim\ncan dive\ncan help in debugging"
-    Animal <|-- Fish
-    Animal <|-- Zebra
-    Animal : +int age
-    Animal : +String gender
-    Animal: +isMammal()
-    Animal: +mate()
-    class Duck{
-        +String beakColor
-        +swim()
-        +quack()
+  direction LR
+    Student <.. StudentDataMapper 
+    StudentDataMapper ..> DatabaseApi
+
+    class Student{
+        + firstName: String
+        + lastName: String
+        + major: Major
     }
-    class Fish{
-        -int sizeInFeet
-        -canEat()
+    class StudentDataMapper{
+        + insert()
+        + update()
+        + delete()
     }
-    class Zebra{
-        +bool is_wild
-        +run()
-    }
+    class DatabaseApi
 ```
+Este patrón se encarga de realizar el mapeo entre la representación de datos en memoria y la base de datos, además de gestionar las operaciones que se deben realizar en la base de datos. 
+
+## Mapper
+Patrón que configura una comunicación entre 2 componentes de software independientes.
+
+```mermaid
+flowchart TB
+    c1-->a2
+    subgraph one
+    a1-->a2
+    end
+    subgraph two
+    b1-->b2
+    end
+    subgraph three
+    c1-->c2
+    end
+```
+
+## Assembler Object
+Es probable que hayas visto proyectos con clases cuyos nombres terminen con Mapper que se encargan de convertir de un formato a otro, pues esta función corresponde en realidad al Assembler Object que se describe en libro "Patterns of Enterprise Application Architecture" (2002). El nombre de la clase podria ser mejor Assembler pero los desarrolladores prefirieron usar el terminó mapper.
+
