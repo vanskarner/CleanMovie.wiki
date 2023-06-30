@@ -39,7 +39,8 @@ graph TD;
 ```
 
 # Otros patrones
-Otros recursos para aprender sobre patrones es el libro **Patterns of Enterprise Application Architecture** (2002) de Martin Fowler y el libro **XUnit Test Patterns: Refactoring Test Code** (2007) de Gerard Meszaros. Por ejemplo en estos libros se encuentran algunos patrones que se mencionan en el libro de Clean Architecture como:
+
+Otros recursos para aprender sobre patrones es el libro **Patterns of Enterprise Application Architecture** (2002) de Martin Fowler y el libro **XUnit Test Patterns: Refactoring Test Code** (2007) de Gerard Meszaros. En estos libros se encuentran algunos patrones que se mencionan en el libro "Clean Architecture: A Craftsman's Guide to Software Structure and Design" y a los cuales he adaptado su contenido solo un poco (casi nada) para relacionarlos con el tema en cuestión. Por ejemplo:
 
 ## Humble Object
 Patrón de diseño que separa el comportamiento difícil de probar (**_objeto humilde_**) del comportamiento fácil de probar (**_objeto inteligente_**), facilitando así las pruebas. Este patrón se encuentra en el libro **XUnit Test Patterns: Refactoring Test Code**.
@@ -64,11 +65,11 @@ El **_objeto humilde_** contiene el código difícil de probar debido generalmen
 - Interacciones con servicios externos:  Llamadas a servicios externos como bases de datos, APIs web u otros sistemas.
 - Dependencia de componentes externos: Librerías o frameworks.
 - Acceso a recursos de hardware o sistemas operativos: Operaciones directas en el hardware o interacción con el sistema operativo.
-- Código asíncrono: Si la asincronía no se maneja adecuadamente, genera incertidumbre.
+- Código asíncrono: Si la asincronía no se maneja adecuadamente en las pruebas, genera incertidumbre.
 
 El **_objeto inteligente_** contiene el código fácil de probar que se encuentra más cercano a la lógica de la aplicación. Este código fácil de probar se relaciona con los presentadores, casos de uso, y otros.
 
-El patrón separa la lógica dependiente de recursos externos en un componente, módulo o clase considerado como humilde que contendrá todo el código difícil de probar reducido a funciones puntuales; por otro lado, la lógica restante independiente de recursos externos residirá en un componente, módulo o clase considerado como inteligente que contendrá el comportamiento significativo de la aplicación.
+Este patrón separa la lógica dependiente de recursos externos en un componente, módulo o clase considerado como humilde que contendrá todo el código difícil de probar reducido a funciones puntuales; por otro lado, la lógica restante independiente de recursos externos residirá en un componente, módulo o clase considerado como inteligente que contendrá el comportamiento significativo de la aplicación.
 
 ## Mapper
 Patrón que establece un objeto que configura una comunicación entre dos objetos independientes. Este patrón se encuentra en el libro **Patterns of Enterprise Application Architecture**.
@@ -86,7 +87,7 @@ flowchart LR
 ```
 Este patrón permite establecer comunicaciones entre dos subsistemas sin crear dependencias directas entre ellos. Un tipo de este mapper que probablemente que hayas visto en varios proyectos es:
 
-- Assembler: Originalmente el libro lo define como un _mapeador entre el objeto de transferencia de datos(DTO) y los objetos de dominio_, pero nos vamos a quedar con la idea central que es convertir de un tipo a otro porque también lo vamos a usar en otras partes en un sistema. Cabe aclarar que aunque este tipo se llama "Assembler", muchos desarrolladores prefieren llamarlo simplemente "Mapper".
+- Assembler Object: Es un mapeador entre el objeto de transferencia de datos (DTO) y los objetos de lógica de negocio; sin embargo, nos enfocaremos en la función central de este elemento, que es convertir un tipo a otro, ya que también se utiliza en otras partes del sistema. Es importante aclarar que aunque este tipo se llama "Assembler", muchos desarrolladores prefieren referirse a él simplemente como "Mapper".
 
 ```mermaid
 classDiagram
