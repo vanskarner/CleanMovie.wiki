@@ -124,7 +124,7 @@ classDiagram
 ```
 Este patrón es un tipo de [Mapper](https://github.com/vanskarner/CleanMovie/wiki/Learn-Design-Patterns#mapper) que se orienta hacia la capa de datos y se encarga de realizar el mapeo entre la representación de datos en memoria y la base de datos, además de gestionar las operaciones a realizar en la base de datos.
 
-# Repository
+## Repository
 Patrón de diseño que establece un objeto como intermediario entre la lógica de negocio y las capas de mapeo de datos mediante el uso de una interfaz que se asemeja a una colección para acceder a los objetos de la lógica de negocio. Este patrón se encuentra en el libro **Patterns of Enterprise Application Architecture**.
 
 ```mermaid
@@ -137,3 +137,11 @@ BusinessLogic <-- Persist / Recover  --> Repository
 Repository <-- Persist / Recover  --> Persistence
 Repository -- Maps --> DataMapper
 ```
+
+### Diferencias con Uncle Bob
+Es común observar en la implementación de este patrón que se incluya una interfaz con un nombre similar a "SomeRepository". A esta interfaz, Uncle Bob la llama "Database Gateway" (por favor, note que no mencioné solo "Gateway") y proporciona la siguiente definición:
+
+<blockquote>
+<p>These gateways are polymorphic interfaces that contain methods for every create, read, update, or delete operation that can be performed by the application on the database.</p>
+<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
+</blockquote>
