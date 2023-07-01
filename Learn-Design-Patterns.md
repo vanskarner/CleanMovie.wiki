@@ -72,7 +72,7 @@ El **_objeto inteligente_** contiene el código fácil de probar que se encuentr
 Este patrón separa la lógica dependiente de recursos externos en un componente, módulo o clase considerado como humilde que contendrá todo el código difícil de probar reducido a funciones puntuales; por otro lado, la lógica restante independiente de recursos externos residirá en un componente, módulo o clase considerado como inteligente que contendrá el comportamiento significativo de la aplicación.
 
 ## Mapper
-Patrón que establece un objeto que configura una comunicación entre dos objetos independientes. Este patrón se encuentra en el libro **Patterns of Enterprise Application Architecture**.
+Patrón que configura una comunicación entre dos objetos independientes. Este patrón se encuentra en el libro **Patterns of Enterprise Application Architecture**.
 
 ```mermaid
 flowchart LR
@@ -87,7 +87,7 @@ flowchart LR
 ```
 Este patrón permite establecer comunicaciones entre dos subsistemas sin crear dependencias directas entre ellos. Un tipo de este mapper que probablemente que hayas visto en varios proyectos es:
 
-- Assembler Object: Es un mapeador entre el objeto de transferencia de datos (DTO) y los objetos de lógica de negocio; sin embargo, nos enfocaremos en la función central de este elemento, que es convertir un tipo a otro, ya que también se utiliza en otras partes del sistema. Es importante aclarar que aunque este tipo se llama "Assembler", muchos desarrolladores prefieren referirse a él simplemente como "Mapper".
+- Assembler Object: Es un mapeador entre el objeto de transferencia de datos (DTO) y los objetos de negocio; sin embargo, nos enfocaremos en la función central de este elemento, que es convertir un tipo a otro, ya que también se utiliza en otras partes del sistema. Es importante aclarar que aunque este tipo se llama "Assembler", muchos desarrolladores prefieren referirse a él simplemente como "Mapper".
 
 ```mermaid
 classDiagram
@@ -103,7 +103,7 @@ classDiagram
 ```
 
 ## Data Mapper
-Patrón de diseño que separa la lógica de transferencia de datos entre una base de datos y una representación de datos en memoria, manteniendo ambas entidades independientes y ajenas entre sí, así como también ajenas al propio Data Mapper. Este patrón se encuentra en el libro **Patterns of Enterprise Application Architecture**.
+Patrón que desplaza datos entre los objetos de negocio y la base de datos, manteniendo ambos elementos independientes y ajenos entre sí, así como también ajenos al propio Data Mapper. Este patrón se encuentra en el libro **Patterns of Enterprise Application Architecture**.
 
 ```mermaid
 classDiagram
@@ -123,22 +123,20 @@ classDiagram
     }
     class DatabaseApi
 ```
-Este patrón es un tipo de [Mapper](https://github.com/vanskarner/CleanMovie/wiki/Learn-Design-Patterns#mapper) que se orienta hacia la capa de datos y se encarga de realizar el mapeo entre la representación de datos en memoria y la base de datos, además de gestionar las operaciones a realizar en la base de datos.
+
+Este patrón es un tipo de [Mapper](https://github.com/vanskarner/CleanMovie/wiki/Learn-Design-Patterns#mapper) que además realiza operaciones en la base de datos, por lo que contiene el código de persistencia.
 
 ## Repository
-Patrón de diseño que establece un objeto como intermediario entre la lógica de negocio y las capas de mapeo de datos mediante el uso de una interfaz que se asemeja a una colección para acceder a los objetos de la lógica de negocio. Este patrón se encuentra en el libro **Patterns of Enterprise Application Architecture**.
+Patrón de diseño que proporciona una abstracción entre la lógica de negocio y las capas de mapeo de datos mediante el uso de una interfaz que se asemeja a una colección para acceder a los objetos de negocio. Este patrón se encuentra en el libro **Patterns of Enterprise Application Architecture**.
 
 ```mermaid
 flowchart LR
 BusinessLogic[Business Logic]
-Persistence[Persistence]
 Repository[Repository]
 DataMapper[Data Mapper]
 BusinessLogic <-- Persist / Recover  --> Repository
-Repository <-- Persist / Recover  --> Persistence
-Repository -- Maps --> DataMapper
+Repository -.-> DataMapper
 ```
-
 ### Diferencias con Uncle Bob
 Es común observar en la implementación de este patrón que se incluya una interfaz con un nombre similar a "SomeRepository". A esta interfaz, Uncle Bob la llama "Database Gateway" (por favor, note que no mencioné solo "Gateway") y proporciona la siguiente definición:
 
@@ -146,3 +144,9 @@ Es común observar en la implementación de este patrón que se incluya una inte
 <p>These gateways are polymorphic interfaces that contain methods for every create, read, update, or delete operation that can be performed by the application on the database.</p>
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
+
+### Diferencias con el Patrón DAO
+El patrón DAO es una abstracción de la fuente de datos que proporciona operaciones de datos sin exponer los detalles ligados a este y está más relacionado a la capa de datos. Por otro lado el repositorio actúa como una colección de objetos de negocio con capacidades de operaciones de datos y se encuentra a un nivel superior a DAO porque está más cerca de la lógica de negocio. Por lo tanto, el repositorio puede utilizar a DAO para llevar a cabo sus operaciones.
+
+### Diferencias con el Patrón Data Mapper
+El repositorio también se encuentra por encima de Data Mapper, pero en este caso actúa como otra capa de abstracción sobre la capa de mapeo para consultas complicadas o simplemente para un desacoplamiento mayor. Por lo tanto, el repositorio también pueden contener o utilizar los propios Data Mappers.
