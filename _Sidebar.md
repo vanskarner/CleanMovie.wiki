@@ -6,6 +6,8 @@
 ----------
 #### [Explanation of the Cover Diagram](https://github.com/vanskarner/CleanMovie/wiki/Explanation-of-the-Cover-Diagram)
 ----------
+#### [In search of Architecture](https://github.com/vanskarner/CleanMovie/wiki/In-search-of-Architecture)
+----------
 #### Breakdown of the Clean Architecture
 * Key Concepts
 	* [Objects vs Data Structures](https://github.com/vanskarner/CleanMovie/wiki/Objects-vs-Data-Structures)
