@@ -43,7 +43,7 @@ graph TD;
 Otros recursos para aprender sobre patrones es el libro **Patterns of Enterprise Application Architecture** (2002) de Martin Fowler y el libro **XUnit Test Patterns: Refactoring Test Code** (2007) de Gerard Meszaros. En estos libros se encuentran algunos patrones que se mencionan en el libro "Clean Architecture: A Craftsman's Guide to Software Structure and Design" y a los cuales he adaptado su contenido solo un poco (casi nada) para relacionarlos con el tema en cuestión. Por ejemplo:
 
 ## Humble Object
-Patrón de diseño que separa el comportamiento difícil de probar (**_objeto humilde_**) del comportamiento fácil de probar (**_objeto inteligente_**), facilitando así las pruebas. Este patrón se encuentra en el libro **XUnit Test Patterns: Refactoring Test Code**.
+Patrón de diseño que separa el comportamiento difícil de probar (**_objeto humilde_**) del comportamiento fácil de probar (**_objeto inteligente_**), facilitando así las pruebas. Este patrón se encuentra en el libro **XUnit Test Patterns: Refactoring Test Code**, aunque el terminó "Humilde" tiene sus orígenes en el artículo de Michael Feathers llamado [**The Humble Dialog Box**](https://martinfowler.com/articles/images/humble-dialog-box/TheHumbleDialogBox.pdf) (2002).
 
 ```mermaid
 flowchart LR
@@ -87,23 +87,30 @@ flowchart LR
 ```
 Este patrón permite establecer comunicaciones entre dos subsistemas sin crear dependencias directas entre ellos. Un tipo de este mapper que probablemente que hayas visto en varios proyectos es:
 
-- Assembler Object: Es un mapeador entre el objeto de transferencia de datos (DTO) y los objetos de negocio; sin embargo, nos enfocaremos en la función central de este elemento, que es convertir un tipo a otro, ya que también se utiliza en otras partes del sistema. Es importante aclarar que aunque este tipo se llama "Assembler", muchos desarrolladores prefieren referirse a él simplemente como "Mapper".
+- Assembler Object: Es un mapeador entre el objeto de transferencia de datos (DTO) y los objetos de negocio; sin embargo, me enfocaré en la función central de este elemento, que es convertir un tipo a otro, ya que también se utiliza en otras partes del sistema. Es importante aclarar que aunque este tipo se llama "Assembler", muchos desarrolladores prefieren referirse a él simplemente como "Mapper":
 
 ```mermaid
 classDiagram
  Mapper ..> DTO
- Mapper ..> DomainObject
+ Mapper ..> BusinessObject
 
  class Mapper{
-   + convert(DomainObject): DTO
-   + convert(DTO): DomainObject
+   + convert(BusinessObject): DTO
+   + convert(DTO): BusinessObject
  }
  class DTO
- class DomainObject
+ class BusinessObject
 ```
 
 ## Data Mapper
 Patrón que desplaza datos entre los objetos de negocio y la base de datos, manteniendo ambos elementos independientes y ajenos entre sí, así como también ajenos al propio Data Mapper. Este patrón se encuentra en el libro **Patterns of Enterprise Application Architecture**.
+
+Para una mayor compresión, Martin Fowler expone sobre este patrón lo siguiente:
+
+<blockquote>
+<p>The separation between domain and data source is the main function of a Data Mapper, but there are plenty of details that have to be addressed to make this happen.</p>
+<footer>- Martin Fowler, <cite>Patterns of Enterprise Application Architecture</cite>, 2002</footer>
+</blockquote>
 
 ```mermaid
 classDiagram
@@ -112,9 +119,10 @@ classDiagram
     StudentDataMapper ..> DatabaseApi
 
     class Student{
-        + firstName: String
-        + lastName: String
-        + major: Major
+        - firstName: String
+        - lastName: String
+        - major: Major
+        + anyMethod()
     }
     class StudentDataMapper{
         + insert()
@@ -131,12 +139,16 @@ Patrón de diseño que proporciona una abstracción entre la lógica de negocio 
 
 ```mermaid
 flowchart LR
+Database[(Database)]
 BusinessLogic[Business Logic]
 Repository[Repository]
 DataMapper[Data Mapper]
 BusinessLogic <-- Persist / Recover  --> Repository
 Repository -.-> DataMapper
+DataMapper -.-> Database
 ```
+Este patrón no contiene el código de persistencia de forma directa, ya que es otra capa de abstracción adicional.
+
 ### Diferencias con Uncle Bob
 Es común observar en la implementación de este patrón que se incluya una interfaz con un nombre similar a "SomeRepository". A esta interfaz, Uncle Bob la llama "Database Gateway" (por favor, note que no mencioné solo "Gateway") y proporciona la siguiente definición:
 
@@ -145,8 +157,24 @@ Es común observar en la implementación de este patrón que se incluya una inte
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
-### Diferencias con el Patrón DAO
-El patrón DAO es una abstracción de la fuente de datos que proporciona operaciones de datos sin exponer los detalles ligados a este y está más relacionado a la capa de datos. Por otro lado el repositorio actúa como una colección de objetos de negocio con capacidades de operaciones de datos y se encuentra a un nivel superior a DAO porque está más cerca de la lógica de negocio. Por lo tanto, el repositorio puede utilizar a DAO para llevar a cabo sus operaciones.
-
 ### Diferencias con el Patrón Data Mapper
-El repositorio también se encuentra por encima de Data Mapper, pero en este caso actúa como otra capa de abstracción sobre la capa de mapeo para consultas complicadas o simplemente para un desacoplamiento mayor. Por lo tanto, el repositorio también pueden contener o utilizar los propios Data Mappers.
+El repositorio se encuentra por encima de Data Mapper, pero en este caso actúa como otra capa de abstracción sobre la capa de mapeo para consultas complicadas o simplemente para un desacoplamiento mayor. Por lo tanto, el repositorio también pueden contener o utilizar los propios Data Mappers.
+
+### Diferencias con el Patrón DAO
+
+El patrón DAO es una abstracción de la fuente de datos que proporciona operaciones de datos sin exponer los detalles ligados a este y está más cercano a la base de datos. Por otro lado el repositorio actúa como una colección de objetos de negocio con capacidades de operaciones de datos y se encuentra a un nivel superior a DAO porque está más cerca de la lógica de negocio. Por lo tanto, el repositorio puede utilizar a DAO para llevar a cabo sus operaciones.
+
+La siguiente representación es mi intento de integrarlo con los conceptos existentes, si bien DAO puede parecer similar al Data Mapper, lo hace en el sentido que contiene el código de persistencia pero se diferencia en el sentido que Data Mapper tiene dependencias con los objetos de negocio mientras que DAO no.
+
+```mermaid
+flowchart LR
+Database[(Database)]
+BusinessLogic[Business Logic]
+Repository[Repository]
+DAO[Data Access Object]
+BusinessLogic <-- Persist / Recover  --> Repository
+Repository -.-> DAO
+DAO -.-> Database
+```
+
+Cabe aclarar que Martin Fowler hace un pequeño análisis del patrón DAO basándose en el libro **Core J2EE Patterns: Best Practices and Design Strategies** (2001) de Deepak Alur, John Crupi y Dan Malks como una puerta de enlace de datos de tabla, pero no tiene claro si siempre se basa en una tabla y además especifica que DAO tiene otro significado en el mundo de Microsoft de aquel tiempo. 
