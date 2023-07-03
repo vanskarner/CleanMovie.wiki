@@ -82,9 +82,9 @@ flowchart LR
  PaymentMapper[Payment Mapper]
  PaymentPackage["Payment Package"]
 
- PaymentMapper --> Service
- PaymentMapper --> Fee
- PaymentMapper --> PaymentPackage
+ PaymentMapper -.-> Service
+ PaymentMapper -.-> Fee
+ PaymentMapper -.-> PaymentPackage
 ```
 Este patrón permite establecer comunicaciones entre dos subsistemas sin crear dependencias directas entre ellos. Un tipo de este mapper que probablemente hayas visto en varios proyectos es el siguiente:
 
@@ -113,18 +113,21 @@ classDiagram
     StudentDataMapper ..> DatabaseApi
 
     class Student{
+        - id: long
         - firstName: String
         - lastName: String
-        - major: Major
-        + anyBehavior()
-        + getFirstName()
-        + getLastName()
-        + getMajor()
+        - numberOfCredits: int
+        + Student(long,String,String,int)
+        + someBehavior(): boolean
+        + getId(): long
+        + getFirstName(): String
+        + getLastName(): String
+        + getNumberOfCredits(): int
     }
     class StudentDataMapper{
-        + insert()
-        + update()
-        + delete()
+        + insert(Student): void
+        + update(Student): void
+        + find(long): Student
     }
     class DatabaseApi
 ```
