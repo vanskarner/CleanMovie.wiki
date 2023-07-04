@@ -1,6 +1,8 @@
-Como mencioné anteriormente en el tema de [Transición](https://github.com/vanskarner/CleanMovie/wiki/Explanation-of-the-Cover-Diagram#transition), el uso de capas ayuda enormemente a comprender el propósito de cada nivel en una arquitectura. Sin embargo, resulta más significativo y representativo pensar en la arquitectura de un sistema de software como un conjunto de componentes que interactúan entre sí. Por lo tanto, se puede definir un componente como la agrupación de clases, módulos u otros artefactos de software que tienen un único propósito dentro de un sistema y pueden vincularse con otros componentes en un solo ejecutable. 
+Como mencioné en el tema de [Transición](https://github.com/vanskarner/CleanMovie/wiki/Explanation-of-the-Cover-Diagram#transition), el uso de capas ayuda enormemente a comprender el propósito de cada nivel en una arquitectura. Sin embargo, resulta más significativo y representativo pensar en la arquitectura de un sistema de software como un conjunto de componentes que interactúan entre sí.
 
-Los principios de componentes nos indican cómo construir y relacionar componentes en un arquitectura. Uncle Bob, en su libro "Clean Architecture: A Craftsman’s Guide to Software Structure and Design" (2017), menciona que estos principios nos indican "cómo colocar las habitaciones en los edificios", donde el edificio representa el sistema de software y las habitaciones representan los componentes.
+Los componentes se pueden definir como la agrupación de clases, módulos u otros artefactos de software que tienen un único propósito dentro de un sistema y pueden vincularse con otros componentes en un solo ejecutable. Asimismo, los principios de componentes son indicaciones de como construir y relacionar componentes en una arquitectura.
+
+Existen dos tipos de principios: los principios de cohesión y los principios de acoplamiento, cada uno compuesto por tres principios:
 
 # Principles of Component Cohesion
 Principios que determinan la asignación de clases u otros artefactos de software en un componente.
@@ -19,7 +21,9 @@ Un componente debe estar compuesto por artefactos de software que comparten un p
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
-Un componente debe tener una estrategia de cierre para reducir al mínimo los cambios posibles frente a un cambio de requisitos. Este principio es una extensión de SRP, ya que se alinea con la premisa: _"Un componente no debe tener múltiples razones para cambiar"_. Además, se relaciona con OCP, ya que se alinea con la premisa: _"Reúne en un mismo componente aquello que esté cerrado a los mismos tipos de cambio"_.
+Un componente debe tener una estrategia de cierre para reducir al mínimo los cambios posibles frente a un cambio de requisitos. 
+
+Este principio es una extensión de [SRP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#single-responsibility-principle), ya que se alinea con la descripción: _"Un componente no debe tener múltiples razones para cambiar"_. Además, se relaciona con [OCP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#open-closed-principle), ya que se alinea con la descripción: _"Reúne en un mismo componente aquello que esté cerrado a los mismos tipos de cambio"_.
 
 ## CRP: Principio Común de Reutilización
 <blockquote>
@@ -27,11 +31,13 @@ Un componente debe tener una estrategia de cierre para reducir al mínimo los ca
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
-Un componente debe contener artefactos de software que tiendan a ser reutilizados juntos, mientras que aquellos que no estén vinculados estrechamente entre sí no deben formar parte del componente. Este principio es una extensión de ISP, ya que se alinea con la premisa: _"No dependan de componentes que tienen clases o módulos que no necesite"_.
+Un componente debe contener artefactos de software que tiendan a ser reutilizados juntos, mientras que aquellos que no estén vinculados estrechamente entre sí no deben formar parte del componente.
+
+Este principio es una extensión de [ISP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#interface-segregation-principle), ya que se alinea con la descripción: _"No dependan de componentes que tienen clases o módulos que no necesite"_.
 
 ## Tension Diagram of the Cohesion Principles
 
-El siguiente diagrama se creó en base al que se presenta en el libro "Clean Architecture: A Craftsman’s Guide to Software Structure and Design" (2017) de Uncle Bob y solo se añadió algunos elementos. 
+El siguiente diagrama se creó en base al que se presenta en el libro **Clean Architecture: A Craftsman’s Guide to Software Structure and Design** (2017) y solo se añadió algunos elementos. 
 
 | Diagrama |
 | --- |
@@ -82,12 +88,12 @@ SDP cuenta con la fórmula llamada _**Inestabilidad (I)**_ y establece que la m�
 
 | Ejemplo: Calculando la métrica en el componente User |
 | --- |
-| Métrica en Componente User:<br>El valor de **Fan-in** es 3<br>El valor de **Fan-out** es 1<br>Por lo tanto:  $I=\displaystyle\frac{1}{3 + 1}$ -> $\displaystyle\frac{1}{4}$ -> 0.25 <br><br>Es útil al diagramar ubicar los componentes cambiables (inestables) en la parte superior, como se muestra con los componentes de Presentación y Persistencia, porque si notamos flechas que apuntan hacia arriba, supondrían una violación al SDP y también de ADP. Esto se debe a que los componentes estables no deberían depender de componentes inestables. |
+| Métrica en Componente User:<br>El valor de **Fan-in** es 3<br>El valor de **Fan-out** es 1<br>Por lo tanto:  $I=\displaystyle\frac{1}{3 + 1}$ = $\displaystyle\frac{1}{4}$ = 0.25 <br><br>Es útil al diagramar ubicar los componentes cambiables (inestables) en la parte superior, como se muestra con los componentes de Presentación y Persistencia, porque si notamos flechas que apuntan hacia arriba, supondrían una violación al SDP y también de ADP. Esto se debe a que los componentes estables no deberían depender de componentes inestables. |
 | ![ApplyingSDP](https://github.com/vanskarner/CleanMovie/assets/39975255/7e3c67ac-f3d0-4e81-9043-3eadbb584472) |
 
 | Violación de SDP |
 | --- |
-| El componente Authentication es un componente diseñado para ser fácilmente modificable (inestable) cuando sea necesario. Sin embargo, alguien a cargo del componente User ha establecido una dependencia hacia Authentication, lo cual provoca que cualquier cambio en Authentication tenga un impacto en User y en sus dependientes. Además, si comparamos las métricas de 0.33 para User y de 1 para Authentication, esto indica una violación de SDP |
+| En este caso, el componente Authentication está diseñado para ser fácilmente modificable (inestable) cuando sea necesario. Sin embargo, alguien a cargo del componente User ha establecido una dependencia hacia Authentication, lo cual provoca que cualquier cambio en Authentication tenga un impacto en User y en sus dependientes. Además, si comparamos las métricas de 0.33 para User y de 1 para Authentication, esto indica una violación de SDP |
 | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/16b4cce7-e5b5-41d0-b741-6b58bf169d0b" alt="SDP Violation" style="display: block; margin: auto;"></p> |
 
 | Solución al problema anterior |
@@ -103,7 +109,7 @@ SDP cuenta con la fórmula llamada _**Inestabilidad (I)**_ y establece que la m�
 
 Un componente estable debe ser abstracto para permitir su extensión a través del uso de interfaces, clases abstractas u otros artefactos abstractos, y está orientado a encapsular políticas de alto nivel. Por otro lado, un componente inestable debe ser concreto e incluir el software volátil que se puede cambiar fácilmente. 
 
-SAP en conjunto con SDP son una extensión de DIP para los componentes.
+Este principio en conjunto con SDP son una extensión de [DIP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#dependency-inversion-principle) para los componentes.
 
 ### Métrica en SAP
 SAP cuenta con la fórmula _**Abstractness (A)**_ y su valor representa la proporción de interfaces y clases abstractas en un componente en relación al número total de clases en el componente.
@@ -114,7 +120,7 @@ SAP cuenta con la fórmula _**Abstractness (A)**_ y su valor representa la propo
 
 | Ejemplo: Calculando la métrica en el componente User |
 | --- |
-| Métrica en Componente User:<br>El valor de **Na** es 3<br>El valor de **Nc** es 3<br>Por lo tanto:  $A=\displaystyle\frac{3}{3}$ -> 1 <br><br>Se puede observar que los componentes User y Publication son tan estables como abstractos. Esta abstracción les permite ser extendidos y además, estos componentes incluyen las políticas de alto nivel. |
+| Métrica en Componente User:<br>El valor de **Na** es 3<br>El valor de **Nc** es 3<br>Por lo tanto:  $A=\displaystyle\frac{3}{3}$ = 1 <br><br>Se puede observar que los componentes User y Publication son tan estables como abstractos. Esta abstracción les permite ser extendidos y además, estos componentes incluyen las políticas de alto nivel. |
 | ![SAP_Example](https://github.com/vanskarner/CleanMovie/assets/39975255/90556a87-9662-4933-9d40-e448766009ad) |
 
 ## Instability/Abstractness Graph
@@ -126,13 +132,13 @@ El siguiente gráfico se creó en base al mostrado en el libro "Clean Architectu
 
 **Zonas de Exclusión**: Por lo general, evite que sus componentes se encuentren en la zona de dolor y en la zona de inutilidad.
 * Zona de dolor: Los componentes ubicados aquí son difíciles de cambiar y extender. En esta área se pueden encontrar esquemas de bases de datos, bibliotecas de utilidades, entre otros.
-* Zona de Inutilidad: Los componentes ubicados aquí son entidades de software sin usar porque son muy abstractos y sin dependientes. En esta área se pueden encontrar interfaces que nunca fueron implementadas.
+* Zona de Inutilidad: Los componentes ubicados aquí son elementos de software sin usar porque son muy abstractos y sin dependientes. En esta área pueden encontrarse interfaces que nunca fueron implementadas.
 
 **La Secuencia Principal**: Es la zona más deseable donde se deben ubicar los componentes. Debemos apuntar a los extremos de la secuencia principal (puntos verdes) o cerca de esta (línea verde).
 
 | Ejemplo: Ubicando componentes en el grafico de Inestabilidad/Abstracción |
 | --- |
-| Es fundamental destacar que este ejemplo es meramente ilustrativo. Para lograr una representación más adecuada, sería necesario incluir más componentes, y dentro de estos componentes, es esencial considerar las estructuras de datos, adaptadores, mapeadores y otros elementos necesarios. |
+| Es fundamental destacar que este ejemplo es meramente ilustrativo. Para lograr una representación más adecuada, sería necesario incluir muchos más componentes, y dentro de estos componentes, muchos más elementos de software. |
 | ![SDP_SAP_LocationDiagram](https://github.com/vanskarner/CleanMovie/assets/39975255/b4bfabb8-b41c-4340-9bc8-9d5d405021d1) |
 
 ### Métrica de la Distancia de la Secuencia Principal
@@ -144,7 +150,7 @@ Esta métrica representa cuán alejado está un componente de la Secuencia princ
 
 | Ejemplo: Calculando D en el Componente User  |
 | --- |
-| Métrica en Componente User:<br>El valor de **A** es 1<br>El valor de **I** es 0.25<br>Por lo tanto: $D= \left\|1+0.25-1\right\|$ -> $\left\|1.25-1\right\|$ -> 0.25 |
+| Métrica en Componente User:<br>El valor de **A** es 1<br>El valor de **I** es 0.25<br>Por lo tanto: $D= \left\|1+0.25-1\right\|$ = $\left\|1.25-1\right\|$ = 0.25 |
 | ![DInComponents](https://github.com/vanskarner/CleanMovie/assets/39975255/2a65248a-8089-4f6d-90ab-cd01ac588731) |
 
 |Ejemplo: Seguimiento del Componente User |
