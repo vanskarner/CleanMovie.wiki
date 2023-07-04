@@ -2,7 +2,7 @@ Como mencioné en el tema de [Transición](https://github.com/vanskarner/CleanMo
 
 Los componentes se pueden definir como la agrupación de clases, módulos u otros artefactos de software que tienen un único propósito dentro de un sistema y pueden vincularse con otros componentes en un solo ejecutable. Asimismo, los principios de componentes son indicaciones de como construir y relacionar componentes en una arquitectura.
 
-Existen dos tipos de principios: los principios de cohesión y los principios de acoplamiento, cada uno compuesto por tres principios:
+Existen dos tipos de principios: los Principios de Cohesión y los Principios de Acoplamiento, cada uno compuesto por tres principios:
 
 # Principles of Component Cohesion
 Principios que determinan la asignación de clases u otros artefactos de software en un componente.
@@ -73,7 +73,9 @@ La dependencia entre componentes debe estar libre de ciclos, ya sea mediante la 
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
-Cualquier componente volátil no debería depender de otro componente difícil de cambiar, ya que también se volverá complicado cambiarlo. SDP apunta a la estabilidad, donde un componente se considera estable cuando varios otros componentes dependen de él, mientras que se considera inestable cuando no tiene componentes que lo utilicen. 
+Cualquier componente volátil no debería depender de otro componente difícil de cambiar, ya que también se volverá complicado cambiarlo. 
+
+SDP apunta a la estabilidad, donde un componente se considera estable cuando varios otros componentes dependen de él, mientras que se considera inestable cuando no tiene componentes que lo utilicen. 
 
 | Ejemplo: Componente Estable e Inestable |
 | :---: |
