@@ -1,4 +1,6 @@
-Son pautas de diseño a nivel de código para escribir software que promueven la modularidad, extensibilidad y mantenibilidad. Existen 5 principios:
+Son pautas de diseño a nivel de código para escribir software que promueven la modularidad, extensibilidad y mantenibilidad. Aunque son principios a nivel de código, tienen una gran influencia en los principios de los componentes, por lo que sus conceptos también reflejan eso.
+
+Existen 5 principios:
 
 # Single Responsibility Principle
 Establece que cada clase, módulo o componente de software debe tener una única responsabilidad clara y específica, esto implica que no debe tener dependencias o responsabilidades adicionales que no estén relacionadas con su propósito principal.
@@ -34,7 +36,7 @@ Este principio establece que las interfaces deben ser específicas y coherentes 
 |Tenemos la interface _Repository_ y dos clases que la implementan; sin embargo, el método `getRemoteItems()` no se usa en _LocalRepository_ y el método `getLocalItems()` no se usa en _RemoteRepository_. Esto indica un incumplimiento de este principio.|Para cumplir este principio, es necesario crear otra interface para dividir mejor las funcionalidades para cada implementación. Ahora tenemos la interface _LocalRepository_ y _RemoteRepository_, junto con sus respectivas implementaciones, donde los métodos son específicos y coherentes.|
 
 # Dependency Inversion Principle
-Este principio establece que las reglas de negocio no deben depender directamente de aquellos módulos o componentes encargados de detalles de implementación.
+Este principio establece que las políticas de alto nivel no deben depender directamente de los detalles de bajo nivel, sino de abstracciones.
 
 |Ejemplo Incorrecto|Ejemplo Correcto|
 |:---:|:---:|
