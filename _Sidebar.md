@@ -15,7 +15,7 @@
 	* [Duplication](https://github.com/vanskarner/CleanMovie/wiki/Duplication)
 * Design Principles
 	* [SOLID Principles](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles)
-	* [Components Principle](https://github.com/vanskarner/CleanMovie/wiki/Components-Principle)
+	* [Component Principles](https://github.com/vanskarner/CleanMovie/wiki/Component-Principles)
 * General Layers
 	* [Domain](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#domain)
 	* [Interface adapters](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#interface-adapters)
