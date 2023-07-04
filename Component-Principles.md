@@ -2,7 +2,7 @@ Como mencioné en el tema de [Transición](https://github.com/vanskarner/CleanMo
 
 Los componentes se pueden definir como la agrupación de clases, módulos u otros artefactos de software que tienen un único propósito dentro de un sistema y pueden vincularse con otros componentes en un solo ejecutable. Asimismo, los principios de componentes son indicaciones de como construir y relacionar componentes en una arquitectura.
 
-Existen dos tipos de principios: los Principios de Cohesión y los Principios de Acoplamiento, cada uno compuesto por tres principios:
+Existen dos tipos de principios: los Principios de Cohesión y los Principios de Acoplamiento, cada uno compuesto por tres principios.
 
 # Principles of Component Cohesion
 Principios que determinan la asignación de clases u otros artefactos de software en un componente.
