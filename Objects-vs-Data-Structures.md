@@ -1,6 +1,6 @@
-Este tema esta redactado en base al post del tío Bob (2019) llamado: [Classes vs. Data Structures](https://blog.cleancoder.com/uncle-bob/2019/06/16/ObjectsAndDataStructures.html) y también en base a su libro **Clean Code (2008)** en el capítulo **Objetos y estructuras de datos**.
+Este tema está redactado en base al post del tío Bob llamado: [Classes vs. Data Structures](https://blog.cleancoder.com/uncle-bob/2019/06/16/ObjectsAndDataStructures.html) (2019) y también en base a su libro **Clean Code** (2008) en el capítulo **Objetos y estructuras de datos**.
 
-Es importante conocer y diferenciar el propósito de cada elemento. Para facilitar esto, utilizaremos el siguiente diagrama donde representamos formas geométricas tanto en el contexto de los objetos como en las estructuras de datos:
+Aquí quiero indicar que es importante conocer y diferenciar el propósito entre un objeto y una estructura de datos. Para facilitar esto, utilizaremos el siguiente diagrama donde representamos formas geométricas tanto en el contexto de los objetos como en las estructuras de datos.
 
 |Objects and data structures trying to represent the same thing|
 |:---:|
@@ -14,7 +14,7 @@ Entonces conforme a lo anterior visto, podemos deducir que los dos elementos o c
 
 || 📦 Objetos| ℹ️ Estructuras de datos|
 |---|---|---|
-|Descripción|Es un conjunto de funciones que operan sobre elementos de datos encapsulados, mostrando comportamiento y ocultando sus datos|Es un conjunto cohesivo de elementos de datos que carecen de comportamiento significativo, generalmente usado para el intercambio de información|
+|Descripción|Es un conjunto de funciones que operan sobre elementos de datos encapsulados, mostrando comportamiento y ocultando sus datos|Es un conjunto cohesivo de elementos de datos que carecen de comportamiento significativo, generalmente usado para el intercambio de datos|
 |Detalle|Es fácil agregar nuevos tipos sin cambiar las funciones existentes. Sin embargo, es difícil agregar nuevas funciones a un conjunto existente.|Es fácil agregar nuevas funciones, solo se agregan. Sin embargo, es difícil agregar nuevos tipos, porque se debe cambiar cada función.|
 |Ejemplos|Casos de uso, Entidades de negocio, etc|DTO, Tablas de base de datos, modelos, etc|
 
@@ -33,8 +33,7 @@ Aquí te presento algunos ejemplos de estructuras de datos simples:
 
 Por lo tanto, a partir de la descripción previa y los ejemplos mostrados, se puede distinguir lo siguiente:
 
-* Es preferible escoger los ejemplos 1 y 3 como sus alternativas.
 * En el ejemplo 2, hay un método que devuelve la misma estructura de datos con valores por defecto.
-* El ejemplo 4 es curioso, porque se puede decir que parece mas un objeto porque sus atributos son privados; sin embargo, no aporta ningún comportamiento y los métodos que tiene están destinados solo a interactuar con sus elementos. Por lo general evite usar esta forma.
-* Las estructuras de datos no deben contener dependencias hacia objetos. En cambio, es posible tener una estructura de datos dentro de otra (aunque se sugiere que sea lo más simple posible).
-* En todos los casos, las estructuras de datos no deben tener métodos que conviertan de un formato a otro. No funcionan como un mapeador.
+* El ejemplo 4 es curioso, ya que podría considerarse más como un objeto debido a que sus atributos son privados; sin embargo, no lo es porque no aporta ningún comportamiento y los métodos disponibles solo están destinados a interactuar con sus elementos. En general, se recomienda evitar el uso de esta forma.
+* Las estructuras de datos no deben contener dependencias hacia objetos. En cambio, pueden tener dependencias hacia otras estructuras de datos (aunque se sugiere que sea lo más simple posible).
+* En todos los casos, las estructuras de datos no deben tener métodos que conviertan de un formato a otro, ya que no funcionan como un [Mapper](https://github.com/vanskarner/CleanMovie/wiki/Learn-Design-Patterns#assembler-object).
