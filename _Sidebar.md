@@ -17,9 +17,10 @@
 	* [SOLID Principles](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles)
 	* [Component Principles](https://github.com/vanskarner/CleanMovie/wiki/Component-Principles)
 * General Layers
-	* [Domain](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#domain)
-	* [Interface adapters](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#interface-adapters)
-	* [Technical Infrastructure](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#interface-adapters)
+	* [Enterprise Business Rules](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#enterprise-business-rules)
+	* [Application Business Rules](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#application-business-rules)
+	* [Interface Adapters](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#interface-adapters)
+	* [Technical Infrastructure](https://github.com/vanskarner/CleanMovie/wiki/General-Layers#technical-infrastructure)
 * Boundaries
 	* [How to cross the boundaries between layers](https://github.com/vanskarner/CleanMovie/wiki/Boundaries#how-to-cross-the-boundaries-between-layers)
 	* [Threads](https://github.com/vanskarner/CleanMovie/wiki/Boundaries#threads)
