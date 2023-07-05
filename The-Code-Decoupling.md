@@ -21,26 +21,28 @@ Separamos el código fuente en función de las características relacionadas con
 # Ports and Adapters
 Organizamos el código teniendo en cuenta que el código base solo está compuesto por un interior (dominio) y un exterior (infraestructura).
 
-|Ports and Adapters|
-|:---:|
-|![PortsAdapters](https://github.com/vanskarner/CleanMovie/assets/39975255/4a0fdc1e-280e-4377-a5f0-7625f6fabeda)|
-|Este ejemplo es similar al enfoque de paquete por capa en su segunda forma, pero utiliza los conceptos de puertos y adaptadores de la [Arquitectura Hexagonal .](https://web.archive.org/web/20060711221010/http://alistair.cockburn.us:80/index.php/Hexagonal_architecture)|
+| Ports and Adapters |
+| :---: |
+| ![PortsAdapters](https://github.com/vanskarner/CleanMovie/assets/39975255/4a0fdc1e-280e-4377-a5f0-7625f6fabeda) |
+| Este ejemplo puede parecer similar al enfoque de paquete por capa en su segunda forma, pero utiliza los conceptos de puertos y adaptadores de la [Arquitectura Hexagonal .](https://web.archive.org/web/20060711221010/http://alistair.cockburn.us:80/index.php/Hexagonal_architecture) |
 
 # Package by Component
-Agrupación de todas las responsabilidades relacionadas con un componente en un único paquete, con una visión centrada en el servicio. La lógica empresarial y el código de persistencia residen en un solo componente general, manteniendo la separación de preocupaciones dentro de este componente y separándolo del código relacionado con la interfaz de usuario.
+Agrupación de todas las responsabilidades relacionadas con un componente en un único paquete, con una visión centrada en el servicio. La lógica de negocio y el código de persistencia residen en un solo componente general, manteniendo la separación de preocupaciones dentro de este componente y separándolo del código relacionado con la interfaz de usuario.
 
 | Package by Component |
 | :---: |
 |![ByComponent](https://github.com/vanskarner/CleanMovie/assets/39975255/cb104bb7-1f47-4234-a9b7-0b7c9673c3dd)|
-| Las reglas de negocio (lógica empresarial) y el código de persistencia residen en un solo paquete para ofrecer servicios únicamente a través de una interfaz (abstracción). Esta interface se puede llamar **componente**, pero también considero valido llamarlo **servicio**, porque eso es justamente lo que ofrece un componente. |
+| En este ejemplo, tanto la lógica de negocio como el código de persistencia residen en un solo paquete, con el propósito de ofrecer servicios exclusivamente a través de una abstracción (interfaz). Esta interface se puede llamar **componente**, pero también considero valido llamarlo **servicio**, porque eso es justamente lo que ofrece un componente. |
 
 El proyecto tiene un intento de este enfoque en su rama principal: [package_by_component](https://github.com/vanskarner/CleanMovie/tree/package_per_component)
 
 ### Observation
-Aunque la esencia de este enfoque consiste en **"Agrupar la lógica empresarial y el código de persistencia en un solo componente"**, personalmente considero más apropiado decir **"Agrupar todas las responsabilidades relacionadas en un solo componente, excluyendo todo lo relacionado con la interfaz de usuario y los mecanismos de entrega"**. Menciono esto porque podría haber otros conceptos además del código de persistencia que podrían estar contenidos en ese componente de grano grueso.
+Aunque la esencia de este enfoque consiste en **"Agrupar la lógica de negocio y el código de persistencia en un solo componente"**, personalmente considero más apropiado decir **"Agrupar todas las responsabilidades relacionadas en un solo componente, excluyendo todo lo relacionado con la interfaz de usuario y los mecanismos de entrega"**. Menciono esto porque podría haber otros conceptos además del código de persistencia que podrían estar contenidos en ese componente de grano grueso.
 
 # Encapsulation
 La idea general de la encapsulación consiste en ocultar los detalles internos y mostrar solo lo necesario. Para ejemplificar esto justamente todos los diagramas anteriores tienen clases e interfaces que tienen un color gris para indicar que no son visibles para otros paquetes. 
+
+Veamos la diferencia entre no aplicar la encapsulación y aplicarla:
 
 | Without Encapsulation | With Encapsulation |
 | :---: | :---: | 
@@ -48,7 +50,7 @@ La idea general de la encapsulación consiste en ocultar los detalles internos y
 | Si todo se marca como público, cualquier enfoque utilizado será inútil y se reduce a un simple mecanismo de organización en lugar de encapsulación. | Aquí hay un adecuado manejo de lo que se muestra y lo que no se muestra, lo que permite una clara delimitación en cada enfoque. |
 
 ## The discipline is not enough
-Para hacer cumplir estos enfoques y garantizar que solo ciertas partes del código sean accesibles desde otras partes, necesitamos algo más que disciplina para lograrlo; por ejemplo, especificar que los presentadores no puedan acceder directamente a los repositorios. Para lograrlo, contamos con las siguientes opciones:
+Para hacer cumplir estos enfoques y garantizar que solo ciertas partes del código sean accesibles desde otras partes, necesitamos algo más que disciplina para lograrlo; por ejemplo, especificar que los presentadores no puedan acceder directamente a los repositorios sin antes pasar por los casos de uso. Para lograrlo, contamos con las siguientes opciones:
 
 * Using static analysis tools ([NDepend](https://www.ndepend.com/), [Structure101](https://structure101.com/), [Checkstyle](https://checkstyle.sourceforge.io/), and others).
 * Using the compiler. (Preferable)
