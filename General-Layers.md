@@ -13,7 +13,7 @@ Contiene las reglas de negocio generales, críticas o independientes de la aplic
 # Application Business Rules
 Contiene las reglas de negocio específicas de la aplicación que describe cómo se utiliza un sistema automatizado. Estas reglas están representadas por "Casos de Uso" o también conocidos como "Interactores" y especifican cómo los usuarios interactúan con los objetos de negocio y el sistema, sin centrarse en la apariencia del sistema o en detalles específicos.
 
-Se propone que, para acceder a la funcionalidad de los casos de uso, se realice a través de una interfaz de servicio. Esta interfaz reúne la funcionalidad de todos los casos de uso y representa una forma más conveniente que llamar directamente a cada caso de uso.
+Se propone que, para acceder a la funcionalidad de los casos de uso, se realice a través de una interfaz de servicio. Esta interfaz reúne la funcionalidad de todos los casos de uso y representa una forma más conveniente en lugar de llamar directamente a cada caso de uso.
 
 | Example |
 | :---: |
@@ -43,9 +43,9 @@ Las reglas de negocio de la aplicación y las reglas de negocio de la empresa in
 Aquí residen los patrones MVC, MVP y MVVM, también están presentes los adaptadores para transformar datos al formato más conveniente.
 
 | Example |
-| :---: |
-| ![InterfaceAdaptersUMLpng](https://github.com/vanskarner/CleanMovie/assets/39975255/3c117348-7360-4daa-a850-9451e44f80af) |
-| Aquí podemos observar el clásico patrón MVP. Además, delegamos la responsabilidad de convertir de un formato a otro a la clase [Mapper](https://github.com/vanskarner/CleanMovie/wiki/Learn-Design-Patterns#assembler-object). |
+| --- |
+| <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3c117348-7360-4daa-a850-9451e44f80af" alt="Interface Adapters" style="display: block; margin: auto;"></p> |
+| Aquí podemos observar el patrón MVP. Además, delegamos la responsabilidad de convertir de un formato a otro a la clase [Mapper](https://github.com/vanskarner/CleanMovie/wiki/Learn-Design-Patterns#assembler-object). |
 
 # Technical Infrastructure
 Representa el detalle y se componen de frameworks, librerías y herramientas.
