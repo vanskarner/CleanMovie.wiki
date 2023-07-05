@@ -11,7 +11,7 @@ Esta representación básicamente tiene el mismo significado que el post origina
 
 :white_square_button: Capas o Niveles
 
-Las formas rectangulares representan visualmente las capas o niveles de una arquitectura de forma muy simplificada, donde el nivel de abstracción aumenta a medida que se avanza. Por lo tanto, las capas externas tienen un bajo nivel de abstracción, mientras que las internas tienen un alto nivel de abstracción.
+Las formas rectangulares representan visualmente las capas o niveles en cualquier arquitectura de forma muy simplificada, donde el nivel de abstracción aumenta a medida que se avanza. Por lo tanto, las capas externas tienen un bajo nivel de abstracción, mientras que las internas tienen un alto nivel de abstracción.
 
 :arrow_right: Reglas de dependencia
 
