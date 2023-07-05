@@ -39,7 +39,7 @@ Las reglas de negocio de la aplicación y las reglas de negocio de la empresa in
 <footer>- Eric Evans, <cite>Domain-Driven Design: Tackling Complexity in the Heart of Software</cite>, 2003</footer>
 </blockquote>
 
-# Interface adapters
+# Interface Adapters
 Aquí residen los patrones MVC, MVP y MVVM, también están presentes los adaptadores para transformar datos al formato más conveniente.
 
 | Example |
