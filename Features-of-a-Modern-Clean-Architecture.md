@@ -6,13 +6,13 @@ These are the classic features we were introduced to in 2012 with the descriptio
 * :white_check_mark: **Independent of Database**: The database does not affect the development of the other layers
 * :white_check_mark: **Independent of any external agency**: The business rules are ignorant of the other layers
 
-However, we can humbly infer more features based on the book **Clean Architecture (2017)**:
+However, as one gains experience in this type of industry, other necessary characteristics can be inferred that are also indirectly found in the book **Clean Architecture: A Craftsman’s Guide to Software Structure and Design** (2017). Therefore, I humbly submit these additional features:
 
 * :white_check_mark: **Scalable**: Ease of adding new features.
 * :white_check_mark: **Reveals its purpose**: The structure of the top level reveals its workings to developers.
 * :white_check_mark: **Modular encapsulation or strict encapsulation**: Shows only what is necessary.
 * :white_check_mark: **Independent development capability**: The system architecture will support team organization.
 
-Personally, I consider that all the features described as a whole represent clean modern architecture.
+Personally, I consider that all the features described as a whole represent "Modern Clean Architecture".
 
 Feel free to discuss these points in the [Discussion Section](https://github.com/vanskarner/CleanMovie/discussions).
