@@ -1,7 +1,7 @@
 Toda buena arquitectura dispone de pruebas que ayuden a garantizar la calidad del software, validar los cambios, mantener la integridad de la arquitectura y facilitar la refactorización. 
 
 # Aspectos básicos sobre las pruebas
-* Las pruebas al igual que el código de producción utilizan los principios de diseño visto en el apartado **Design Principles**
+* Las pruebas, al igual que el código de producción, utilizan los principios de SOLID y los principios de componentes.
 * Siguen la regla de dependencia de la Arquitectura Limpia.
 * Su función es apoyar el desarrollo y no la operación.
 * Una prueba que es difícil de probar generalmente está mal diseñada.
