@@ -1,7 +1,14 @@
-Toda buena arquitectura dispone de pruebas que ayuden a garantizar la calidad del software, validar los cambios, mantener la integridad de la arquitectura y facilitar la refactorización. Las pruebas al igual que otro componente siguen la regla de dependencia y su función es apoyar el desarrollo.
+Toda buena arquitectura dispone de pruebas que ayuden a garantizar la calidad del software, validar los cambios, mantener la integridad de la arquitectura y facilitar la refactorización. 
+
+# Aspectos básicos sobre las pruebas
+* Las pruebas al igual que el código de producción utilizan los principios de diseño visto en el apartado **Design Principles**
+* Siguen la regla de dependencia de la Arquitectura Limpia.
+* Su función es apoyar el desarrollo y no la operación.
+* Una prueba que es difícil de probar generalmente está mal diseñada.
+* Todas las pruebas son iguales desde un punto de vista arquitectónico.
 
 # Tipos de pruebas de software
-A nivel general contamos con los siguientes tipos:
+Aunque todas las pruebas son iguales desde un punto de vista arquitectónico, se pueden distinguir diferentes tipos según el contexto:
 
 |Pruebas|Descripcion|
 |---|---|
