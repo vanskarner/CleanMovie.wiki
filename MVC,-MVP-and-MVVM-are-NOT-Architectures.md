@@ -31,9 +31,49 @@ A continuación, veamos qué nos dicen los propios creadores sobre sus aportes:
 |<blockquote><p>I created the Model-View-Controller pattern as an obvious solution to the general problem of giving users control over their information as seen from multiple perspectives.</p><footer>- Trygve M. H. Reenskaug, <cite><a href="https://folk.universitetetioslo.no/trygver/">MVC: Model-View-Controller</a></cite>, 1979</footer></blockquote>|<blockquote><p>For these reasons, we believe the MVP programming model is a fundamental design pattern for applications development.</p><footer>- Mike Potel, <cite><a href="http://www.wildcrest.com/Potel/Portfolio/mvp.pdf">MVP: Model-View-Presenter The Taligent Programming Model for C++ and Java</a></cite>, 1996</footer></blockquote>|<blockquote><p>Once you've grokked the Model/View/ViewModel pattern any UI problem is quickly stated in its terms.</p><footer>- John Gossman, <cite><a href="https://learn.microsoft.com/en-us/archive/blogs/johngossman/introduction-to-modelviewviewmodel-pattern-for-building-wpf-apps">Introduction to Model/View/ViewModel pattern for building WPF apps</a></cite>, 2005</footer></blockquote>|
 
 # Arquitectura 
-La arquitectura de un sistema de software especifica cómo se divide el sistema en componentes, determina su disposición y define la forma en que se comunican entre sí. Esta arquitectura cambia a lo largo del tiempo debido a cambios en los requisitos, criterios de diseño y otros factores, por lo que representa un equilibrio constante.
+La arquitectura de un sistema de software es la forma que se le da a un sistema dividido en componentes, especificando su disposición e interacción entre estos componentes. Esta arquitectura cambia a lo largo del tiempo debido a cambios en los requisitos, criterios de diseño y otros factores, por lo que representa un equilibrio constante.
 
-| Arquitectura y MVC - MVP - MVVM  |
-| :---: |
-| ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/72311c7b-d5ea-4357-9611-ee917729cd0f) |
-| Si bien una arquitectura real puede tener mucho más que solo estos tres componentes, nos sirve para indicar que estos patrones están estrechamente relacionados con el componente de presentación y representan el detalle de solo una parte en la arquitectura. |
+## Aspectos de una arquitectura
+- Debe apuntar a facilitar el desarrollo, despliegue, operación y mantenimiento del sistema.
+- Debe apunta a soportar el ciclo de vida del sistema.
+- Guarda poca relación con el funcionamiento del sistema.
+
+## Ejemplos
+Los siguientes ejemplos son una simplificación de un pequeño sistema para el departamento de cobranzas:
+
+### Predominio del concepto de negocio
+Esta arquitectura enfatiza globalmente su propósito, cualquier desarrollador sabe la finalidad de ese sistema con solo ver sus componentes.
+El hecho de que el sistema se entregue en la web usando algunos de los patrones vistos anteriormente es un detalle, ya que su arquitectura no se orientado a satisfacerlo.
+La arquitectura no se ve influida por cómo se entregue el sistema
+Para hacerlo viable es necesario desarrollar una estrategia para evitar 
+Este componentes bien aislados se pueden asignar a equipos para que lo puedan trabajar de forma independiente.
+Esta arquitectura admite la organización de equipo de componentes.
+
+```mermaid
+flowchart TB
+    WebPresentation -.-> Acreedor
+    Acreedor -.-> Cartera
+    Cartera -.-> Deuda
+    Deuda -.-> Deudor
+    Deuda -.-> Producto
+    Deuda -.-> Actividad
+    Cartera -.-> Cobranza
+    Cobranza -.-> Actividad
+
+    WebPresentation["«component»
+    Web Page"]
+    Acreedor["«component»
+    Creditor"]
+    Cartera["«component»
+    Portfolio"]
+    Deuda["«component»
+    Debt"]
+    Deudor["«component»
+    Debtor"]
+    Actividad["«component»
+    Activity"]
+    Cobranza["«component»
+    Collection"]
+    Producto["«component»
+    Product"]
+```
