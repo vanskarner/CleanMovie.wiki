@@ -37,17 +37,10 @@ La arquitectura de un sistema de software es la forma que se le da a un sistema 
 - Debe apuntar a facilitar el desarrollo, despliegue, operación y mantenimiento del sistema.
 - Debe apunta a soportar el ciclo de vida del sistema.
 - Guarda poca relación con el funcionamiento del sistema.
+- 
 
-## Ejemplos
-Los siguientes ejemplos son una simplificación de un pequeño sistema para el departamento de cobranzas:
-
-### Predominio del concepto de negocio
-Esta arquitectura enfatiza globalmente su propósito, cualquier desarrollador sabe la finalidad de ese sistema con solo ver sus componentes.
-El hecho de que el sistema se entregue en la web usando algunos de los patrones vistos anteriormente es un detalle, ya que su arquitectura no se orientado a satisfacerlo.
-La arquitectura no se ve influida por cómo se entregue el sistema
-Para hacerlo viable es necesario desarrollar una estrategia para evitar 
-Este componentes bien aislados se pueden asignar a equipos para que lo puedan trabajar de forma independiente.
-Esta arquitectura admite la organización de equipo de componentes.
+## Ejemplo
+El siguiente ejemplo es una representación simplificada de un pequeño sistema para el departamento de cobranzas:
 
 ```mermaid
 flowchart TB
@@ -77,3 +70,27 @@ flowchart TB
     Producto["«component»
     Product"]
 ```
+### Estrategia de despliegue
+Si bien el ejemplo anterior demuestra un predominio de la lógica de negocio, puede cambiar con el tiempo e incluir muchos más cosas. Además, no siempre se tienen claros los objetivos para comenzar de ese modo.
+
+| A nivel de fuente | A nivel de implementación | A nivel de servicios |
+| :---: | :---: | :---: |
+| imagen | A nivel de implementación | A nivel de servicios |
+
+
+, la realidad es otra y nos enfrentamos a diferentes circunstancias.
+
+- el desacoplamiento que hicimos por el bien de los casos de uso también ayuda con las operaciones
+-Siempre que las capas y los casos de uso estén desacoplados, la arquitectura del sistema admitirá la organización de los equipos, independientemente de si están organizados como equipos de funciones, equipos de componentes, equipos de capas o alguna otra variación.
+-El desacoplamiento de los casos de uso y las capas también ofrece un alto grado de flexibilidad en la implementación 
+- problemas de desarrollo, implementación y operación
+- Una buena arquitectura permitirá que un sistema pase de monolito, luego crezca hasta convertirse en un conjunto de unidades implementables de forma independiente y finalmente a microservicios, como tambien la arquitectura permitira la reversión hasta el nivel de monolito.
+- La arquitectura permite que las implementaciones grandes puedan usar un modo, mientras que las implementaciones pequeñas pueden usar otro.
+
+### Predominio del concepto de negocio
+Esta arquitectura enfatiza globalmente su propósito, cualquier desarrollador sabe la finalidad de ese sistema con solo ver sus componentes.
+El hecho de que el sistema se entregue en la web usando algunos de los patrones vistos anteriormente es un detalle, ya que su arquitectura no se orientado a satisfacerlo.
+La arquitectura no se ve influida por cómo se entregue el sistema
+Para hacerlo viable es necesario desarrollar una estrategia para evitar 
+Este componentes bien aislados se pueden asignar a equipos para que lo puedan trabajar de forma independiente.
+Esta arquitectura admite la organización de equipo de componentes.
