@@ -51,15 +51,14 @@ La arquitectura de un sistema de software es la forma que se le da a un sistema 
   - Una arquitectura facilita el despliegue inmediato: La arquitectura no depende de los archivos de configuración ni tampoco de la organización de directorios o archivos. 
 
 - Un arquitectura facilita el operación:
-La operación se ve desde 2 perspectivas
-
-  - Revelar la operación: Resaltar y enfocarse en los casos de uso, las funciones y los comportamientos esenciales del sistema, considerándolos como elementos fundamentales y visibles para los desarrolladores.
-  - Mantener los componentes aislados de los detalles del funcionamiento operativo del sistema
-- Los componentes son ajenos al funcionamiento operativo del sistema: Los componentes bien aislados y que no asumen los medios de comunicación les permite durante su operación cambiar entre las distintas estrategias de despliegue.
-
+  - La operación se puede analizar desde 2 perspectivas:
+    - Una arquitectura tiene poca relación con el rendimiento de la operación: La optimización del rendimiento es un detalle que pueden permitirse los componentes bien aislados, agregando más hardware y cambiando entre las distintas estrategias de despliegue a medida que cambie las necesidades operativas del sistema.
+    - Una arquitectura se relaciona más con el esfuerzo cognitivo: Entender lo que hace el sistema es parte crítica a nivel de operación e implica destacar casos de uso, funciones y comportamientos clave, visibles para los desarrolladores.
 
 - Un arquitectura facilita el mantenimiento:
-
+  - Al separar el sistema en componentes y aislar esos componentes a través de interfaces estables se mitiga el riesgo de romper algo al agregar funcionalidades o reparar defectos.
+-------------------
+----
 Desarrollo:
 - Descomposición del sistema en componentes: Asegura una vida larga y saludable para el sistema y permite a los equipos formados trabajarlos de forma independiente.
 Despliegue:
