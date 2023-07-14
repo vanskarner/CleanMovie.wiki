@@ -18,7 +18,7 @@ La arquitectura de un sistema de software es la forma que se le da a un sistema 
     - Una arquitectura se relaciona más con el esfuerzo cognitivo: Entender lo que hace el sistema es parte crítica a nivel de operación e implica destacar casos de uso, funciones y comportamientos clave, visibles para los desarrolladores.
 
 - Mantenimiento
-  - Una arquitectura que separa el sistema en componentes y los aísla mitiga el riesgo de romper algo al agregar funcionalidades o reparar defectos.
+  - Una arquitectura reduce el riesgo al agregar funciones o reparar defectos: La descomposición en componentes bien aislados facilita las tareas de mantenimiento. 
 -------------------
 
 ## Ejemplo
