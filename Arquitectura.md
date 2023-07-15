@@ -5,7 +5,7 @@ La arquitectura de un sistema de software es la forma que se le da a un sistema 
 - **No se enfoca en los detalles operativos del sistema**: Guarda poca relación con el funcionamiento del sistema, solo a un nivel pasivo y cosmético.
 - **Mantiene las opciones abiertas**: Ante los objetivos cambiantes, podemos recurrir a los principios de diseño (principios SOLID y principios de componentes) para mantener tantas opciones abiertas como sea posible.
 
-# Relación con el Ciclo de Vida del Sistema
+# Relación con el Ciclo de Vida
 ## Desarrollo
 - **Una arquitectura descompone el sistema en componentes**: Esta descomposición garantiza la estabilidad y la integridad del sistema, al tiempo que permite a los equipos trabajar de forma independiente en cada uno de los componentes.
 
@@ -35,3 +35,17 @@ Una arquitectura no son detalles de despliegue, los componentes pueden estar des
 En otras palabras, si creías que los monolitos, las unidades desplegables, la Arquitectura Orientada a Servicios (SOA) y los microservicios son arquitecturas o forman parte de tu arquitectura, déjame decirte que no lo son. En realidad, actúan más como medios para respaldar la demanda que requiere el sistema, es decir, estrategias de despliegue.
 
 ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/771881f5-d77e-4953-a252-077d9a0283a8)
+
+# Componentes
+Encontramos 2 definiciones para el concepto de componentes:
+
+<blockquote>
+<p>Components are the units of deployment. They are the smallest entities that can be deployed as part of a system. In Java, they are jar files.</p>
+<footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
+</blockquote>
+
+<blockquote>
+<p>A grouping of related functionality behind a nice clean interface, which resides inside an execution environment like an application.</p>
+<footer>- Simon Brown(Author of the C4 Model), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer></blockquote>
+
+Mi definición de componente no se aleja mucho de la idea central de los conceptos anteriores y se relaciona en parte con los conceptos que proporciona UML. Ya lo he definido en la sección de [Transition](https://github.com/vanskarner/CleanMovie/wiki/Explanation-of-the-Cover-Diagram#transition)
