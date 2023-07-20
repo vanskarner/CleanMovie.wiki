@@ -1,6 +1,6 @@
-Es común confundir a MVC, MVP y MVVM como arquitecturas de software en lugar de patrones de diseño, tanto en el desarrollo móvil como en el desarrollo web. Por lo tanto, es importante destacar que estos patrones no definen una arquitectura completa, sino que son solo una parte dentro de la arquitectura de un software.
+Es común confundir a MVC, MVP y MVVM como arquitecturas de software en lugar de patrones de diseño, tanto en el desarrollo móvil como en el desarrollo web. Sin embargo, es importante destacar que estos patrones no constituyen una arquitectura completa por sí mismos, sino que representan el detalle dentro de un componente individual en la arquitectura de un software más amplio.
 
-El siguiente diagrama es una representación simplificada de los patrones mas comúnmente usados:
+El siguiente diagrama es una representación simplificada de los patrones más comúnmente utilizados:
 
 ![MVC-MVP-MVVM](https://github.com/vanskarner/CleanMovie/assets/39975255/270e872e-e6d7-4ba1-9b97-80c43f84bcb4)
 
@@ -20,9 +20,7 @@ Si nos enfocamos únicamente en los fragmentos "MVP is an architecture" y "the M
 MVC, MVP y MVVM comparten ciertas características con las bases de la arquitectura, como la separación de responsabilidades y la organización de componentes, representando una guía para estructurar el código en aplicaciones. Estas similitudes pueden llevar a creer erróneamente que estos patrones constituyen una arquitectura completa por sí solos.
 
 # MVC, MVP y MVVM son patrones
-En general, podemos considerar a MVC, MVP y MVVM como patrones de diseño utilizados para estructurar y organizar la lógica de presentación y la interacción con los datos en una aplicación. 
-
-Estos patrones están particularmente relacionados con la capa de presentación, por lo que también son llamados patrones de presentación. Por ejemplo, en el libro de Martin Fowler titulado **Patterns of Enterprise Application Architecture** (2002), hay un capítulo llamado "Web Presentation Patterns" donde se aborda el patrón MVC.
+En general, podemos considerar a MVC, MVP y MVVM como patrones de diseño utilizados para estructurar y organizar la lógica de presentación y la interacción con los datos en una aplicación. Estos patrones están particularmente relacionados con la capa de presentación, por lo que también son llamados patrones de presentación. Por ejemplo, en el libro de Martin Fowler titulado **Patterns of Enterprise Application Architecture** (2002), hay un capítulo llamado "Web Presentation Patterns" donde se aborda el patrón MVC.
 
 A continuación, veamos qué nos dicen los propios creadores sobre sus aportes:
 
