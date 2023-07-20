@@ -22,16 +22,16 @@ However, reality shows that other classes and interfaces, apart from the service
 |-|-|
 |![PackagePerComponent-Reality](https://user-images.githubusercontent.com/39975255/235013420-51ff6d17-e7aa-4883-af01-d4b02c06013c.png)|![image](https://user-images.githubusercontent.com/39975255/235259164-a147c28a-f4af-41bd-97b1-29bd2f085b46.png)|
 
-In the package diagram, we can see that the MovieLocalRepository interface is visible. Also, if we dig deeper into the movie package code, we will see that there are more elements inside the movie component that should not be visible, as shown indicated in the image with red squares.
+In the package diagram, we can see that the MovieLocalRepository interface is visible. Also, if we dig deeper into the movie package code, we will see that there are more elements inside the movie component that should not be visible, as shown in the image with the items marked with red rectangles
 
 The dagger modules, scopes, qualifiers, and other configuration elements are exceptions because they belong to the [Main Component](https://github.com/vanskarner/CleanMovie/wiki/Main-Component).
 
 ## The problem is not Java
 The quick answer could be: "Java is the problem because it does not offer more ways to hide elements within the module, unlike Kotlin which offers the _internal_ keyword to specify that a member is visible within the module where it is defined but not outside of it."
 
-The above is not entirely true; although encapsulation in Java 8 (the language used by all the modules in this project) has limitations, we could opt for Java 9 and its module system, which guarantees the encapsulation required by the chosen approach. However, the reality is that Android does not support the Java 9 module system (at least as of the date of this guide). Therefore, understanding the context implies knowing the most appropriate choices for the specific environment, such as using Kotlin instead of Java in this context.
+The above is not entirely true; although encapsulation in Java 8 (the language used by all the modules in this project) has limitations, we could opt for Java 9 and its module system, which guarantees the encapsulation required by the chosen approach. However, the reality is that Android does not support the Java 9 module system. Therefore, understanding the context implies knowing the most appropriate choices for the specific environment, such as using Kotlin instead of Java in this context.
 
-Besides that, with Kotlin we have a better way to handle asynchronous flows without resorting to external libraries, such as RxJava, among other benefits. This does not mean that Java is useless, as it is widely used in enterprise applications with clean architecture; we could say that Java is very useful, but not so much in this context.
+Besides that, with Kotlin we have a better way to handle asynchronous flows without resorting to external libraries, such as RxJava, among other benefits. We could say that Java is very useful, but not so much in this context (Android).
 
 ## Pseudosolutions
 If, in spite of knowing the context, one would like to continue with the current development and comply with the chosen approach, the following could be considered:
