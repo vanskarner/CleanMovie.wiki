@@ -9,7 +9,7 @@
 #### [In Search of Architecture](https://github.com/vanskarner/CleanMovie/wiki/In-search-of-Architecture)
 ----------
 #### Breakdown of the Clean Architecture
-* Key Concepts
+* [Basic Concepts](https://github.com/vanskarner/CleanMovie/wiki/Basic-Concepts)
 	* [Objects vs Data Structures](https://github.com/vanskarner/CleanMovie/wiki/Objects-vs-Data-Structures)
 	* [Learn Design Patterns](https://github.com/vanskarner/CleanMovie/wiki/Learn-Design-Patterns)
 	* [Duplication](https://github.com/vanskarner/CleanMovie/wiki/Duplication)
