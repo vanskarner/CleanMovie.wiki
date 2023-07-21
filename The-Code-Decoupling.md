@@ -1,4 +1,6 @@
-Al diseñar y aplicar un estilo arquitectónico al sistema, podemos recurrir a los siguientes enfoques:
+Podemos recurrir a los siguientes enfoques o estilos arquitectónicos para el diseño y la organización del código en un sistema de software:
+
+![CodeDecoupling](https://github.com/vanskarner/CleanMovie/assets/39975255/7a84a011-cbb0-4b8c-8acb-ce81c44c11dc)
 
 # Package by Layer
 Separamos nuestro código fuente en función de lo que hace desde una perspectiva técnica. Se distingue 2 formas:
