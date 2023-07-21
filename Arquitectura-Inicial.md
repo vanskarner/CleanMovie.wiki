@@ -8,7 +8,7 @@ Si bien la definición no está mal, se piensa en la arquitectura de un sistema 
 
 A continuación, se muestran las ideas que se desprenden y que se pueden desarrollar a partir de esa publicación, todo de forma simplificada y práctica.
 
-| [The Beginning](https://github.com/vanskarner/CleanMovie/wiki/General-Layers) | [Data Flow](https://github.com/vanskarner/CleanMovie/wiki/Data-Flow) | 
+| [The Beginning](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning) | [Data Flow](https://github.com/vanskarner/CleanMovie/wiki/Data-Flow) | 
 | --- | --- |
 | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3a19a632-beba-4d0a-b412-b3e4374c994f" alt="El inicio" style="display: block; margin: auto;"></p> | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/2f354ecd-a9fc-4612-8d0b-17e09f6b8518" alt="Flujo de datos" style="display: block; margin: auto;"></p> | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/ce815a2f-e57c-40c4-b14e-7d9e2f0148fb" alt="Layers" style="display: block; margin: auto;"></p> | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/262b575c-863d-4761-8fea-da98a29a9fa4" alt="Boundaries" style="display: block; margin: auto;"></p> | 
 | Se aborda la idea central de la arquitectura limpia inicial, se habla de cada capa y se muestra un diagrama de clases que sigue la regla de dependencia. | Se explica brevemente el flujo de datos en un arquitectura. |
