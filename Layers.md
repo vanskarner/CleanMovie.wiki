@@ -9,3 +9,5 @@ Es así que podemos distinguir, a partir del diagrama, lo siguiente:
 * **Capa de Lógica de Negocio**: Contiene las reglas de negocio de la aplicación (Use Cases) y de la empresa (Entities). Esta capa también se conoce como **Capa de Dominio** en otros contextos.
 
 * **Capa de Persistencia**: Contienen tanto los adaptadores de interfaz (Gateways) como la infraestructura técnica (DB) relacionada con las operaciones de datos. Esta capa también se conoce como **Capa de Datos** en otros contextos.
+
+Puedes encontrar una representación de cómo podrían estar dispuestos los elementos dentro de cada capa en la sección de [Boundaries](https://github.com/vanskarner/CleanMovie/wiki/Boundaries).
