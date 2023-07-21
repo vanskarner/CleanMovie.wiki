@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3a19a632-beba-4d0a-b412-b3e4374c994f" alt="El inicio" style="display: block; margin: auto;"></p>
+<p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3a19a632-beba-4d0a-b412-b3e4374c994f" alt="The Beginning" style="display: block; margin: auto;"></p>
 
 Esta representación básicamente tiene el mismo significado que el post original del Tío Bob sobre [Arquitectura limpia](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html). Por lo tanto, no hay mucho que agregar, excepto que se han ordenado de forma conveniente los elementos para poder dar pie a otros diagramas. 
 
