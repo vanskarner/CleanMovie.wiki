@@ -1,7 +1,9 @@
-Toda buena arquitectura establece límites entre sus componentes, evitando que sepan de su existencia entre ellos, lo cual permite aplazar decisiones, ahorrar tiempo y evitar problemas. Una de las claves para lograr un cruce de límites adecuado es gestionar las dependencias del código fuente.
+![CrossingBoundaries](https://github.com/vanskarner/CleanMovie/assets/39975255/36f6b381-0311-4d8d-8ea6-ceeca167f01e)
+
+Toda buena arquitectura establece límites entre sus componentes, evitando que sepan de su existencia entre ellos, lo cual permite aplazar decisiones, ahorrar tiempo y evitar problemas. 
 
 # How to cross the boundaries
-Para garantizar la comunicación entre las diferentes niveles, se necesita cruzar los límites. Hay 2 formas:
+Una de las claves para lograr un cruce de límites adecuado es gestionar las dependencias del código fuente, por lo que podemos distinguir 2 formas:
 
 | Way 1: Flow of control crosses the boundary | Way 2: Crossing the boundary against the flow of control |
 | :---: | :---: |
