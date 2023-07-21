@@ -1,4 +1,20 @@
-Utilicemos el siguiente diagrama como punto de partida para comprender los temas posteriores:
+<p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3a19a632-beba-4d0a-b412-b3e4374c994f" alt="El inicio" style="display: block; margin: auto;"></p>
+
+Esta representación básicamente tiene el mismo significado que el post original del Tío Bob sobre [Arquitectura limpia](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html). Por lo tanto, no hay mucho que agregar, excepto que se han ordenado de forma conveniente los elementos para poder dar pie a otros diagramas. 
+
+A continuación, esto se puede resumir en lo siguiente:
+
+:white_square_button: Capas o Niveles
+
+Las formas rectangulares representan visualmente las capas o niveles en cualquier arquitectura de forma muy simplificada, donde el nivel de abstracción aumenta a medida que se avanza. Por lo tanto, las capas externas tienen un bajo nivel de abstracción, mientras que las internas tienen un alto nivel de abstracción.
+
+:arrow_right: Reglas de dependencia
+
+* Los capas mas externas representa los detalles y las capas internas representan las políticas.
+* Las flechas representan las dependencias del código que deben apuntar solo hacia adentro.
+* Las capas internas no deben tener conocimiento de los elementos de capas externas, incluyendo los formatos de datos utilizados.
+
+Ahora, para hablar de cada capa, utilizaremos este diagrama de clases para representarlo: 
 
 ![exampleUML](https://github.com/vanskarner/CleanMovie/assets/39975255/44648a59-6690-4171-9f29-56386266d346)
 
