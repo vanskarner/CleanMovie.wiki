@@ -6,7 +6,7 @@ Entonces, a partir de esa unica publicación, podemos realizar una primera defin
 
 Si bien la definición no está mal, se piensa en la arquitectura de un sistema como un conjunto de capas que están superpuestas. Sin embargo, más adelante veremos que se puede pensar mejor en la arquitectura como un conjunto de componentes.
 
-A continuación, estas son las ideas que se desprenden y que se pueden desarrollar a partir de esa publicación, todo de forma simplificada y práctica:
+A continuación, se muestran las ideas que se desprenden y que se pueden desarrollar a partir de esa publicación, todo de forma simplificada y práctica.
 
 | [The Beginning](https://github.com/vanskarner/CleanMovie/wiki/General-Layers) | [Data Flow](https://github.com/vanskarner/CleanMovie/wiki/Data-Flow) | 
 | --- | --- |
@@ -15,4 +15,5 @@ A continuación, estas son las ideas que se desprenden y que se pueden desarroll
 
 | [Layers](https://github.com/vanskarner/CleanMovie/wiki/Layers) | [Boundaries](https://github.com/vanskarner/CleanMovie/wiki/Boundaries) |
 | --- |--- |
+| <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/ce815a2f-e57c-40c4-b14e-7d9e2f0148fb" alt="Layers" style="display: block; margin: auto;"></p> | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/36f6b381-0311-4d8d-8ea6-ceeca167f01e" alt="Crossing Boundaries" style="display: block; margin: auto;"></p> |
 | Las capas horizontales se pueden agrupar en otras capas horizontales más representativas. | Se habla de límites en una arquitectura y cómo cruzarlos |
