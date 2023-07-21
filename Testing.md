@@ -1,6 +1,8 @@
+<p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/4bbe8a10-66a6-489b-91a7-9dfae047a39f" alt="Testing" style="display: block; margin: auto;"></p>
+
 Toda buena arquitectura dispone de pruebas que ayuden a garantizar la calidad del software, validar los cambios, mantener la integridad de la arquitectura y facilitar la refactorización. 
 
-# Aspectos básicos sobre las pruebas
+# Aspectos Básicos
 * Las pruebas, al igual que el código de producción, utilizan los principios de SOLID y los principios de componentes.
 * Siguen la regla de dependencia de la Arquitectura Limpia.
 * Su función es apoyar el desarrollo y no la operación.
