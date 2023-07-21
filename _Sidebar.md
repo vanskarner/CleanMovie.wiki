@@ -13,7 +13,7 @@
 	* [Objects vs Data Structures](https://github.com/vanskarner/CleanMovie/wiki/Objects-vs-Data-Structures)
 	* [Learn Design Patterns](https://github.com/vanskarner/CleanMovie/wiki/Learn-Design-Patterns)
 	* [Duplication](https://github.com/vanskarner/CleanMovie/wiki/Duplication)
-* Design Principles
+* [Design Principles](https://github.com/vanskarner/CleanMovie/wiki/Design-Principles)
 	* [SOLID Principles](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles)
 	* [Component Principles](https://github.com/vanskarner/CleanMovie/wiki/Component-Principles)
 * General Layers
