@@ -1,0 +1,14 @@
+La [Arquitectura Limpia](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html), presentada por el Tío Bob en el año 2012, es una forma de concebir la arquitectura de un sistema desde una perspectiva basada en capas horizontales, donde una capa horizontal representa a un área del software.
+
+Entonces, a partir de esa unica publicación, podemos realizar una primera definición sobre arquitectura:
+
+> La arquitectura es la separación de preocupaciones en capas que siguen la regla de dependencia para garantizar que el sistema sea independiente de los detalles e intrínsecamente comprobable.
+
+Si bien la definición no está mal, se piensa en la arquitectura de un sistema como un conjunto de capas que están superpuestas. Sin embargo, más adelante veremos que se puede pensar mejor en la arquitectura como un conjunto de componentes.
+
+A continuación, estas son las ideas que se desprenden y que se pueden desarrollar a partir de esa publicación, todo de forma simplificada y práctica:
+
+| [The Beginning](https://github.com/vanskarner/CleanMovie/wiki/General-Layers) | Data Flow | Layers | Boundaries |
+| --- | --- | --- |--- |
+| <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3a19a632-beba-4d0a-b412-b3e4374c994f" alt="El inicio" style="display: block; margin: auto;"></p> | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/2f354ecd-a9fc-4612-8d0b-17e09f6b8518" alt="Flujo de datos" style="display: block; margin: auto;"></p> | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/ce815a2f-e57c-40c4-b14e-7d9e2f0148fb" alt="Layers" style="display: block; margin: auto;"></p> | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/262b575c-863d-4761-8fea-da98a29a9fa4" alt="Boundaries" style="display: block; margin: auto;"></p> | 
+| Se aborda la idea central de la arquitectura limpia inicial, se habla de cada capa y se muestra un diagrama de clases que sigue la regla de dependencia. | Se explica brevemente el flujo de datos en un arquitectura. | Las capas horizontales se pueden agrupar en otras capas horizontales más representativas. | Se habla de límites en una arquitectura y cómo cruzarlos |
