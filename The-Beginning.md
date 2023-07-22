@@ -4,11 +4,11 @@ Esta representación básicamente tiene el mismo significado que el post origina
 
 A continuación, esto se puede resumir en lo siguiente:
 
-:white_square_button: Capas o Niveles
+# :white_square_button: Capas o Niveles
 
 Las formas rectangulares representan visualmente las capas o niveles en cualquier arquitectura de forma muy simplificada, donde el nivel de abstracción aumenta a medida que se avanza. Por lo tanto, las capas externas tienen un bajo nivel de abstracción, mientras que las internas tienen un alto nivel de abstracción.
 
-:arrow_right: Reglas de dependencia
+# :arrow_right: Regla de dependencia
 
 * Los capas mas externas representa los detalles y las capas internas representan las políticas.
 * Las flechas representan las dependencias del código que deben apuntar solo hacia adentro.
