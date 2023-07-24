@@ -4,10 +4,10 @@ Toda buena arquitectura establece límites entre sus partes, evitando que sepan 
 
 A partir del diagrama de ejemplo, se trazan límites que permiten diferenciar la finalidad de cada área delimitada, por lo que se distingue lo siguiente:
 
-- Tanto la Capa de Interfaz de Usuario (Presentación) ⬇️ como la Capa de Persistencia ⬆️ apunta hacia la Capa de Lógica de Negocio.
-- Para el intercambio de información, las estructuras de datos cruzan los limites. Esta estructuras de datos no deben contener dependencias que violen la regla de dependencia.
-- En lugar de que la capa de presentación llame directamente al caso de uso, se propone realizarlo a través de una abstracción (Services Abstraction), que sigue un enfoque de ejecución basado en servicios.
-- La Capa de Lógica de Negocio no necesita saber los detalles de implementación de las demás capas, solo expone una interfaz bien definida con los servicios que necesita, como es el caso del repositorio (Repository Abstraction).
+- Tanto la **Capa de Interfaz de Usuario** (Presentación) ⬇️ como la **Capa de Persistencia** ⬆️ apunta hacia la **Capa de Lógica de Negocio**.
+- Para el intercambio de información, las estructuras de datos cruzan los límites. Estas estructuras de datos no deben contener dependencias que violen la regla de dependencia.
+- En lugar de que la **Capa de Interfaz de Usuario** llame directamente al caso de uso, se propone realizarlo a través de una abstracción (Services Abstraction), que sigue un enfoque de ejecución basado en servicios.
+- La **Capa de Lógica de Negocio** no necesita saber los detalles de implementación de las demás capas, solo expone una interfaz bien definida con los servicios que necesita, como es el caso del repositorio (Repository Abstraction).
 
 Por lo tanto, a partir del diagrama anterior, se puede especificar cómo cruzar estos límites:
 
