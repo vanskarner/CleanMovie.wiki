@@ -1,6 +1,15 @@
 ![CrossingBoundaries](https://github.com/vanskarner/CleanMovie/assets/39975255/36f6b381-0311-4d8d-8ea6-ceeca167f01e)
 
-Toda buena arquitectura establece límites entre sus componentes, evitando que sepan de su existencia entre ellos, lo cual permite aplazar decisiones, ahorrar tiempo y evitar problemas. 
+Toda buena arquitectura establece límites entre sus partes, evitando que sepan de su existencia entre ellos, lo cual permite aplazar decisiones, ahorrar tiempo y evitar problemas. 
+
+A partir del diagrama de ejemplo, se trazan límites que permiten diferenciar la finalidad de cada área delimitada, por lo que se distingue lo siguiente:
+
+- Tanto la Capa de Interfaz de Usuario (Presentación) ⬇️ como la Capa de Persistencia ⬆️ apunta hacia la Capa de Lógica de Negocio.
+- Para el intercambio de información, las estructuras de datos cruzan los limites. Esta estructuras de datos no deben contener dependencias que violen la regla de dependencia.
+- En lugar de que la capa de presentación llame directamente al caso de uso, se propone realizarlo a través de una abstracción (Services Abstraction), que sigue un enfoque de ejecución basado en servicios.
+- La Capa de Lógica de Negocio no necesita saber los detalles de implementación de las demás capas, solo expone una interfaz bien definida con los servicios que necesita, como es el caso del repositorio (Repository Abstraction).
+
+Por lo tanto, a partir del diagrama anterior, se puede especificar cómo cruzar estos límites:
 
 # How to cross the boundaries
 Una de las claves para lograr un cruce de límites adecuado es gestionar las dependencias del código fuente, por lo que podemos distinguir 2 formas:
@@ -15,7 +24,7 @@ Aquí no se trata de que una forma sea mejor que la otra, sino de dónde es más
 ## Flujo de control
 El flujo de control se refiere a la secuencia de instrucciones que se ejecutan en un sistema, determinando el orden y la forma en que se realizan las operaciones. 
 
-Si ejecutamos el código del diagrama llamado forma 2, el orden de ejecución se produce del nivel superior al nivel inferior :arrow_right:, mientras que el cruce o la dependencia ocurre en dirección opuesta :arrow_left:, por eso se dice que cruzamos el límite contra el flujo de control.
+Si ejecutamos solo el código del diagrama llamado forma 2, el orden de ejecución se produce del nivel superior al nivel inferior :arrow_right:, mientras que el cruce o la dependencia ocurre en dirección opuesta :arrow_left:, por eso se dice que cruzamos el límite contra el flujo de control. Asimismo, este flujo de control no toma en cuenta las interfaces debido a que, en tiempo de ejecución, estas no existen.
 
 # Threads
 El uso de hilos se refiere a la utilización de subprocesos que permiten realizar tareas en paralelo, lo cual mejora el rendimiento y la capacidad de respuesta de la aplicación. Es perfectamente válido que el uso de subprocesos esté presente tanto en un solo componente como distribuido en varios componentes, ya que **no representa límites arquitectónicos**.
