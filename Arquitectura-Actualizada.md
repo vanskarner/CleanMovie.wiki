@@ -1,4 +1,4 @@
-Ver la arquitectura de un sistema de software como capas no es una forma significativa a nivel arquitectónico, se queda corto. Eso es justamente lo que trata de especificar bajo mi perspectiva el libro de Clean Architecture: A Craftsman’s Guide to Software Structure and Design (2017) del Tío Bob.
+Ver la arquitectura de un sistema de software como capas no es una forma significativa a nivel arquitectónico, se queda corto. Eso es justamente lo que trata de especificar una parte , bajo mi perspectiva, el libro **Clean Architecture: A Craftsman’s Guide to Software Structure and Design** (2017).
 
 Esto no quiere decir que todo lo anterior esté mal, de hecho, todo lo demás se mantiene y sirve como base para todos los temas posteriores. La intención es cambiar la forma de cómo ver la arquitectura de un sistema de software, además de tratar otros conceptos que no se tratan directamente en la arquitectura limpia original.
 
