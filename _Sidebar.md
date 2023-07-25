@@ -8,7 +8,7 @@
 ----------
 #### [In Search of Architecture](https://github.com/vanskarner/CleanMovie/wiki/In-search-of-Architecture)
 ----------
-#### Breakdown of the Clean Architecture
+#### Route To Architecture
 * [Basic Concepts](https://github.com/vanskarner/CleanMovie/wiki/Basic-Concepts)
 	* [Objects vs Data Structures](https://github.com/vanskarner/CleanMovie/wiki/Objects-vs-Data-Structures)
 	* [Learn Design Patterns](https://github.com/vanskarner/CleanMovie/wiki/Learn-Design-Patterns)
@@ -27,10 +27,12 @@
   * [Data Flow](https://github.com/vanskarner/CleanMovie/wiki/Data-Flow)
   * [Representative Layers](https://github.com/vanskarner/CleanMovie/wiki/Layers)
   * [Boundaries](https://github.com/vanskarner/CleanMovie/wiki/Boundaries)
-* [Boundaries](https://github.com/vanskarner/CleanMovie/wiki/Boundaries)
-* [Main Component](https://github.com/vanskarner/CleanMovie/wiki/Main-Component)
-* [Code Decoupling](https://github.com/vanskarner/CleanMovie/wiki/The-Code-Decoupling)
-* [Testing](https://github.com/vanskarner/CleanMovie/wiki/Testing)
+* [Updated Architecture](https://github.com/vanskarner/CleanMovie/wiki/Arquitectura-Actualizada)
+  * [Transition](https://github.com/vanskarner/CleanMovie/wiki/Transition)
+  * [The Meaning of Architecture](https://github.com/vanskarner/CleanMovie/wiki/The-Meaning-of-Architecture)
+  * [The Code Decoupling](https://github.com/vanskarner/CleanMovie/wiki/The-Code-Decoupling)
+  * [Main Component](https://github.com/vanskarner/CleanMovie/wiki/Main-Component)
+  * [Testing](https://github.com/vanskarner/CleanMovie/wiki/Testing)
 ----------
 #### Project Summary
 ----------
