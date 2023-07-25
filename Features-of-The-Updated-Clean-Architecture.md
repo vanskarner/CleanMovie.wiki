@@ -13,6 +13,6 @@ However, as one gains experience in this type of industry, other necessary chara
 * :white_check_mark: **Modular encapsulation or strict encapsulation**: Shows only what is necessary.
 * :white_check_mark: **Independent development capability**: The system architecture will support team organization.
 
-Personally, I consider that all the features described as a whole represent "Modern Clean Architecture".
+Personally, I consider that all the features described as a whole represent **_"The Updated Clean Architecture"_**.
 
 Feel free to discuss these points in the [Discussion Section](https://github.com/vanskarner/CleanMovie/discussions).
