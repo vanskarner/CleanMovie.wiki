@@ -178,4 +178,5 @@ BusinessLogic <-- Persist / Recover  --> Repository
 Repository -.-> DAO
 DAO -.-> Database
 ```
-Si bien DAO puede parecer similar al Data Mapper, lo hace en el sentido de que ambos contienen el código de persistencia, pero se diferencian en que DAO no tiene dependencias con los objetos de negocio, mientras que Data Mapper sí las tiene. Asimismo, Martin Fowler hace un pequeño análisis del patrón DAO basándose en el libro **Core J2EE Patterns: Best Practices and Design Strategies** (2001) de Deepak Alur, John Crupi y Dan Malks como una puerta de enlace de datos de tabla, pero no tiene claro si siempre se basa en una tabla y además especifica que DAO tiene otro significado en el mundo de Microsoft de aquel tiempo. 
+
+Si bien DAO puede parecer similar al Data Mapper, lo hace en el sentido de que ambos contienen el código de persistencia, pero se diferencian en que DAO no tiene dependencias con los objetos de negocio, mientras que Data Mapper sí las tiene. Asimismo, Martin Fowler hace un pequeño análisis del patrón DAO basándose en el libro **Core J2EE Patterns: Best Practices and Design Strategies** (2001) de Deepak Alur, John Crupi y Dan Malks, como una puerta de enlace de datos de tabla, pero no tiene claro si siempre se basa en una tabla y además especifica que DAO tiene otro significado en el mundo de Microsoft de aquel tiempo. 
