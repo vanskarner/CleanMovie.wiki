@@ -36,7 +36,7 @@
 ----------
 #### Project Summary
 ----------
-#### [Features of Modern Clean Architecture](https://github.com/vanskarner/CleanMovie/wiki/Features-of-Modern-Clean-Architecture)
+#### [Features of Modern Clean Architecture](https://github.com/vanskarner/CleanMovie/wiki/Features-of-The-Updated-Clean-Architecture)
 ----------
 #### [MVC, MVP and MVVM are NOT Architectures](https://github.com/vanskarner/CleanMovie/wiki/MVC,-MVP-and-MVVM-are-NOT-Architectures)
 ----------
