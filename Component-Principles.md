@@ -1,8 +1,6 @@
-Como mencioné en el tema de [Transición](https://github.com/vanskarner/CleanMovie/wiki/Explanation-of-the-Cover-Diagram#transition), el uso de capas ayuda enormemente a comprender el propósito de cada nivel en una arquitectura. Sin embargo, resulta más significativo y representativo pensar en la arquitectura de un sistema de software como un conjunto de componentes que interactúan entre sí.
+Los componentes para los principios pueden ser vistos como la agrupación de clases u otros artefactos de software que tienen un único propósito dentro de un sistema y que pueden vincularse con otros componentes. 
 
-Los componentes se pueden definir como la agrupación de clases, módulos u otros artefactos de software que tienen un único propósito dentro de un sistema y pueden vincularse con otros componentes en un solo ejecutable. Asimismo, los principios de componentes son indicaciones de como construir y relacionar componentes en una arquitectura.
-
-Existen dos tipos de principios: los Principios de Cohesión y los Principios de Acoplamiento, cada uno compuesto por tres principios.
+Por otro lado, los principios de componentes son indicaciones de cómo construir y relacionar componentes en una arquitectura. Existen dos tipos de principios: los Principios de Cohesión y los Principios de Acoplamiento, cada uno compuesto por tres principios:
 
 # Principles of Component Cohesion
 Principios que determinan la asignación de clases u otros artefactos de software en un componente.
