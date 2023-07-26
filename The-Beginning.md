@@ -1,49 +1,49 @@
 <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3a19a632-beba-4d0a-b412-b3e4374c994f" alt="The Beginning" style="display: block; margin: auto;"></p>
 
-Esta representación básicamente tiene el mismo significado que el post original del Tío Bob sobre [Arquitectura limpia](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html). Por lo tanto, no hay mucho que agregar, excepto que se han ordenado de forma conveniente los elementos para poder dar pie a otros diagramas. 
+This representation basically has the same meaning as Uncle Bob's original post on [Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html). So, there is not much to add, except that the elements have been arranged in a convenient way to be able to give rise to other diagrams.
 
-A continuación, esto se puede resumir en lo siguiente:
+This can be summarized as follows:
 
-# :white_square_button: Capas o Niveles
+# :white_square_button: Layers or Levels
 
-Las formas rectangulares representan visualmente las capas o niveles en cualquier arquitectura de forma muy simplificada, donde el nivel de abstracción aumenta a medida que se avanza. Por lo tanto, las capas externas tienen un bajo nivel de abstracción, mientras que las internas tienen un alto nivel de abstracción.
+Rectangular shapes visually represent the layers or levels in any architecture in a very simplified way, where the level of abstraction increases as you go along. Therefore, the outer layers have a low level of abstraction, while the inner layers have a high level of abstraction.
 
-# :arrow_right: Regla de dependencia
+# :arrow_right: Dependency Rule
 
-* Los capas mas externas representa los detalles y las capas internas representan las políticas.
-* Las flechas representan las dependencias del código que deben apuntar solo hacia adentro.
-* Las capas internas no deben tener conocimiento de los elementos de capas externas, incluyendo los formatos de datos utilizados.
+* The outermost layers represent the details and the inner layers represent the policies.
+* Arrows represent code dependencies that should point only inward.
+* The internal layers must not have knowledge of the elements of external layers, including the data formats used.
 
-Ahora, para hablar de cada capa, utilizaremos este diagrama de clases para representarlo: 
+Now, to talk about each layer, we will use this class diagram to represent it: 
 
 ![exampleUML](https://github.com/vanskarner/CleanMovie/assets/39975255/44648a59-6690-4171-9f29-56386266d346)
 
 # Enterprise Business Rules
-Contiene las reglas de negocio generales, críticas o independientes de la aplicación, que existirían incluso si no hubiera un sistema para automatizarlas. Estas reglas son representadas por "Entidades", las cuales contienen un conjunto pequeño de reglas comerciales importantes que operan en datos críticos, y se centran exclusivamente en el aspecto de negocio.
+It contains the general, critical or application-independent business rules that would exist even if there were no system to automate them. These rules are represented by "Entities", which contain a small set of important business rules that operate on critical data, and focus exclusively on the business aspect.
 
 | Example |
 | :---: |
 | ![Enteprise Business Rules](https://github.com/vanskarner/CleanMovie/assets/39975255/5372c2e5-b5a1-4f7a-af3f-77eb1c301f9c) ![BusinessObject](https://github.com/vanskarner/CleanMovie/assets/39975255/849a62be-f3cd-45ae-8352-24eb2af7bf2c) |
-| La clase Préstamo es una entidad de negocio que define los atributos como el monto prestado, la tasa de interés y el plazo en meses. Estos atributos son utilizados para el método `calculateInterest()`, por lo tanto la entidad expone comportamiento. Puede recibir el nombre de Business Object (BO) o Business Entity (BE), por consiguiente, la clase puede llamarse **LoanBO** o **LoanBE**. |
+| The Loan class is a business entity that defines attributes such as the amount borrowed, the interest rate and the term in months. These attributes are used for the `calculateInterest()` method, therefore the entity exposes behavior. It can be named Business Object (BO) or Business Entity (BE), so the class can be called **LoanBO** or **LoanBE**. |
 
 # Application Business Rules
-Contiene las reglas de negocio específicas de la aplicación que describe cómo se utiliza un sistema automatizado. Estas reglas están representadas por "Casos de Uso" o también conocidos como "Interactores" y especifican cómo los usuarios interactúan con los objetos de negocio y el sistema, sin centrarse en la apariencia del sistema o en detalles específicos.
+Contains the application-specific business rules that describe how an automated system is used. These rules are represented by "Use Cases" or also known as "Interactors" and specify how users interact with business objects and the system, without focusing on the appearance of the system or specific details.
 
-Se propone que, para acceder a la funcionalidad de los casos de uso, se realice a través de una interfaz de servicio. Esta interfaz reúne la funcionalidad de todos los casos de uso y representa una forma más conveniente en lugar de llamar directamente a cada caso de uso.
+It is proposed that, to access the functionality of the use cases, it is done through a service interface. This interface brings together the functionality of all the use cases and represents a more convenient way rather than calling each use case directly.
 
 | Example |
 | :---: |
 | ![ApplicationBussinessRules](https://github.com/vanskarner/CleanMovie/assets/39975255/af410fb3-e2bc-45f6-b638-cbbcfb6b7c01) ![UseCase](https://github.com/vanskarner/CleanMovie/assets/39975255/2fee830e-4770-4fde-8aff-65d568f7d736) |
-| Un caso de uso especifica las entradas necesarias, la salida que devolverá al consumidor y los pasos de procesamiento necesario para producir esa salida; posteriormente, esto posiblemente se convertirá en una clase llamado **LoginUseCase** o **LoginInteractor**. Un caso de uso no siempre utiliza los objetos de negocio, solo cuando las políticas lo requieran. |
+| A use case specifies the required inputs, the output to be returned to the consumer and the processing steps required to produce that output; this will then possibly be converted into a class called **LoginUseCase** or **LoginInteractor**. A use case does not always use business objects, only when policies require it. |
 
-## Aspectos sobre cómo solicitar y responder
+## Aspects on how to request and respond
 
-* Es irrelevante la forma en que los datos entran y salen del sistema. 
-* Utilizan estructuras de datos simples para sus entradas y devuelven estructuras de datos simples como salidas
-* Las estructuras de datos que se utilizan no deben depender de algo que viole la regla de dependencia, como por ejemplo, dependencias hacia Objetos de Negocio.
+* It is irrelevant how the data enters and leaves the system. 
+* Use simple data structures for their inputs and return simple data structures as outputs
+* The data structures used must not depend on anything that violates the dependency rule, such as dependencies to Business Objects.
 
-## Similitudes con el dominio
-Las reglas de negocio de la aplicación y las reglas de negocio de la empresa integran lo que se conoce como "Dominio" en el sentido de que representan la lógica de negocio, así lo expone Martin Fowler y Eric Evans:
+## Similarities with the domain
+The business rules of the application and the business rules of the company integrate what is known as "Domain" in the sense that they represent the business logic, as explained by Martin Fowler and Eric Evans:
 
 <blockquote>
 <p>The remaining piece is the domain logic, also referred to as business logic.</p>
@@ -56,17 +56,17 @@ Las reglas de negocio de la aplicación y las reglas de negocio de la empresa in
 </blockquote>
 
 # Interface Adapters
-Aquí residen los patrones MVC, MVP y MVVM, también están presentes los adaptadores para transformar datos al formato más conveniente.
+Here reside the MVC, MVP and MVVM patterns, as well as adapters to transform data to the most convenient format.
 
 | Example |
 | --- |
 | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3c117348-7360-4daa-a850-9451e44f80af" alt="Interface Adapters" style="display: block; margin: auto;"></p> |
-| Aquí podemos observar el patrón MVP. Además, delegamos la responsabilidad de convertir de un formato a otro a la clase [Mapper](https://github.com/vanskarner/CleanMovie/wiki/Learn-Design-Patterns#assembler-object). |
+| Here we can observe the MVP pattern. In addition, we delegate the responsibility of converting from one format to another to the [Mapper](https://github.com/vanskarner/CleanMovie/wiki/Learn-Design-Patterns#assembler-object) class. |
 
 # Technical Infrastructure
-Representa el detalle y se componen de frameworks, librerías y herramientas.
+It represents the detail and consists of frameworks, libraries and tools.
 
 | Example |
 | --- |
 | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/c55a7a06-9564-4d1f-b03e-63c7c34311e7" alt="Technical Infrastructure" style="display: block; margin: auto;"></p> |
-| Por ejemplo, si estamos en Android, un CustomView puede ser una Activity, un Fragment o cualquier otro tipo de vista personalizada, mientras que CustomRepository puede tener dependencias hacia RoomDatabase. |
+| For example, if we are on Android, a CustomView can be an Activity, a Fragment or any other type of custom view, while CustomRepository can have dependencies towards RoomDatabase. |
