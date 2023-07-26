@@ -1,3 +1,8 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Aprende-Patrones-de-Dise%C3%B1o'>Spanish</a>
+</div>
+<br>
+
 Design patterns can be defined as proven solutions to common software design problems. However, their usefulness goes beyond that, as they also play an important role in conveying the original intent of one programmer to another who takes up work on a system, facilitating collaboration between different programmers and ensuring smooth continuity.
 
 It could be considered that the initial resource related to design patterns is the article called **Using Pattern Languages ​​for OO Programs** (1987) by Kent Beck and Ward Cunningham, presented at the Workshop on Object Oriented Programming, Systems, Languages ​​and Applications (OOPSLA ), where several patterns were introduced. However, the resource that popularized design patterns is the book **Design Patterns: Elements of Reusable Object-Oriented Software** (1994) by Gamma Erich, Helm Richard, Johnson Ralph and Vlissides John, and this book presents 23 design patterns arranged as shown below:
