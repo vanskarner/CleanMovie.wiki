@@ -1,13 +1,18 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Capas-Representativas'>Spanish</a>
+</div>
+<br>
+
 <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/ce815a2f-e57c-40c4-b14e-7d9e2f0148fb" alt="Layers" style="display: block; margin: auto;"></p>
 
-Si hacemos cortes horizontales en el diagrama para agrupar capas, podemos encontrar capas más representativas para un sistema en comparación con la forma simplificada del diagrama original.
+If we make horizontal cuts in the diagram to group layers, we can find more representative layers for a system compared to the simplified form of the original diagram.
 
-Es así que podemos distinguir, a partir del diagrama, lo siguiente:
+Thus, we can distinguish, from the diagram, the following:
 
-* **Capa de Interfaz de Usuario**: Contiene tanto la infraestructura técnica (UI, Web, Devices) como los adaptadores de interfaz (Controller, Presenter, ViewModel). Aquí se encuentra los patrones MVC, MVP y MVVM, además de los adaptadores. Esta capa también se conoce como **Capa de Presentación** en otros contextos.
+* **User Interface Layer**: It contains both the technical infrastructure (UI, Web, Devices) and the interface adapters (Controller, Presenter, ViewModel). Here you will find the MVC, MVP and MVVM patterns, as well as the adapters. This layer is also known as **Presentation Layer** in other contexts.
 
-* **Capa de Lógica de Negocio**: Contiene las reglas de negocio de la aplicación (Use Cases) y de la empresa (Entities). Esta capa también se conoce como **Capa de Dominio** en otros contextos.
+* **Business Logic Layer**: It contains the business rules of the application (Use Cases) and of the company (Entities). This layer is also known as **Domain Layer** in other contexts.
 
-* **Capa de Persistencia**: Contienen tanto los adaptadores de interfaz (Gateways) como la infraestructura técnica (DB) relacionada con las operaciones de datos. Esta capa también se conoce como **Capa de Datos** en otros contextos.
+* **Persistence Layer**: They contain both the interface adapters (Gateways) and the technical infrastructure (DB) related to data operations. This layer is also known as **Data Layer** in other contexts.
 
-Puedes encontrar una representación de cómo podrían estar dispuestos los elementos dentro de cada capa en la sección de [Boundaries](https://github.com/vanskarner/CleanMovie/wiki/Boundaries).
+You can find a representation of how the elements could be arranged within each layer in the [Boundaries](https://github.com/vanskarner/CleanMovie/wiki/Boundaries) section.
