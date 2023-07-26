@@ -41,4 +41,4 @@ Por lo tanto, a partir de la descripción previa y los ejemplos mostrados, se pu
 * En el ejemplo 2, hay un método que devuelve la misma estructura de datos con valores por defecto.
 * El ejemplo 4 es curioso, ya que podría considerarse más como un objeto debido a que sus atributos son privados; sin embargo, no lo es porque no aporta ningún comportamiento y los métodos disponibles solo están destinados a interactuar con sus elementos. En general, se recomienda evitar el uso de esta forma.
 * Las estructuras de datos no deben contener dependencias hacia objetos. En cambio, pueden tener dependencias hacia otras estructuras de datos (aunque se sugiere que sea lo más simple posible).
-* En todos los casos, las estructuras de datos no deben tener métodos que conviertan de un formato a otro, ya que no funcionan como un [Mapper](https://github.com/vanskarner/CleanMovie/wiki/Learn-Design-Patterns#assembler-object).
+* En todos los casos, las estructuras de datos no deben tener métodos que conviertan de un formato a otro, ya que no funcionan como un [Mapper](https://github.com/vanskarner/CleanMovie/wiki/Aprende-Patrones-de-Dise%C3%B1o#mapper).
