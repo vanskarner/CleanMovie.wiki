@@ -20,7 +20,7 @@ Un componente debe estar compuesto por artefactos de software que comparten un p
 
 ## CCP: Principio Común de Cierre
 <blockquote>
-<p>Reúne en componentes aquellas clases que cambian por las mismas razones y en los mismos momentos. Separar en componentes diferentes aquellas clases que cambian en momentos y por motivos distintos.</p>
+<p>Reúne en componentes aquellas clases que cambian por las mismas razones y en los mismos momentos. Separa en componentes diferentes aquellas clases que cambian en momentos y por motivos distintos.</p>
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
@@ -54,7 +54,7 @@ Principios que definen como se relacionan los componentes.
 
 ## ADP: Principio de las dependencias acíclicas
 <blockquote>
-<p>No permitir ciclos en el gráfico de dependencia de componentes.</p>
+<p>No permita ciclos en el gráfico de dependencia de componentes.</p>
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
@@ -72,7 +72,7 @@ La dependencia entre componentes debe estar libre de ciclos, ya sea mediante la 
 
 ## SDP: Principio de dependencias estables
 <blockquote>
-<p>Depender en la dirección de la estabilidad.</p>
+<p>Dependa en la dirección de la estabilidad.</p>
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
