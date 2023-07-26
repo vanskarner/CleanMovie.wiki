@@ -1,32 +1,39 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/L%C3%ADmites'>Spanish</a>
+</div>
+<br>
+
 ![CrossingBoundaries](https://github.com/vanskarner/CleanMovie/assets/39975255/36f6b381-0311-4d8d-8ea6-ceeca167f01e)
 
-Toda buena arquitectura establece límites entre sus partes, evitando que sepan de su existencia entre ellos, lo cual permite aplazar decisiones, ahorrar tiempo y evitar problemas. 
+All good architecture establishes boundaries between its parts, preventing them from knowing of each other's existence, which allows decisions to be postponed, saves time and avoids problems. 
 
-A partir del diagrama de ejemplo, se trazan límites que permiten diferenciar la finalidad de cada área delimitada, por lo que se distingue lo siguiente:
+From the example diagram, boundaries are drawn to differentiate the purpose of each delimited area, thus distinguishing the following:
 
-- Tanto la **Capa de Interfaz de Usuario** (Presentación) ⬇️ como la **Capa de Persistencia** ⬆️ apunta hacia la **Capa de Lógica de Negocio**.
-- Para el intercambio de información, las estructuras de datos cruzan los límites. Estas estructuras de datos no deben contener dependencias que violen la regla de dependencia.
-- En lugar de que la **Capa de Interfaz de Usuario** llame directamente al caso de uso, se propone realizarlo a través de una abstracción (Services Abstraction), que sigue un enfoque de ejecución basado en servicios.
-- La **Capa de Lógica de Negocio** no necesita saber los detalles de implementación de las demás capas, solo expone una interfaz bien definida con los servicios que necesita, como es el caso del repositorio (Repository Abstraction).
+- Both the **User Interface Layer** (Presentation) ⬇️ and the **Persistence Layer** ⬆️ point to the **Business Logic Layer**.
+- For the exchange of information, data structures cross boundaries. These data structures must not contain dependencies that violate the dependency rule.
+- Instead of the **User Interface Layer** calling the use case directly, it is proposed to do it through an abstraction (Services Abstraction), which follows a service-based execution approach.
+- The **Business Logic Layer** does not need to know the implementation details of the other layers, it only exposes a well-defined interface with the services it needs, as is the case of the repository (Repository Abstraction).
 
-Por lo tanto, a partir del diagrama anterior, se puede especificar cómo cruzar estos límites:
+Therefore, from the above diagram, it can be specified how to cross these boundaries:
 
 # How to cross the boundaries
-Una de las claves para lograr un cruce de límites adecuado es gestionar las dependencias del código fuente, por lo que podemos distinguir 2 formas:
+One of the keys to achieve a proper boundary crossing is to manage source code dependencies, so we can distinguish 2 ways:
 
 | Way 1: Flow of control crosses the boundary | Way 2: Crossing the boundary against the flow of control |
 | :---: | :---: |
 | ![BorderCrossing1](https://github.com/vanskarner/CleanMovie/assets/39975255/a5a9f57a-6c28-41fb-a75b-42b2a977c008)|![CrossingBoundary2](https://github.com/vanskarner/CleanMovie/assets/39975255/d4635f7c-a7b8-4658-b0ba-9d4b16dcb2ca) |
-| Es un cruce simple de un nivel inferior a un nivel superior. En el ejemplo, Customer solicita usar el método de la interfaz Servicio y para usarlo necesita a su vez debe conocer también a Data.| Aquí el límite se cruza contra el flujo de control donde un nivel superior necesita invocar un servicio de nivel inferior. En el ejemplo, el nivel superior declara lo que necesita y el nivel inferior lo implementa |
+| It is a simple crossover from a lower level to a higher level. In the example, Customer requests to use the Service interface method and to use it it needs to know about Data as well.| Here the boundary is crossed against the control flow where a higher level needs to invoke a lower level service. In the example, the higher level declares what it needs, and the lower level implements it. |
 
-Aquí no se trata de que una forma sea mejor que la otra, sino de dónde es más adecuado utilizar cada una. Por ejemplo, la primera forma se puede aplicar cuando el Presenter usa los servicios de los casos de uso, mientras que la segunda forma es más apropiada para los casos de uso y la base de datos.
+The issue here is not that one way is better than the other, but rather where each is more appropriate to use. For example, the first way can be applied when the Presenter uses the use case services, while the second way is more appropriate for the use cases and the database.
 
-## Flujo de control
-El flujo de control se refiere a la secuencia de instrucciones que se ejecutan en un sistema, determinando el orden y la forma en que se realizan las operaciones. 
+## Control Flow
+Control flow refers to the sequence of instructions that are executed in a system, determining the order and manner in which operations are performed. 
 
-Si ejecutamos solo el código del diagrama llamado forma 2, el orden de ejecución se produce del nivel superior al nivel inferior :arrow_right:, mientras que el cruce o la dependencia ocurre en dirección opuesta :arrow_left:, por eso se dice que cruzamos el límite contra el flujo de control. Asimismo, este flujo de control no toma en cuenta las interfaces debido a que, en tiempo de ejecución, estas no existen.
+If we execute only the code of the diagram called form 2, the order of execution occurs from the upper level to the lower level :arrow_right:, while the crossover or dependency occurs in the opposite direction :arrow_left:, so it is said that we cross the boundary against the control flow. Also, this control flow does not take interfaces into account because, at runtime, they do not exist.
 
 # Threads
-El uso de hilos se refiere a la utilización de subprocesos que permiten realizar tareas en paralelo, lo cual mejora el rendimiento y la capacidad de respuesta de la aplicación. Es perfectamente válido que el uso de subprocesos esté presente tanto en un solo componente como distribuido en varios componentes, ya que **no representa límites arquitectónicos**.
+Threading refers to the use of threads that allow tasks to be performed in parallel, which improves the performance and responsiveness of the application. It is perfectly valid for the use of threads to be present either in a single component or distributed in several components, since it does **not represent architectural limits**.
 
-Por ejemplo, en Java se proporciona soporte integrado para la concurrencia y el manejo de hilos a través de la clase Thread y otras clases relacionadas, como Executor, ThreadPoolExecutor, Future, CompletableFuture, etc
+For example, built-in support for concurrency and thread management is provided in Java through the Thread class and other related classes, such as Executor, ThreadPoolExecutor, Future, CompletableFuture, etc.
+
+For example, Java provides built-in support for concurrency and thread management through the Thread class and other related classes, such as Executor, ThreadPoolExecutor, Future, CompletableFuture, etc.
