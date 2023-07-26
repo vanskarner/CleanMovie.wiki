@@ -1,3 +1,8 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Arquitectura-Actualizada'>Spanish</a>
+</div>
+<br>
+
 Viewing the architecture of a software system as layers is not a meaningful way at the architectural level, it is an understatement. That is just what a part of , in my view, the book **Clean Architecture: A Craftsman's Guide to Software Structure and Design** (2017) tries to specify.
 
 This is not to say that all of the above is wrong, in fact, everything else is retained and serves as the basis for all subsequent topics. The intention is to change the way we look at the architecture of a software system, as well as to address other concepts that are not directly addressed in the original clean architecture.
