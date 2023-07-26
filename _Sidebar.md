@@ -25,7 +25,7 @@
 	  * [Technical Infrastructure](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning#technical-infrastructure)
 	* [Dependency Rule](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning#arrow_right-regla-de-dependencia)
   * [Data Flow](https://github.com/vanskarner/CleanMovie/wiki/Data-Flow)
-  * [Representative Layers](https://github.com/vanskarner/CleanMovie/wiki/Layers)
+  * [Representative Layers](https://github.com/vanskarner/CleanMovie/wiki/Representative-Layers)
   * [Boundaries](https://github.com/vanskarner/CleanMovie/wiki/Boundaries)
 * [Updated Architecture](https://github.com/vanskarner/CleanMovie/wiki/Arquitectura-Actualizada)
   * [Transition](https://github.com/vanskarner/CleanMovie/wiki/Transition)
