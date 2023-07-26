@@ -1,5 +1,5 @@
 <div align="right" size="1px">
-<a href='https://github.com/vanskarner/CleanMovie/wiki/Layers'>English</a>
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Representative-Layers'>English</a>
 </div>
 <br>
 
