@@ -160,7 +160,7 @@ En este patrón, el repositorio no contiene el código de persistencia de forma 
 Es común observar en la implementación de este patrón que se incluya una interfaz con un nombre similar a "SomeRepository". A esta interfaz también Uncle Bob la llama "Database Gateway" (por favor, note que no mencioné solo "Gateway") y proporciona la siguiente definición:
 
 <blockquote>
-<p>These gateways are polymorphic interfaces that contain methods for every create, read, update, or delete operation that can be performed by the application on the database.</p>
+<p>Estas puertas de enlace son interfaces polimórficas que contienen métodos para cada operación de creación, lectura, actualización o eliminación que puede realizar la aplicación en la base de datos.</p>
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
