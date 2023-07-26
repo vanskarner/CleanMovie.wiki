@@ -1,8 +1,13 @@
-La duplicación de ciertos elementos de software no necesariamente implican una violación al principio DRY (Don't Repeat Yourself) mencionada en el libro **The Pragmatic Programmer: From Journeyman to Master** (1999) de Andrew Hunt and Dave Thomas. Existen 2 tipos de duplicación:
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Duplicaci%C3%B3n'>Spanish</a>
+</div>
+<br>
 
-|| Duplicación Falsa | Duplicación Verdadera |
+The duplication of certain software elements does not necessarily imply a violation of the DRY (Don't Repeat Yourself) principle mentioned in the book **The Pragmatic Programmer: From Journeyman to Master** (1999) by Andrew Hunt and Dave Thomas. There are 2 types of duplication:
+
+|| False Duplication | True duplication |
 |:---:|---|---|
-| Descripción | Secciones de código aparentemente duplicadas evolucionan de forma divergente, experimentando cambios motivados por razones y velocidades distintas. Esta duplicación es perfectamente válida y no se debe eliminar. | Cada alteración en una instancia implica la misma alteración en cada duplicado de esa instancia. Esta duplicación se debe eliminar. |
-| Ejemplo | Una estructura de datos en la capa de persistencia y otra en la capa de presentación son similares, pero cambiaran de manera independiente en el futuro. | El cálculo del precio de un producto se realiza en diferentes partes del código. Esta duplicación hace que cualquier cambio en el cálculo deba realizarse en varios lugares. |
+| Description | Seemingly duplicated sections of code evolve divergently, undergoing change for different reasons and at different speeds. This duplication is perfectly valid and should not be eliminated. | Each alteration in an instance implies the same alteration in each duplicate of that instance. This duplication must be removed. |
+| Example | One data structure in the persistence layer and another in the presentation layer are similar, but will change independently in the future. | The calculation of the price of a product is performed in different parts of the code. This duplication means that any changes to the calculation must be made in several places. |
 
-Antes de eliminar elementos duplicados, es importante asegurarse de que se trate de una duplicación verdadera. Si se elimina una duplicación falsa, se dificultará su separación posteriormente.
+Before deleting duplicate items, it is important to make sure that it is a true duplication. If a false duplication is removed, it will make it difficult to separate later.
