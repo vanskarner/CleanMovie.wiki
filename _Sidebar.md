@@ -16,7 +16,7 @@
 * [Design Principles](https://github.com/vanskarner/CleanMovie/wiki/Design-Principles)
 	* [SOLID Principles](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles)
 	* [Component Principles](https://github.com/vanskarner/CleanMovie/wiki/Component-Principles)
-* [Initial Architecture](https://github.com/vanskarner/CleanMovie/wiki/Arquitectura-Inicial)
+* [Initial Architecture](https://github.com/vanskarner/CleanMovie/wiki/Initial-Architecture)
   * [The Beginning](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning)
 	* [Simplified Layers](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning#white_square_button-capas-o-niveles)
 	  * [Enterprise Business Rules](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning#enterprise-business-rules)
