@@ -1,3 +1,8 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Design-Principles'>English</a>
+</div>
+<br>
+
 Antes del desarrollo de un sistema de software, viene el diseño, y este diseño debe estar guiado por los principios SOLID y los principios de componentes:
 
 | [Principios SOLID](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles) | [Principios de Componentes](https://github.com/vanskarner/CleanMovie/wiki/Component-Principles) |
