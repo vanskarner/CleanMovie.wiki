@@ -40,129 +40,130 @@ This principle is an extension of [ISP](https://github.com/vanskarner/CleanMovie
 
 ## Tension Diagram of the Cohesion Principles
 
-El siguiente diagrama se creó en base al que se presenta en el libro **Clean Architecture: A Craftsman’s Guide to Software Structure and Design** (2017) y solo se añadió algunos elementos. 
+The following diagram was created based on the one presented in the book **Clean Architecture: A Craftsman's Guide to Software Structure and Design** (2017) and only a few elements were added.
 
-| Diagrama |
+| Diagram |
 | --- |
-| Este diagrama representa los efectos conflictivos de los 3 principios de cohesión a la hora de estructurar componentes y nos sirve para identificar y equilibrar ciertas preocupaciones arquitectónicas. Por ejemplo, si nos centramos únicamente en los principios de CCP y CRP, el resultado será un componente difícil de reutilizar. También se destaca que seguir los principios de REP y CCP aumentan el tamaño del componente, mientras que seguir el principio de CRP hace lo opuesto. |
+| This diagram represents the conflicting effects of the 3 cohesion principles when structuring components and helps us to identify and balance certain architectural concerns. For example, if we focus only on the CCP and CRP principles, the result will be a component that is difficult to reuse. It is also noted that following the REP and CCP principles increases the size of the component, while following the CRP principle does the opposite. |
 |![TensionDiagramCohesionPrinciples](https://github.com/vanskarner/CleanMovie/assets/39975255/6571f418-2417-44e4-8b82-1d52c891e8e1)|
 
-Es importante destacar que la estructura de los componentes deben responder a la necesidad actual que esta mas relacionada con la forma en que se desarrolla y utiliza el proyecto que con su funcionalidad real. Por lo tanto, los componentes se ubicarán en diferentes posiciones del diagrama a medida que el sistema de software evolucione y madure con el tiempo.
+It is important to note that the structure of the components must respond to the current need, which is more related to the way the project is developed and used than to its actual functionality. Therefore, components will be placed in different positions in the diagram as the software system evolves and matures over time.
 
 # Principles of Component Coupling
-Principios que definen como se relacionan los componentes.
+Principles that define how the components are related.
 
-## ADP: Principio de las dependencias acíclicas
+## ADP: Acyclic Dependencies Principle
 <blockquote>
 <p>Allow no cycles in the component dependency graph.</p>
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
-La dependencia entre componentes debe estar libre de ciclos, ya sea mediante la creación de un nuevo componente o aplicando la inversión de dependencias para romper los ciclos.
+The dependency between components must be free of cycles, either by creating a new component or by applying dependency inversion to break the cycles.
 
-| Violación de ADP | Solución 1: Crear un nuevo componente |
+| ADP Violation | Solution 1: Create a new component |
 | --- | --- |
-| Podemos observar que existe un ciclo representado por flechas rojas entre los componentes User, Project y Authorization, por lo que supone una violación a este principio. | Para romper este ciclo, se puede crear un nuevo componente en el cual se ubicarían los elementos comunes para Project y Authorization. De esta manera, ambos componentes dependerían del nuevo componente Permissions |
+| We can see that there is a cycle represented by red arrows between the User, Project and Authorization components, which is a violation of this principle. | To break this cycle, a new component can be created in which the common elements for Project and Authorization would be placed. In this way, both components would depend on the new component Permissions |
 | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/9b14979e-2c5c-4608-aae6-f14c517bda33" alt="ADP Violation" style="display: block; margin: auto;"></p> | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/bbb278f7-cf96-460d-b1ed-aa20acb641d3" alt="ADP Solution 1" style="display: block; margin: auto;"></p> |
 
-| Solución 2: Inversión de dependencias |
+| Solution 2: Dependency inversion |
 | --- |
-| Otra forma de romper este ciclo es recurrir a la inversión de dependencias. Por ejemplo, el componente Project declara los servicios que necesita, como en el caso de Permissions, y el componente Authorization implementa ese servicio. |
+| Another way to break this cycle is to resort to dependency inversion. For example, the Project component declares the services it needs, as in the case of Permissions, and the Authorization component implements that service. |
 | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/62bb88d2-fb9d-4b90-b58d-cc4ac7c6dd3d" alt="ADP Solution 2" style="display: block; margin: auto;"></p> |
 
-## SDP: Principio de dependencias estables 
+## SDP: Stable Dependencies Principle
 <blockquote>
 <p>Depend in the direction of stability.</p>
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
-Cualquier componente volátil no debería depender de otro componente difícil de cambiar, ya que también se volverá complicado cambiarlo. 
+Any volatile component should not depend on another component that is difficult to change, as it will also become complicated to change. 
 
-SDP apunta a la estabilidad, donde un componente se considera estable cuando varios otros componentes dependen de él, mientras que se considera inestable cuando no tiene componentes que lo utilicen. 
+SDP aims at stability, where a component is considered stable when several other components depend on it, while it is considered unstable when it has no components that use it. 
 
-| Ejemplo: Componente Estable e Inestable |
+| Example: Stable and Unstable Component |
 | :---: |
 | ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/4f75d249-c96a-4d96-907b-6b14197080bc) |
 
-### Métrica en SDP
-SDP cuenta con la fórmula llamada _**Inestabilidad (I)**_ y establece que la métrica _**I**_ de un componente debe ser mayor que la métrica _**I**_ de los componentes de los cuales depende.
+### Metrics in SDP
+SDP has a formula called _**Instability (I)**_ and states that the metric _**I**_ of a component must be greater than the metric _**I**_ of the components on which it depends.
 
-| Fórmula | Descripción |
+| Formula | Description |
 | --- | --- |
 | $I=\displaystyle\frac{Fan-out}{Fan-in + Fan-out}$ | **I**: Instability <br> **Fan-in**: Number of external classes with incoming dependencies <br> **Fan-out**: Number of internal classes with outgoing dependencies<br><br>**Where**: <br>I : range [0,1] <br> I = 0 : Maximum stable component <br> I = 1 : Maximum unstable component |
 
-| Ejemplo: Calculando la métrica en el componente User |
+| Example: Calculating the metric in the User component |
 | --- |
-| Métrica en Componente User:<br>El valor de **Fan-in** es 3<br>El valor de **Fan-out** es 1<br>Por lo tanto:  $I=\displaystyle\frac{1}{3 + 1}$ = $\displaystyle\frac{1}{4}$ = 0.25 <br><br>Es útil al diagramar ubicar los componentes cambiables (inestables) en la parte superior, como se muestra con los componentes de Presentación y Persistencia, porque si notamos flechas que apuntan hacia arriba, supondrían una violación al SDP y también de ADP. Esto se debe a que los componentes estables no deberían depender de componentes inestables. |
+| Metrics in Component User::<br>The value of **Fan-in** is 3<br>The value of **Fan-out** is 1<br>Therefore:  $I=\displaystyle\frac{1}{3 + 1}$ = $\displaystyle\frac{1}{4}$ = 0.25 <br><br>It is useful when diagramming to place the changeable (unstable) components at the top, as shown with the Presentation and Persistence components, because if we notice arrows pointing upwards, they would imply a violation of the SDP and also of ADP. This is because stable components should not depend on unstable components. |
 | ![ApplyingSDP](https://github.com/vanskarner/CleanMovie/assets/39975255/7e3c67ac-f3d0-4e81-9043-3eadbb584472) |
 
-| Violación de SDP |
+| PDS violation |
 | --- |
-| En este caso, el componente Authentication está diseñado para ser fácilmente modificable (inestable) cuando sea necesario. Sin embargo, alguien a cargo del componente User ha establecido una dependencia hacia Authentication, lo cual provoca que cualquier cambio en Authentication tenga un impacto en User y en sus dependientes. Además, si comparamos las métricas de 0.33 para User y de 1 para Authentication, esto indica una violación de SDP |
+| In this case, the Authentication component is designed to be easily modified (unstable) when necessary. However, someone in charge of the User component has established a dependency on Authentication, which causes any changes to Authentication to impact User and its dependents. Furthermore, if we compare the metrics of 0.33 for User and 1 for Authentication, this indicates an SDP violation. |
 | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/16b4cce7-e5b5-41d0-b741-6b58bf169d0b" alt="SDP Violation" style="display: block; margin: auto;"></p> |
 
-| Solución al problema anterior |
+| Solution to the above problem |
 | --- |
-| Podemos solucionar este problema aplicando la inversión de dependencias, lo que resultaría en la creación de un nuevo componente abstracto llamado GeneralServices. En este componente abstracto, colocamos la abstracción que utilizará User y la que implementará Authentication, de manera que las métricas para cada componente concuerdan. Estos componentes abstractos son una táctica común en lenguajes de tipado estático como C# y Java, pero no existen en lenguajes de tipado dinámico como JavaScript y Python, ya que no lo requieren. |
+| We can solve this problem by applying dependency inversion, which would result in the creation of a new abstract component called GeneralServices. In this abstract component, we place the abstraction that will use User and the one that will implement Authentication, so that the metrics for each component match. These abstract components are a common tactic in statically typed languages such as C# and Java, but do not exist in dynamically typed languages such as JavaScript and Python, as they do not require it. |
 | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/37c59b92-2ba7-4f90-b52d-4bf9188b7966" alt="SDP Solution" style="display: block; margin: auto;"></p> |
 
-## SAP: Principio de abstracciones estables
+## SAP: Stable Abstractions Principle
 <blockquote>
 <p>A component should be as abstract as it is stable.</p>
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
-Un componente estable debe ser abstracto para permitir su extensión a través del uso de interfaces, clases abstractas u otros artefactos abstractos, y está orientado a encapsular políticas de alto nivel. Por otro lado, un componente inestable debe ser concreto e incluir el software volátil que se puede cambiar fácilmente. 
+A stable component must be abstract to allow its extension through the use of interfaces, abstract classes or other abstract artifacts, and is oriented to encapsulate high-level policies. On the other hand, an unstable component must be concrete and include volatile software that can be easily changed. 
 
-Este principio en conjunto con SDP son una extensión de [DIP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#dependency-inversion-principle) para los componentes.
+This principle in conjunction with SDP is an extension of [DIP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#dependency-inversion-principle) for components.
 
-### Métrica en SAP
-SAP cuenta con la fórmula _**Abstractness (A)**_ y su valor representa la proporción de interfaces y clases abstractas en un componente en relación al número total de clases en el componente.
+### Metrics in SAP
+SAP has the _**Abstractness (A)**_ formula and its value represents the ratio of interfaces and abstract classes in a component to the total number of classes in the component.
 
-| Fórmula | Descripción |
+| Formula | Description |
 | --- | --- |
 | $A=\displaystyle\frac{Na}{Nc}$ | **A**: Abstractness<br> **Na**: Number of abstract classes and interfaces in the component <br> **Nc**: Number of classes in the component<br><br>**Where**: <br>A : range [0,1] <br> A = 0 : Maximum concrete component <br> A = 1 : Maximum abstract component |
 
-| Ejemplo: Calculando la métrica en el componente User |
+| Example: Calculating the metric in the User component |
 | --- |
-| Métrica en Componente User:<br>El valor de **Na** es 3<br>El valor de **Nc** es 3<br>Por lo tanto:  $A=\displaystyle\frac{3}{3}$ = 1 <br><br>Se puede observar que los componentes User y Publication son tan estables como abstractos. Esta abstracción les permite ser extendidos y además, estos componentes incluyen las políticas de alto nivel. |
+| Metrics in Component User:<br>The value of **Na** is 3<br>The value of **Nc** is 3<br>Therefore:  $A=\displaystyle\frac{3}{3}$ = 1 <br><br>It can be observed that the User and Publication components are as stable as they are abstract. This abstraction allows them to be extended and, in addition, these components include high-level policies. |
 | ![SAP_Example](https://github.com/vanskarner/CleanMovie/assets/39975255/90556a87-9662-4933-9d40-e448766009ad) |
 
 ## Instability/Abstractness Graph
-El siguiente gráfico está basado al mostrado en el libro **Clean Architecture: A Craftsman’s Guide to Software Structure and Design** (2017). Nos ayuda a identificar las zonas a las que debemos apuntar (zona verde) y las zonas que debemos evitar (zona roja) al distribuir las métricas mostradas en SDP y SAP de cada componente.
+The following graphic is based on the one shown in the book **Clean Architecture: A Craftsman's Guide to Software Structure and Design** (2017). It helps us identify the areas to target (green zone) and the areas to avoid (red zone) when distributing the metrics shown in SDP and SAP for each component.
 
 <p align="center">
 <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/aa2c97a8-0ad0-46f4-a76a-ed717a829c3d" alt="Instability/Abstractness Graph" style="display: block; margin: auto;">
 </p>
 
-:red_square: **Zonas de Exclusión**: Por lo general, evite que sus componentes se encuentren en la zona de dolor y en la zona de inutilidad.
-* Zona de dolor: Los componentes ubicados aquí son difíciles de cambiar y extender. En esta área se pueden encontrar esquemas de bases de datos, bibliotecas de utilidades, entre otros.
-* Zona de Inutilidad: Los componentes ubicados aquí son elementos de software sin usar porque son muy abstractos y sin dependientes. En esta área pueden encontrarse interfaces que nunca fueron implementadas.
+:red_square: **Exclusion Zones**: In general, avoid having your components in the zone of pain and in the zone of futility.
+* Pain zone: The components located here are difficult to change and extend. In this area you can find database schemas, utility libraries, among others.
+* Zone of Uselessness: The components located here are unused software elements because they are very abstract and without dependencies. Interfaces or abstract classes that were never implemented can be found in this area.
 
-:green_square: **La Secuencia Principal**: Es la zona más deseable donde se deben ubicar los componentes. Debemos apuntar a los extremos de la secuencia principal (puntos verdes) o cerca de esta (línea verde).
+:green_square: **The Main Sequence**: This is the most desirable area where the components should be located. We should aim at the ends of the main sequence (green dots) or close to it (green line).
 
-| Ejemplo: Ubicando componentes en el grafico de Inestabilidad/Abstracción |
+| Example: Locating components on the Instability/Abstraction Graph |
 | --- |
-| Es fundamental destacar que este ejemplo es meramente ilustrativo. Para lograr una representación más adecuada, sería necesario incluir muchos más componentes, y dentro de estos componentes, muchos más elementos de software. |
+| It is essential to emphasize that this example is merely illustrative. To achieve a more adequate representation, it would be necessary to include many more components, and within these components, many more software elements. |
 | ![SDP_SAP_LocationDiagram](https://github.com/vanskarner/CleanMovie/assets/39975255/b4bfabb8-b41c-4340-9bc8-9d5d405021d1) |
 
-### Métrica de la Distancia de la Secuencia Principal
-Esta métrica representa cuán alejado está un componente de la Secuencia principal. Si la métrica D de un componente no es cercana a cero, es recomendable revisarlo y, de ser necesario, reestructurarlo.
+### Main Sequence Distance Metric
+This metric represents how far a component is from the Main Sequence. If the D metric of a component is not close to zero, it is advisable to review it and, if necessary, restructure it.
 
-| Fórmula | Descripción |
+| Formula | Description |
 | --- | --- |
-| $D= \left\|A+I-1\right\|$ | **D**: Distancia de la Secuencia Principal <br> **A**: Métrica SAP<br>**I**: Métrica SDP<br><br>**Where**: <br>D : range [0,1] <br> D = 0 : El componente está directamente en la secuencia principal <br> D = 1 : El componente está lo más lejos posible de la secuencia principal |
+| $D= \left\|A+I-1\right\|$ | **D**: Main Sequence Distance <br> **A**: SAP Metric<br>**I**: SDP Metric<br><br>**Where**: <br>D : range [0,1] <br> D = 0 : The component is directly in the main sequence <br> D = 1 : The component is as far away from the main sequence as possible. |
 
-| Ejemplo: Calculando D en el Componente User  |
+
+| Example: Calculating D in the User Component  |
 | --- |
-| Métrica en Componente User:<br>El valor de **A** es 1<br>El valor de **I** es 0.25<br>Por lo tanto: $D= \left\|1+0.25-1\right\|$ = $\left\|1.25-1\right\|$ = 0.25 |
+| Metrics in Component User:<br>The value of **A** is 1<br>The value of **I** is 0.25<br>Therefore: $D= \left\|1+0.25-1\right\|$ = $\left\|1.25-1\right\|$ = 0.25 |
 | ![DInComponents](https://github.com/vanskarner/CleanMovie/assets/39975255/2a65248a-8089-4f6d-90ab-cd01ac588731) |
 
-|Ejemplo: Seguimiento del Componente User |
+| Example: User Component Tracking |
 |---|
-| Podemos aplicar límites de control al analizar las versiones de un componente y sus métricas de Distancia de la Secuencia Principal. Por ejemplo, imaginemos que el componente User tiene varias versiones, como se muestra en la imagen; en este caso, podemos notar que se sobrepasa el límite de control en la versión 2.2, por lo que sería deseable analizar dicha versión |
+| We can apply control limits when analyzing the versions of a component and its Main Sequence Distance metrics. For example, let's imagine that the User component has several versions, as shown in the image; in this case, we can notice that the control limit is exceeded in version 2.2, so it would be desirable to analyze this version. |
 | ![DVersionesUser](https://github.com/vanskarner/CleanMovie/assets/39975255/1163e505-490c-4edf-8162-28c40f2a9975) |
 
-## Las métricas son referencias
+## Metrics are Benchmarks
 
-Todas las métricas presentadas no son leyes absolutas, son simplemente referencias a tener en cuenta al analizar los componentes de una arquitectura. Asimismo, todos los ejemplos presentados son meramente ilustrativos, ya que deberían incluir muchos más elementos de software.
+All the metrics presented are not absolute laws, they are simply references to be taken into account when analyzing the components of an architecture. Also, all the examples presented are merely illustrative, as they should include many more software elements.
