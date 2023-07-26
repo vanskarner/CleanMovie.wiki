@@ -1,37 +1,42 @@
-Los componentes para los principios pueden ser vistos como la agrupación de clases u otros artefactos de software que tienen un único propósito dentro de un sistema y que pueden vincularse con otros componentes. 
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Principios-de-Componentes'>Spanish</a>
+</div>
+<br>
 
-Por otro lado, los principios de componentes son indicaciones de cómo construir y relacionar componentes en una arquitectura. Existen dos tipos de principios: los Principios de Cohesión y los Principios de Acoplamiento, cada uno compuesto por tres principios:
+Components for principles can be viewed as the grouping of classes or other software artifacts that have a single purpose within a system and can be linked to other components. 
+
+On the other hand, component principles are indications of how to build and relate components in an architecture. There are two types of principles: Cohesion Principles and Coupling Principles, each composed of three principles:
 
 # Principles of Component Cohesion
-Principios que determinan la asignación de clases u otros artefactos de software en un componente.
+Principles that determine the assignment of classes or other software artifacts in a component.
 
-## REP: Principio de Equivalencia de Reutilización/Liberación
+## REP: Reuse/Release Equivalence Principle
 <blockquote>
 <p>The granule of reuse is the granule of release.</p>
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
-Un componente debe estar compuesto por artefactos de software que comparten un propósito y una razón significativa para estar juntos para su publicación.
+A component must be composed of software artifacts that share a purpose and a meaningful reason to be together for release.
 
-## CCP: Principio Común de Cierre
+## CCP: Common Closure Principle
 <blockquote>
 <p>Gather into components those classes that change for the same reasons and at the same times. Separate into different components those classes that change at different times and for different reasons.</p>
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
-Un componente debe tener una estrategia de cierre para reducir al mínimo los cambios posibles frente a un cambio de requisitos. 
+A component must have a closure strategy to minimize possible changes in the face of a change in requirements. 
 
-Este principio es una extensión de [SRP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#single-responsibility-principle), ya que se alinea con la descripción: _"Un componente no debe tener múltiples razones para cambiar"_. Además, se relaciona con [OCP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#open-closed-principle), ya que se alinea con la descripción: _"Reúne en un mismo componente aquello que esté cerrado a los mismos tipos de cambio"_.
+This principle is an extension of [SRP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#single-responsibility-principle), as it aligns with the description: _"A component should not have multiple reasons to change"_. Furthermore, it is related to [OCP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#open-closed-principle), as it aligns with the description: _"Bring together in the same component that which is closed to the same types of change"_.
 
-## CRP: Principio Común de Reutilización
+## CRP: Common Reuse Principle
 <blockquote>
 <p>Don’t force users of a component to depend on things they don’t need.</p>
 <footer>- Robert C. Martin (Uncle Bob), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer>
 </blockquote>
 
-Un componente debe contener artefactos de software que tiendan a ser reutilizados juntos, mientras que aquellos que no estén vinculados estrechamente entre sí no deben formar parte del componente.
+A component should contain software artifacts that tend to be reused together, while those that are not closely linked to each other should not be part of the component.
 
-Este principio es una extensión de [ISP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#interface-segregation-principle), ya que se alinea con la descripción: _"No dependan de componentes que tienen clases o módulos que no necesite"_.
+This principle is an extension of [ISP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#interface-segregation-principle), as it aligns with the description: "Do not depend on components that have classes or modules that you do not need".
 
 ## Tension Diagram of the Cohesion Principles
 
