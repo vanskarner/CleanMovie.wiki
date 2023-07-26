@@ -26,7 +26,7 @@ Un componente debe estar compuesto por artefactos de software que comparten un p
 
 Un componente debe tener una estrategia de cierre para reducir al mínimo los cambios posibles frente a un cambio de requisitos. 
 
-Este principio es una extensión de [SRP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#single-responsibility-principle), ya que se alinea con la descripción: _"Un componente no debe tener múltiples razones para cambiar"_. Además, se relaciona con [OCP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#open-closed-principle), ya que se alinea con la descripción: _"Reúne en un mismo componente aquello que esté cerrado a los mismos tipos de cambio"_.
+Este principio es una extensión de [SRP](https://github.com/vanskarner/CleanMovie/wiki/Principios-SOLID#principios-de-responsabilidad-%C3%BAnica), ya que se alinea con la descripción: _"Un componente no debe tener múltiples razones para cambiar"_. Además, se relaciona con [OCP](https://github.com/vanskarner/CleanMovie/wiki/Principios-SOLID#principio-abierto---cerrado), ya que se alinea con la descripción: _"Reúne en un mismo componente aquello que esté cerrado a los mismos tipos de cambio"_.
 
 ## CRP: Principio Común de Reutilización
 <blockquote>
@@ -36,7 +36,7 @@ Este principio es una extensión de [SRP](https://github.com/vanskarner/CleanMov
 
 Un componente debe contener artefactos de software que tiendan a ser reutilizados juntos, mientras que aquellos que no estén vinculados estrechamente entre sí no deben formar parte del componente.
 
-Este principio es una extensión de [ISP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#interface-segregation-principle), ya que se alinea con la descripción: _"No dependan de componentes que tienen clases o módulos que no necesite"_.
+Este principio es una extensión de [ISP](https://github.com/vanskarner/CleanMovie/wiki/Principios-SOLID#principio-de-segregaci%C3%B3n-de-interfaces), ya que se alinea con la descripción: _"No dependan de componentes que tienen clases o módulos que no necesite"_.
 
 ## Diagrama de Tensión de los Principios de Cohesión
 
@@ -114,7 +114,7 @@ SDP cuenta con la fórmula llamada _**Inestabilidad (I)**_ y establece que la m�
 
 Un componente estable debe ser abstracto para permitir su extensión a través del uso de interfaces, clases abstractas u otros artefactos abstractos, y está orientado a encapsular políticas de alto nivel. Por otro lado, un componente inestable debe ser concreto e incluir el software volátil que se puede cambiar fácilmente. 
 
-Este principio en conjunto con SDP son una extensión de [DIP](https://github.com/vanskarner/CleanMovie/wiki/SOLID-Principles#dependency-inversion-principle) para los componentes.
+Este principio en conjunto con SDP son una extensión de [DIP](https://github.com/vanskarner/CleanMovie/wiki/Principios-SOLID#principio-de-inversi%C3%B3n-de-dependencias) para los componentes.
 
 ### Métrica en SAP
 SAP cuenta con la fórmula _**Abstracción (A)**_ y su valor representa la proporción de interfaces y clases abstractas en un componente en relación al número total de clases en el componente.
