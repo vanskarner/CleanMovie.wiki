@@ -1,8 +1,13 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Transici%C3%B3n'>Spanish</a>
+</div>
+<br>
+
 <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/d7055fa8-f14e-4445-890a-d242940b94e4" alt="Transition" style="display: block; margin: auto;"></p>
 
-Todos los diagramas anteriores basados en capas ayudan a entender el propósito y la interacción de cada nivel en un arquitectura; sin embargo, para lograr una representación más apropiada de la arquitectura de un sistema, se requiere emplear un enfoque basado en componentes. De hecho, la descomposición en capas de presentación, dominio y persistencia, pueden ser vistos como componentes.
+All of the above layer-based diagrams help to understand the purpose and interaction of each level in an architecture; however, to achieve a more appropriate representation of a system architecture, a component-based approach is required. In fact, the decomposition into presentation, domain and persistence layers can be viewed as components.
 
-Para definir qué son los componentes, podemos recurrir a las siguientes citas:
+To define what the components are, we can resort to the following quotations:
 
 <blockquote>
 <p>Components are the units of deployment. They are the smallest entities that can be deployed as part of a system. In Java, they are jar files.</p>
@@ -13,14 +18,14 @@ Para definir qué son los componentes, podemos recurrir a las siguientes citas:
 <p>A grouping of related functionality behind a nice clean interface, which resides inside an execution environment like an application.</p>
 <footer>- Simon Brown(Author of the C4 Model), <cite>Clean Architecture: A Craftsman’s Guide to Software Structure and Design</cite>, 2017</footer></blockquote>
 
-Por otro lado, mi definición de componente no se aleja mucho de la idea central de los conceptos anteriores y se relaciona en parte con los conceptos que proporciona UML. Es así que lo defino de la siguiente manera:
+On the other hand, my definition of component is not very far from the central idea of the previous concepts and is partly related to the concepts provided by UML. Thus, I define it as follows:
 
-_Un componente es una unidad autónoma y reemplazable que encapsula la funcionalidad de una parte específica del sistema._
+_A component is a self-contained, replaceable unit that encapsulates the functionality of a specific part of the system._
 
-Me gusta referirme a los componentes como el acrónimo ARE, por lo que los llamo "Componentes ARE" :hand_over_mouth:. El motivo se debe a que un enfoque basado en componentes significa:
+I like to refer to components as the acronym ARE, so I call them "ARE Components" :hand_over_mouth:. The reason is because a component-based approach means:
 
-* Autonomía: Porque tiene la capacidad de funcionar y ser probado de manera independiente.
-* Reutilización: Porque puede ser usado en múltiples contextos y aplicaciones, sin necesidad de modificaciones significativas.
-* Encapsulación: Porque oculta su implementación interna y expone sus servicios al consumidor a través de interfaces bien definidas.
+* Autonomy: Because it has the ability to operate and be tested independently.
+* Reutilización: Reusability: Because it can be used in multiple contexts and applications, without the need for significant modifications.
+* Encapsulation: Because it hides its internal implementation and exposes its services to the consumer through well-defined interfaces.
 
-Estos componentes definen servicios que ofrecen a sus consumidores a través de **interfaces proporcionadas**, como también pueden especificar los servicios que requieren a través de **interfaces requeridas**. Asimismo la regla de dependencia continúa vigente, tanto en las relaciones entre los componentes (conociendo el rol de cada componente en el sistema) como en la organización interna de cada componente (manteniendo la separación de preocupaciones).
+These components define services that they offer to their consumers through **provided interfaces**, as well as they can specify the services they require through **required interfaces**. Likewise, the dependency rule remains in force, both in the relationships between components (knowing the role of each component in the system) and in the internal organization of each component (maintaining the separation of concerns).
