@@ -139,7 +139,7 @@ classDiagram
     class DatabaseApi
 ```
 
-Este patrón es un tipo de [Mapper](https://github.com/vanskarner/CleanMovie/wiki/Learn-Design-Patterns#mapper) que además realiza operaciones en la base de datos, por lo que contiene el código de persistencia.
+Este patrón es un tipo de [Mapper](https://github.com/vanskarner/CleanMovie/wiki/Aprende-Patrones-de-Dise%C3%B1o#mapper) que además realiza operaciones en la base de datos, por lo que contiene el código de persistencia.
 
 ## Repository
 Patrón de diseño que proporciona una abstracción entre la lógica de negocio y las capas de mapeo de datos mediante el uso de una interfaz que se asemeja a una colección para acceder a los objetos de negocio. Este patrón se encuentra en el libro **Patterns of Enterprise Application Architecture**.
