@@ -1,3 +1,8 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/The-Beginning'>English</a>
+</div>
+<br>
+
 <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3a19a632-beba-4d0a-b412-b3e4374c994f" alt="The Beginning" style="display: block; margin: auto;"></p>
 
 Esta representación básicamente tiene el mismo significado que el post original del Tío Bob sobre [Arquitectura limpia](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html). Por lo tanto, no hay mucho que agregar, excepto que se han ordenado de forma conveniente los elementos para poder dar pie a otros diagramas. 
@@ -61,7 +66,7 @@ Aquí residen los patrones MVC, MVP y MVVM, también están presentes los adapta
 | Ejemplo |
 | --- |
 | <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3c117348-7360-4daa-a850-9451e44f80af" alt="Interface Adapters" style="display: block; margin: auto;"></p> |
-| Aquí podemos observar el patrón MVP. Además, delegamos la responsabilidad de convertir de un formato a otro a la clase [Mapper](https://github.com/vanskarner/CleanMovie/wiki/Learn-Design-Patterns#assembler-object). |
+| Aquí podemos observar el patrón MVP. Además, delegamos la responsabilidad de convertir de un formato a otro a la clase [Mapper](https://github.com/vanskarner/CleanMovie/wiki/Aprende-Patrones-de-Dise%C3%B1o#assembler-object). |
 
 # Infraestructura Técnica
 Representa el detalle y se componen de frameworks, librerías y herramientas.
