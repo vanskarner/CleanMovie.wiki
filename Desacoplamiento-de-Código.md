@@ -1,3 +1,8 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/The-Code-Decoupling'>English</a>
+</div>
+<br>
+
 Podemos recurrir a los siguientes enfoques o estilos arquitectónicos para el diseño y la organización del código en un sistema de software:
 
 ![CodeDecoupling](https://github.com/vanskarner/CleanMovie/assets/39975255/7a84a011-cbb0-4b8c-8acb-ce81c44c11dc)
@@ -67,4 +72,3 @@ Se recomienda siempre confiar en el compilador en la medida de lo posible para c
 | :x: Difícil de escalar. | :white_check_mark: Facilidad para localizar el código relacionado con un dominio. | :x: El código de la infraestructura podría eludir el dominio y llamar a otra parte del código de la aplicación. | :white_check_mark: Cuando necesitas utilizar algún tipo de servicio, solo hay un destino posible. |
 | :x: No revela el objetivo principal del sistema. | :x: Es posible hacer trampas y saltarse niveles. ||:white_check_mark: Facilita la gestión y el mantenimiento del código |
 | :x: Es fácil introducir dependencias no deseadas. ||||
-
