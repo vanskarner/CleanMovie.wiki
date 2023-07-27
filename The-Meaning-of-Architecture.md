@@ -1,59 +1,64 @@
-Llegados a este punto, se nota que existe una relación más significativa entre arquitectura y componente, por lo que se puede realizar una mejor definición:
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/El-Significado-de-Arquitectura'>Spanish</a>
+</div>
+<br>
 
-_La arquitectura de un sistema de software es la forma que se le da a un sistema dividido en componentes, especificando su disposición e interacción entre estos componentes._
+At this point, it is noticeable that there is a more significant relationship between architecture and component, so that a better definition can be made:
 
-Esta arquitectura no es rígida y cambia a lo largo del tiempo debido a cambios en los requisitos, criterios de diseño y otras circunstancias, por lo que representa un equilibrio constante.
+_The architecture of a software system is the form given to a system divided into components, specifying their arrangement and interaction between these components._
 
-# Aspectos
-- **Soporta el ciclo de vida del sistema**: Apunta a facilitar las fases de desarrollo, despliegue, operación y mantenimiento.
-- **No se enfoca en los detalles operativos del sistema**: Guarda poca relación con el funcionamiento del sistema, solo a un nivel pasivo y cosmético.
-- **Mantiene las opciones abiertas**: Frente a los objetivos cambiantes, podemos recurrir a los principios de diseño (Principios SOLID y Principios de Componentes) con el fin de mantener la máxima flexibilidad y tener diversas alternativas a nuestra disposición.
+This architecture is not rigid and changes over time due to changes in requirements, design criteria and other circumstances, so it represents a constant balance.
 
-# Relación con el Ciclo de Vida
-## Desarrollo
-- **Una arquitectura descompone el sistema en componentes**: Esta descomposición garantiza la estabilidad y la integridad del sistema, al tiempo que permite a los equipos trabajar de forma independiente en cada uno de los componentes.
+# Aspects
+- **Supports the system life cycle**: Aims to facilitate the development, deployment, operation and maintenance phases.
+- **It does not focus on the operational details of the system.**: It bears little relation to the operation of the system, only at a passive and cosmetic level.
+- **Keeps options open**: In the face of changing objectives, we can resort to design principles (SOLID Principles and Component Principles) in order to maintain maximum flexibility and have a variety of alternatives at our disposal.
 
-## Despliegue
-- **Una arquitectura considera los desafíos del despliegue desde la etapa inicial**: La elección de un alto nivel de despliegue sin haber considerado previamente todos los aspectos puede resultar en un despropósito.
+# Relationship to Life Cycle
+## Development
+- **An architecture decomposes the system into components**: This decomposition ensures the stability and integrity of the system, while allowing the teams to work independently on each of the components.
 
-- **Una arquitectura facilita el despliegue inmediato**: La arquitectura no depende de los archivos de configuración ni tampoco de la organización de directorios o archivos. 
+## Deployment
+- **An architecture considers deployment challenges up front**: Choosing a high level of deployment without having previously considered all aspects can result in a waste of money.
 
-## Operación
-La operación se puede analizar desde 2 perspectivas: rendimiento de la operación y esfuerzo cognitivo.
-- **Una arquitectura tiene poca relación con el rendimiento de la operación**: La optimización del rendimiento es un detalle que pueden permitirse los componentes bien aislados, y se puede solucionar agregando más hardware y cambiando entre las distintas estrategias de despliegue a medida que cambien las necesidades operativas del sistema.
-- **Una arquitectura se relaciona más con el esfuerzo cognitivo**: Entender lo que hace el sistema es parte crítica a nivel de operación e implica destacar casos de uso, funciones y comportamientos clave, visibles para los desarrolladores.
+- **One architecture facilitates immediate deployment**: The architecture does not depend on configuration files, nor does it depend on the organization of directories or files. 
 
-## Mantenimiento
-- **Una arquitectura reduce el riesgo al agregar funciones o reparar defectos**: La descomposición en componentes bien aislados facilita las tareas de mantenimiento. 
+## Operation
+The operation can be analyzed from 2 perspectives: operation performance and cognitive effort.
+- **An architecture has little bearing on the performance of the operation.**: Performance optimization is a detail that can be afforded by well-isolated components, and can be addressed by adding more hardware and switching between different deployment strategies as the system's operational needs change.
+- **An architecture is more related to cognitive effort.**: Understanding what the system does is critical at the operational level and involves highlighting key use cases, functions and behaviors that are visible to developers.
 
-# División del Sistema
-Una arquitectura divide el sistema en capas horizontales y verticales para:
-- Promover el desarrollo independiente: Permite la organización de equipos de desarrollo para abordar cada componente de forma independiente.
-- Promover la implementación independiente: Permite cambiar capas horizontales o capas verticales(casos de uso) de manera simple.
+## Maintenance
+- **An architecture reduces risk by adding features or repairing defects**: Decomposition into well-isolated components facilitates maintenance tasks. 
+
+# System Division
+An architecture divides the system into horizontal and vertical layers for:
+- Promoting independent development: It allows the organization of development teams to address each component independently.
+- Promote independent implementation: Allows to change horizontal layers or vertical layers (use cases) in a simple way.
 
 ![Divison del sistemav2](https://github.com/vanskarner/CleanMovie/assets/39975255/87dd10df-55b9-4de1-907d-4e93c850afc0)
 
-# Estrategias de Despliegue
-Una arquitectura no son detalles de despliegue, los componentes pueden estar desacoplados a tal grado que puedan cambiar entre los distintos niveles (fuente, despliegue y servicio). Por lo tanto, una buena arquitectura permitirá avanzar y retroceder entre los distintos niveles.
+# Deployment Strategies
+An architecture is not deployment details, components can be decoupled to such a degree that they can change between the different levels (source, deployment and service). Therefore, a good architecture will allow moving back and forth between the different levels.
 
-En consecuencia, si creías que los monolitos, las unidades desplegables independientes, la Arquitectura Orientada a Servicios (SOA) y los microservicios son arquitecturas o forman parte de tu arquitectura, pues en realidad no lo son y actúan más como medios para respaldar la demanda que requiere el sistema, es decir, son estrategias de despliegue.
+Consequently, if you thought that monoliths, standalone deployable units, Service Oriented Architecture (SOA) and microservices are architectures or part of your architecture, they are not and act more as a means to support the demand required by the system, i.e. they are deployment strategies.
 
 ![image](https://github.com/vanskarner/CleanMovie/assets/39975255/771881f5-d77e-4953-a252-077d9a0283a8)
 
-## Nivel Fuente (Monolito)
-En este nivel, controlamos las dependencias de los módulos de código fuente para mantenerlos desacoplados. Asimismo, todos estos módulos se integran en un solo ejecutable que opera en un solo espacio de direcciones.
+## Level Source
+At this level, we control the dependencies of the source code modules to keep them decoupled. Also, all these modules are integrated into a single executable that operates in a single address space, known as Monolith.
 
-### Conceptos Equivocados sobre Monolitos
+### Misconceptions about Monoliths
 
-- Unidad grande y única estrechamente acoplada: Humorísticamente, el "Monolito" se representa como un "plato de espagueti" para destacar los problemas de falta de modularidad y la dificultad para escalar y mantener el código en proyectos de gran tamaño. Sin embargo, un buen diseño de monolito mantiene una estructura modular y organizada, incluso dentro de una única unidad; por lo que los problemas anteriores son producto de un mal diseño.
+- Large, single, tightly coupled unit: Humorously, the "Monolith" is represented as a "spaghetti plate" to highlight the problems of lack of modularity and the difficulty of scaling and maintaining code in large projects. However, a good monolith design maintains a modular and organized structure, even within a single unit; so the above problems are a product of bad design.
 
-- Monolito Modular: Este concepto parece un parche a la idea anterior, porque justifica la idea de que un monolito carece de modularidad, cuando en realidad la capacidad de ser modular es propia de una buena arquitectura y no está definida por una estrategia de despliegue. Lo que sí es rescatable en este punto es la capacidad de encapsular partes del código para hacer una distinción entre lo que se quiere mostrar y aquello que no; por ejemplo, encontramos estas características presentes en:
-  - Java 9 y su sistema de módulos
-  - Kotlin con su palabra clave internal
-  - Gradle y su sistema de módulos
+- Modular Monolith: This concept seems to be a patch on the previous idea, because it justifies the idea that a monolith lacks modularity, when in fact the ability to be modular is inherent to a good architecture and is not defined by a deployment strategy. What is remarkable at this point is the ability to encapsulate parts of the code to make a distinction between what you want to show and what you don't; for example, we find these features present in:
+  - Java 9 and its module system
+  - Kotlin with its internal keyword
+  - Gradle and its module system
 
-## Nivel Despliegue
-En este nivel, algunos componentes están desacoplados en unidades desplegables independientes, por lo que se ejecutan en otros procesos diferentes y se comunican a través de comunicación entre procesos (IPC), sockets o memoria compartida.
+## Deployment Level
+At this level, some components are decoupled into independent deployable units, so they run in different processes and communicate through inter-process communication (IPC), sockets or shared memory.
 
 ## Nivel Servicio
-En este nivel, los componentes han sido reducidos a simples unidades de ejecución independientes que se comunican mediante paquetes de red.
+At this level, the components have been reduced to simple independent execution units that communicate via network packets.
