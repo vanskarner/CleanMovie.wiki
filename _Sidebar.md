@@ -27,7 +27,7 @@
   * [Data Flow](https://github.com/vanskarner/CleanMovie/wiki/Data-Flow)
   * [Representative Layers](https://github.com/vanskarner/CleanMovie/wiki/Representative-Layers)
   * [Boundaries](https://github.com/vanskarner/CleanMovie/wiki/Boundaries)
-* [Updated Architecture](https://github.com/vanskarner/CleanMovie/wiki/Arquitectura-Actualizada)
+* [Updated Architecture](https://github.com/vanskarner/CleanMovie/wiki/Updated-Architecture)
   * [Transition](https://github.com/vanskarner/CleanMovie/wiki/Transition)
   * [The Meaning of Architecture](https://github.com/vanskarner/CleanMovie/wiki/The-Meaning-of-Architecture)
   * [The Code Decoupling](https://github.com/vanskarner/CleanMovie/wiki/The-Code-Decoupling)
