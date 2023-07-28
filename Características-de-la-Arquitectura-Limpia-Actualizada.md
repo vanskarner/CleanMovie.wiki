@@ -1,3 +1,8 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Features-of-The-Updated-Clean-Architecture'>English</a>
+</div>
+<br>
+
 Estas son las características clásicas que se presentaron en 2012 con la descripción de la [Arquitectura Limpia](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html):
 
 * :white_check_mark: **Independiente de Frameworks**: La arquitectura no depende de Frameworks, son solo herramientas.
@@ -15,4 +20,4 @@ Sin embargo, a medida que se adquiere experiencia en este tipo de industria, se 
 
 Personalmente, considero que todas las características descritas en su conjunto representan **_"La Arquitectura Limpia Actualizada"_**.
 
-No dude en debatir estos puntos en la Sección [Discusión](https://github.com/vanskarner/CleanMovie/discussions).
+Siéntase libre de debatir estos puntos en la Sección [Discusión](https://github.com/vanskarner/CleanMovie/discussions).
