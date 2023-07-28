@@ -23,7 +23,7 @@
 	  * [Application Business Rules](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning#application-business-rules)
 	  * [Interface Adapters](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning#interface-adapters)
 	  * [Technical Infrastructure](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning#technical-infrastructure)
-	* [Dependency Rule](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning#arrow_right-regla-de-dependencia)
+	* [Dependency Rule](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning#arrow_right-dependency-rule)
   * [Data Flow](https://github.com/vanskarner/CleanMovie/wiki/Data-Flow)
   * [Representative Layers](https://github.com/vanskarner/CleanMovie/wiki/Representative-Layers)
   * [Boundaries](https://github.com/vanskarner/CleanMovie/wiki/Boundaries)
