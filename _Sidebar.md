@@ -18,7 +18,7 @@
 	* [Component Principles](https://github.com/vanskarner/CleanMovie/wiki/Component-Principles)
 * [Initial Architecture](https://github.com/vanskarner/CleanMovie/wiki/Initial-Architecture)
   * [The Beginning](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning)
-	* [Simplified Layers](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning#white_square_button-capas-o-niveles)
+	* [Simplified Layers](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning#white_square_button-layers-or-levels)
 	  * [Enterprise Business Rules](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning#enterprise-business-rules)
 	  * [Application Business Rules](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning#application-business-rules)
 	  * [Interface Adapters](https://github.com/vanskarner/CleanMovie/wiki/The-Beginning#interface-adapters)
