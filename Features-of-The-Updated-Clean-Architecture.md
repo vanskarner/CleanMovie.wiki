@@ -1,3 +1,8 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Caracter%C3%ADsticas-de-la-Arquitectura-Limpia-Actualizada'>Spanish</a>
+</div>
+<br>
+
 These are the classic features we were introduced to in 2012 with the description of [Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html):
 
 * :white_check_mark: **Independent of Frameworks**: The architecture should not depend on frameworks, they are just tools.
