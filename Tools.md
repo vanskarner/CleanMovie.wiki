@@ -1,3 +1,8 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Herramientas'>Spanish</a>
+</div>
+<br>
+
 If you intend to revise the project, the following is recommended:
 
 | Download and install the PlantUML Plugin | Synchronize when switching between branches |
