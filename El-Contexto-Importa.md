@@ -1,6 +1,6 @@
 El hecho de que el proyecto esté desarrollado en JAVA nos permite explicar este punto tan relevante en esta guía.
 
-Al referirme al contexto, no estoy hablando de la clase Context del framework de Android 😁, sino de entender el entorno del proyecto para tomar las decisiones de implementación más adecuadas. Para ello, nos centraremos en el enfoque [_Paquete por Componente_](https://github.com/vanskarner/CleanMovie/wiki/Desacoplamiento-de-C%C3%B3digo#paquete-por-componente) donde se menciona:
+Al referirme al contexto, no estoy hablando de la clase Context del framework de Android 😁, sino de entender el entorno del proyecto para tomar las decisiones de implementación más adecuadas. Para ello, nos centraremos en el enfoque [_Paquete por Componente_](https://github.com/vanskarner/CleanMovie/wiki/Desacoplamiento-de-C%C3%B3digo#paquete-por-componente), donde se menciona:
 
 > El proyecto tiene un intento de ese enfoque en su rama principal: package_by_component
 
