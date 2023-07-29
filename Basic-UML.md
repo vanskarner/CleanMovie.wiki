@@ -1,5 +1,10 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/UML-B%C3%A1sico'>Spanish</a>
+</div>
+<br>
+
 If you are already familiar with the UML and the class, package, and component diagrams, you can skip to the following topics.
-Here we will see the UML 2.5 standard represented by the [PlantUML tool](https://plantuml.com/en/).
+Here we will see the UML 2.5 standard represented by the [PlantUML](https://plantuml.com/en/) tool.
 
 # **Class Diagram**
 It is a visual representation that shows the classes of a system and the relationships between them.
