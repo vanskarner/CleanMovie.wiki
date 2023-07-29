@@ -1,28 +1,33 @@
-Es común confundir a MVC, MVP y MVVM como arquitecturas de software en lugar de patrones de diseño, tanto en el desarrollo móvil como en el desarrollo web. Sin embargo, es importante destacar que estos patrones no constituyen una arquitectura completa por sí mismos, sino que representan el detalle dentro de un componente individual en la arquitectura de un software más amplio.
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/MVC,-MVP-y-MVVM-NO-son-Arquitecturas'>Spanish</a>
+</div>
+<br>
 
-El siguiente diagrama es una representación simplificada de los patrones más comúnmente utilizados:
+It is common to confuse MVC, MVP and MVVM as software architectures rather than design patterns in both mobile and web development. However, it is important to note that these patterns do not constitute a complete architecture on their own, but represent the detail within an individual component in a larger software architecture.
+
+The following diagram is a simplified representation of the most commonly used patterns:
 
 ![MVC-MVP-MVVM](https://github.com/vanskarner/CleanMovie/assets/39975255/270e872e-e6d7-4ba1-9b97-80c43f84bcb4)
 
-# Razones de la confusión
-Estas son posiblemente las principales razones por las cuales MVC, MVP y MVVM son denominados y considerados erróneamente como arquitecturas:
+# Reasons for confusion
+These are possibly the main reasons why MVC, MVP and MVVM are erroneously named and considered as architectures:
 
-## Terminología ambigua
-La terminología utilizada en el desarrollo de software puede ser confusa y ambigua. A veces, los términos "patrón de diseño" y "arquitectura" se utilizan indistintamente, lo que puede llevar a una interpretación errónea para algunos lectores. Por ejemplo, en los blogs de algunos de los expertos en el campo de desarrollo de software, podemos encontrar lo siguiente:
+## Ambiguous terminology
+The terminology used in software development can be confusing and ambiguous. Sometimes, the terms "design pattern" and "architecture" are used interchangeably, which can lead to misinterpretation for some readers. For example, in the blogs of some of the experts in the field of software development, we can find the following:
 
 <blockquote><p>MVP is an architecture that first appeared in IBM and more visibly at Taligent during the 1990's.</p><footer>- Martin Fowler,<cite><a href="https://martinfowler.com/eaaDev/uiArchs.html"> GUI Architectures</a></cite>, 2006</footer></blockquote>
 
 <blockquote><p>It is this layer, for example, that will wholly contain the MVC architecture of a GUI.</p><footer>- Robert C. Martin (Uncle Bob), <cite><a href="https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html">The Clean Architecture</a></cite>, 2012</footer></blockquote>
 
-Si nos enfocamos únicamente en los fragmentos "MVP is an architecture" y "the MVC architecture" de ambas citas, se podría concluir de manera anticipada que los autores se refieren a MVP y MVC como una arquitectura, después de todo. No obstante, es fundamental considerar la idea completa, ya que tanto Martin Fowler como Uncle Bob hacen referencia a la "arquitectura de una GUI" (Graphical User Interface), que constituye un enfoque estructurado para organizar y presentar información en relación con la GUI, representando tan solo una parte del sistema de software.
+If we focus only on the "MVP is an architecture" and "the MVC architecture" excerpts in both quotes, one might conclude in advance that the authors are referring to MVP and MVC as an architecture after all. However, it is essential to consider the whole idea, as both Martin Fowler and Uncle Bob refer to the "architecture of a GUI" (Graphical User Interface), which is a structured approach to organizing and presenting information in relation to the GUI, representing just one part of the software system.
 
-## Similitudes en su base
-MVC, MVP y MVVM comparten ciertas características con las bases de la arquitectura, como la separación de responsabilidades y la organización de componentes, representando una guía para estructurar el código en aplicaciones. Estas similitudes pueden llevar a creer erróneamente que estos patrones constituyen una arquitectura completa por sí solos.
+## Similarities in its base
+MVC, MVP and MVVM share certain characteristics with the foundations of the architecture, such as the separation of responsibilities and the organization of components, representing a guide for structuring code in applications. These similarities can lead one to mistakenly believe that these patterns constitute a complete architecture on their own.
 
-# MVC, MVP y MVVM son patrones
-En general, podemos considerar a MVC, MVP y MVVM como patrones de diseño utilizados para estructurar y organizar la lógica de presentación y la interacción con los datos en una aplicación. Estos patrones están particularmente relacionados con la capa de presentación, por lo que también son llamados patrones de presentación. Por ejemplo, en el libro de Martin Fowler titulado **Patterns of Enterprise Application Architecture** (2002), hay un capítulo llamado "Web Presentation Patterns" donde se aborda el patrón MVC.
+# MVC, MVP and MVVM are patterns
+In general, we can consider MVC, MVP and MVVM as design patterns used to structure and organize the presentation logic and interaction with data in an application. These patterns are particularly related to the presentation layer, so they are also called presentation patterns. For example, in Martin Fowler's book **Patterns of Enterprise Application Architecture** (2002), there is a chapter called "Web Presentation Patterns" where the MVC pattern is discussed.
 
-A continuación, veamos qué nos dicen los propios creadores sobre sus aportes:
+Next, let's see what the creators themselves have to say about their contributions:
 
 | MVC | MVP | MVVM |
 | --- | --- | --- |
