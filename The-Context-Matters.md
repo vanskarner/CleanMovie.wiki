@@ -1,6 +1,12 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/El-Contexto-Importa'>Spanish</a>
+</div>
+<br>
+
 The fact that the project is developed in JAVA allows us to explain this relevant point in this guide.
 
-When referring to context, I'm not talking about the Android framework's Context class 😁, but rather understanding the project's environment to make the most appropriate implementation decisions. To do this, we will focus on the _Package by Component_ approach and the [Code Decoupling – Package by Componente](https://github.com/vanskarner/CleanMovie/wiki/Code-Decoupling#package-by-component) section where it is mentioned:
+When referring to context, I'm not talking about the Android framework's Context class 😁, but rather understanding the project's environment to make the most appropriate implementation decisions. For this purpose, we will focus on the [_Package by Component_](https://github.com/vanskarner/CleanMovie/wiki/Code-Decoupling#package-by-component) approach, where it is mentioned:
+
 
 > The project has an attempt of this approach in its main branch: package_by_component
 
