@@ -4,8 +4,6 @@
 * [Tools](https://github.com/vanskarner/CleanMovie/wiki/Tools)
 * [Basic UML](https://github.com/vanskarner/CleanMovie/wiki/Basic-UML)
 ----------
-#### [Explanation of the Cover Diagram](https://github.com/vanskarner/CleanMovie/wiki/Explanation-of-the-Cover-Diagram)
-----------
 #### [In Search of Architecture](https://github.com/vanskarner/CleanMovie/wiki/In-search-of-Architecture)
 ----------
 #### Route To Architecture
