@@ -6,7 +6,7 @@
 ----------
 #### [In Search of Architecture](https://github.com/vanskarner/CleanMovie/wiki/In-search-of-Architecture)
 ----------
-#### Route To Architecture
+#### [Route To Architecture](https://github.com/vanskarner/CleanMovie/wiki/Route-To-Architecture)
 * [Basic Concepts](https://github.com/vanskarner/CleanMovie/wiki/Basic-Concepts)
 	* [Objects vs Data Structures](https://github.com/vanskarner/CleanMovie/wiki/Objects-vs-Data-Structures)
 	* [Learn Design Patterns](https://github.com/vanskarner/CleanMovie/wiki/Learn-Design-Patterns)
