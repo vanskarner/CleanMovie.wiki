@@ -1,5 +1,5 @@
 <div align="right" size="1px">
-<a href='https://github.com/vanskarner/CleanMovie/wiki/En-Busca-de-la-Arquitectura'>Spanish</a>
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Recursos-Relacionados-con-la-Arquitectura'>Spanish</a>
 </div>
 <br>
 
