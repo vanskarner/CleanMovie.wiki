@@ -4,7 +4,7 @@
 * [Tools](https://github.com/vanskarner/CleanMovie/wiki/Tools)
 * [Basic UML](https://github.com/vanskarner/CleanMovie/wiki/Basic-UML)
 ----------
-#### [In Search of Architecture](https://github.com/vanskarner/CleanMovie/wiki/In-search-of-Architecture)
+#### [Architecture Related Resources](https://github.com/vanskarner/CleanMovie/wiki/In-search-of-Architecture)
 ----------
 #### [Route To Architecture](https://github.com/vanskarner/CleanMovie/wiki/Route-To-Architecture)
 * [Basic Concepts](https://github.com/vanskarner/CleanMovie/wiki/Basic-Concepts)
