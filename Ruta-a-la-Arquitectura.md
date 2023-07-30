@@ -1,5 +1,5 @@
 <div align="right" size="1px">
-<a href=''>English</a>
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Route-To-Architecture'>English</a>
 </div>
 <br>
 
