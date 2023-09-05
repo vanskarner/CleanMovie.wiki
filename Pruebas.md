@@ -1,6 +1,6 @@
 <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/4bbe8a10-66a6-489b-91a7-9dfae047a39f" alt="Testing" style="display: block; margin: auto;"></p>
 
-Toda buena arquitectura dispone de pruebas que ayuden a garantizar la calidad del software, validar los cambios, mantener la integridad de la arquitectura y facilitar la refactorización. 
+Toda buena arquitectura dispone de pruebas que ayuden a garantizar la calidad del software, validar los cambios, mantener la integridad de la arquitectura y facilitar la refactorización. En otras palabras, las pruebas, al igual que el código de producción, también se diseñan para generar estructuras de alta cohesión y bajo acoplamiento.
 
 # Aspectos
 * Las pruebas, al igual que el código de producción, utilizan los principios de SOLID y los principios de componentes.
@@ -8,6 +8,20 @@ Toda buena arquitectura dispone de pruebas que ayuden a garantizar la calidad de
 * Su función es apoyar el desarrollo y no la operación.
 * Una prueba que es difícil de probar generalmente está mal diseñada.
 * Todas las pruebas son iguales desde un punto de vista arquitectónico.
+
+# Fases
+Toda prueba puede presentar las siguientes fases:
+
+1. Configuración (Setup): Preparación de los recursos y condiciones iniciales necesarios para la prueba, como puede ser la creación de objetos o la configuración del entorno. A estos recursos se les conoce como "Test Fixtures" o simplemente como "Fixtures".
+1. Ejecución (Exercise): Ejecución del código o componente que se desea probar. Aquello que se está probando se le conoce como "SUT" (System Under Test), y puede ser una clase o método e inclusive la aplicación completa dependiendo del tipo de prueba que se esté llevando a cabo.
+1. Verificación (Verify): Comprobación si el resultado de la acción ejecutada en la fase de anterior coincide con las expectativas y requisitos definidos para la prueba.
+1. Limpieza (Teardown): Liberación de recursos o restauración del entorno a su estado original, garantizando que la prueba no tenga efectos secundarios que puedan afectar otras pruebas.
+
+# Convenciones de nomenclatura de pruebas
+La siguiente convención difiere sutilmente de la planteada en el libro pero la esencia es la misma:
+
+1. Cuando necesitas agregar contexto: [Método o característica a probar] + [Escenario de prueba] + [Comportamiento esperado]
+1. Cuando la prueba es simple: [Método o característica a probar] + [Comportamiento esperado]
 
 # Tipos de pruebas de software
 Aunque todas las pruebas son iguales desde un punto de vista arquitectónico, se pueden distinguir diferentes tipos según el contexto:
