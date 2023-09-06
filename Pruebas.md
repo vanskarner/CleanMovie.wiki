@@ -9,6 +9,16 @@ Toda buena arquitectura dispone de pruebas que ayuden a garantizar la calidad de
 * Una prueba que es difícil de probar generalmente está mal diseñada.
 * Todas las pruebas son iguales desde un punto de vista arquitectónico.
 
+# Conceptos básicos
+
+# Convenciones de nomenclatura de pruebas
+Por lo general, las convenciones de nomenclatura dependerán de su equipo de desarrollo; sin embargo, en términos generales, se pueden resumir de la siguiente manera:
+
+| Cuando necesitas agregar contexto | Cuando no se necesita del contexto |
+| :---: | :---: |
+| [Característica a probar] + [Escenario de prueba] + [Comportamiento esperado] | <p align="center">[Característica a probar] + [Comportamiento esperado]</p> |
+| Ejemplos para Use Cases: <br><br> `execute_withValidID_itemExists` <br>`testExecuteWithValidIDShouldBeTheItem` | Ejemplos para Use Cases: <br><br> `execute_numberItemsDeleted` <br> `testExecuteShouldGetNumberItemsDeleted` |
+
 # Fases
 Toda prueba puede presentar las siguientes fases:
 
@@ -17,17 +27,18 @@ Toda prueba puede presentar las siguientes fases:
 1. Verificación (Verify): Comprobación del comportamiento o resultado de la acción ejecutada en la fase de anterior satisfaga las expectativas y requisitos definidos para la prueba.
 1. Limpieza (Teardown): Liberación de recursos o restauración del entorno a su estado original, garantizando que la prueba no tenga efectos secundarios que puedan afectar otras pruebas.
 
-## Ejemplo
-1. Usando sólo métodos de prueba: Cada método de prueba crea o delega la creación de sus propios accesorios (fixtures) y es independiente de las otras pruebas. Estos métodos de prueba deben incluir, en la medida de lo posible, solo las particularidades necesarias para su propósito.
+## Ejemplos
+### Usando sólo métodos de prueba
+Cada método de prueba crea o delega la creación de sus propios accesorios (fixtures) y es independiente de las otras pruebas. Estos métodos de prueba deben incluir, en la medida de lo posible, solo las particularidades necesarias para su propósito.
 
 | Ventajas | Desventajas |
 | --- | --- |
-| - Pruebas independientes: Cada prueba no depende de las otras por lo que no causarán problemas | - Código repetitivo: Es evidente la cantidad de código repetitivo en la creación de los accesorios <br> - Pruebas lentas: Como cada prueba crea sus accesorios hace que sea lenta la ejecución de la clase de prueba. |
+| - Pruebas independientes: Cada prueba no depende de las otras por lo que no causarán problemas. | - Código repetitivo: Es evidente la cantidad de código repetitivo producto de la creación o configuración de los accesorios.<br> - Pruebas lentas: Como cada prueba crea y configura sus accesorios hace que sea lenta la ejecución de la clase de prueba. |
 
-En el ejemplo la ejecución de las pruebas no es un problema, pero se puede hacer mejor porque es evidente la cantidad de código repetitivo.
+En el siguiente ejemplo se utiliza JUnit 4.0 y la ejecución de las pruebas no presenta un problema, pero se puede mejorar debido a la evidente cantidad de código repetitivo.
 
 ```java
-public class CheckItemUsecaseTest {
+public class CheckItemUseCaseTest {
 
     @Test
     public void execute_withValidID_itemExists() throws Exception {
@@ -36,7 +47,7 @@ public class CheckItemUsecaseTest {
         ExecutorService executorService = TestExecutorServiceFactory.create();
         Repository fakeRepository = FakeRepositoryFactory.createRepository();
         fakeRepository.saveItem(item).await();
-        CheckItemUsecase useCase = new CheckItemUsecase(executorService,fakeRepository);
+        CheckItemUseCase useCase = new CheckItemUseCase(executorService,fakeRepository);
         //Fase de Ejecución
         boolean exists = useCase.execute(item.id).get();
         //Fase de Verificación
@@ -50,7 +61,7 @@ public class CheckItemUsecaseTest {
         //Fase de Configuración
         ExecutorService executorService = TestExecutorServiceFactory.create();
         Repository fakeRepository = FakeRepositoryFactory.createRepository();
-        CheckItemUsecase useCase = new CheckItemUsecase(executorService,fakeRepository);
+        CheckItemUseCase useCase = new CheckItemUseCase(executorService,fakeRepository);
         //Fase de Ejecución
         boolean exists = useCase.execute(666).get();
         //Fase de Verificación
@@ -63,25 +74,26 @@ public class CheckItemUsecaseTest {
 
 }
 ```
-2. Usando la configuración y limpieza implícita: Dependiendo de la herramienta que utilices para las pruebas, tendrás la capacidad de agrupar las fases de configuración y limpieza de accesorios esenciales y comunes para varias pruebas, de modo que cada prueba llamara a la fase de configuración y a la fase de limpieza.
+### Usando la configuración y limpieza implícita
+Consiste en agrupar las fases de configuración y limpieza de accesorios esenciales y comunes para varias pruebas, de modo que cada prueba llame a dichas fases de forma implícita durante su ejecución, permitiendo a la prueba en particular enfocarse en lo importante.
 
 | Ventajas | Desventajas |
 | --- | --- |
-| - Mayor legibilidad: Al disponer de los accesorios necesarios pero irrelevantes para comprender la prueba en otro lugar, esta se vuelve más fácil de entender. <br>  - Eliminación de duplicación de código: Gran parte de la duplicación de código producto de la fase de configuración y limpieza desaparece. | - Posibilidad de pruebas oscuras: Son pruebas que resultan difíciles de comprender a primera vista, y esto ocurre cuando los accesorios específicos (no comunes) de una prueba no son visibles para entender dicha prueba en particular. <br> - Posibilidad de pruebas frágiles: Ocurre cuando hay pruebas que realmente no requieren accesorios idénticos y cuando se modifica un accesorio común para adaptarse a una nueva prueba, varias otras pruebas fallan. |
+| - Mayor legibilidad: Al disponer de los accesorios necesarios pero irrelevantes en otro lugar, la prueba se vuelve más fácil de entender. <br>  - Eliminación de duplicación de código: Gran parte de la duplicación de código producto de la fase de configuración y limpieza desaparece. | - Posibilidad de pruebas oscuras: Son pruebas que resultan difíciles de comprender a primera vista, y esto ocurre cuando los accesorios específicos (no comunes) de una prueba no son visibles para entender dicha prueba en particular. <br> - Posibilidad de pruebas frágiles: Ocurre cuando hay pruebas que realmente no requieren accesorios idénticos y cuando se modifica un accesorio común para adaptarse a una nueva prueba, varias otras pruebas fallan. |
 
-En el siguiente ejemplo, se utiliza correctamente la configuración y limpieza implícita con JUnit 4.0. Esta versión de JUnit cuenta con la etiqueta @Before para la fase de configuración y la etiqueta @After para la fase de limpieza. Por lo tanto, el método execute_withValidID_itemExists primero invocará a setup, luego ejecutará su contenido y, finalmente, llamará a tearDown, proceso que se repetirá en los demás métodos.
+En el siguiente ejemplo, se utiliza correctamente la configuración y limpieza implícita con JUnit 4.0. Esta versión de JUnit cuenta con la etiqueta @Before para la fase de configuración y la etiqueta @After para la fase de limpieza. Por lo tanto, el método execute_withValidID_itemExists primero invocará a setup, luego ejecutará su contenido y, finalmente, llamará a tearDown, proceso que se repetirá en los demás pruebas.
 
 ```java
-public class CheckItemUsecaseTest {
+public class CheckItemUseCaseTest {
     Repository fakeRepository;
-    CheckItemUsecase useCase;
+    CheckItemUseCase useCase;
 
     @Before
     public void setUp() {
         //Fase de Configuración
         ExecutorService executorService = TestExecutorServiceFactory.create();
         fakeRepository = FakeRepositoryFactory.createRepository();
-        useCase = new CheckItemUsecase(executorService,fakeRepository);
+        useCase = new CheckItemUseCase(executorService,fakeRepository);
     }
 
     @After
@@ -114,33 +126,30 @@ public class CheckItemUsecaseTest {
 }
 ```
 
-3. Usando configuración y Limpieza en conjunto de accesorios: Dependiendo de la herramienta que utilices para las pruebas, puedes agrupar la fase de configuración y limpieza de aquellos accesorios compartidos esenciales que solo necesitan ejecutarse una vez. De esta forma, la fase de configuración se ejecutará solo una vez para todas las pruebas, y la fase de limpieza se realizará únicamente al finalizar la última prueba.
+### Usando configuración y Limpieza en conjunto de accesorios compartidos
+Consiste en agrupar la fase de configuración y limpieza de aquellos accesorios compartidos esenciales que necesitan ejecutarse sólo una vez. De esta forma, la fase de configuración se ejecutará sólo una vez para todas las pruebas, y la fase de limpieza se realizará únicamente al finalizar la última prueba.
 
-Ventajas
-- Pruebas más rápidas: Al configurar los accesorios de suite una vez para todas las pruebas en lugar de hacerlo repetidamente para cada prueba, se ahorra tiempo y recursos, lo que puede acelerar la ejecución de las pruebas.
-- Mantiene la consistencia: Garantiza que todas las pruebas en la suite se ejecuten en un estado consistente y reduce errores de configuración.
+| Ventajas | Desventajas |
+| --- | --- |
+| - Pruebas más rápidas: Al configurar los accesorios compartidos una vez para todas las pruebas en lugar de hacerlo repetidamente para cada prueba, se ahorra tiempo y recursos, acelerando la ejecución de las pruebas. <br> - Mantiene la consistencia: Garantiza que todas las pruebas que comparten accesorios se ejecuten en un estado consistente y reduce errores de configuración. | - Mayor complejidad inicial: Configurar los accesorios compartidos puede requerir más esfuerzo y planificación inicial, especialmente cuando se tienen pruebas con diferentes requerimientos de accesorios.<br> - Potencial para efectos secundarios no deseados: Si no se maneja adecuadamente, el uso de accesorios compartidos puede llevar a efectos secundarios no deseados entre pruebas, lo que puede dificultar la detección y corrección de errores. <br> - Posibilidad de pruebas frágiles: Al compartir accesorios entre pruebas, existe la posibilidad de que una prueba afecte accidentalmente el estado de los accesorios de otra prueba, lo que puede dificultar el aislamiento de las pruebas y conducir a fallos.|
 
-Desventajas
-- Mayor complejidad inicial: Configurar los accesorios de suite puede requerir más esfuerzo y planificación inicial, especialmente cuando se tienen pruebas con diferentes requerimientos de accesorios.
-- Potencial para efectos secundarios no deseados: Si no se maneja adecuadamente, el uso de accesorios compartidos puede llevar a efectos secundarios no deseados entre pruebas, lo que puede dificultar la detección y corrección de errores.
-- Pruebas frágiles: Al compartir accesorios entre pruebas, existe la posibilidad de que una prueba afecte accidentalmente el estado de los accesorios de otra prueba, lo que puede dificultar el aislamiento de las pruebas y conducir a fallos.
+En el siguiente ejemplo, se utiliza correctamente la configuración y limpieza de accesorios compartidos con JUnit 4.0. Esta versión de JUnit cuenta con la etiqueta @BeforeClass para la fase de configuración y la etiqueta @AfterClass para la fase de limpieza. Por lo tanto, al ejecutar CustomRepositoryTest, primero se ejecuta el método setupClass una única vez, luego se ejecutan los demás métodos de prueba, y finalmente se llama una sola vez al método tearDownClass.
 
 ```java
-public class MovieRemoteRxRepositoryTest {
+public class CustomRepositoryTest {
     static TestSimulatedServer simulatedServer;
     static TestJsonParser jsonService;
-    static CompositeDisposable compositeDisposable;
     static String baseImageUrl = "https://image.tmdb.org/t/p/w500";
-    static MovieRemoteRxRepository repository;
+    static CustomRepository repository;
 
     @BeforeClass
     public static void setupClass() throws IOException {
         //Fase de Configuración
         simulatedServer = TestSimulatedServerFactory.create(MovieRemoteRxRepositoryTest.class);
-        jsonService = TestJsonParserFactory.create(MovieRemoteRxRepositoryTest.class);
-        compositeDisposable = new CompositeDisposable();
         simulatedServer.start(1010);
-        repository = createRepository(compositeDisposable,simulatedServer.url());
+        jsonService = TestJsonParserFactory.create(MovieRemoteRxRepositoryTest.class);
+        ExecutorService executorService = TestExecutorServiceFactory.create();
+        repository = createRepository(executorService,simulatedServer.url());
     }
 
     @AfterClass
@@ -149,58 +158,43 @@ public class MovieRemoteRxRepositoryTest {
         simulatedServer.shutdown();
     }
 
-    @After
-    public void tearDown() {
-        //Fase de Limpieza
-        compositeDisposable.clear();
-    }
-
     @Test
-    public void getMovies_whenHttpIsOK_returnList() throws Exception {
+    public void getItems_whenHttpIsOK_returnList() throws Exception {
         //Fase de Configuración
+        int anyPage = 1;
         String fileName = "upcoming_list.json";
         simulatedServer.enqueueFrom(fileName, HttpURLConnection.HTTP_OK);
-        MoviesResultDTO expectedList = jsonService.from(fileName, MoviesResultDTO.class);
+        Items expectedList = jsonService.from(fileName, Items.class);
         //Fase de Ejecución
-        List<MovieDS> actualList = repository.getMovies(1).get().list;        
+        List<Item> actualList = repository.getItems(anyPage).get().list;        
         //Fase de Verificación
         assertEquals(expectedList.results.size(), actualList.size());
     }
 
-    //Aqui la Fase de Verificación se realiza en: "(expected = MovieRemoteError.ServiceUnavailable.class)"
-    @Test(expected = MovieRemoteError.ServiceUnavailable.class)
-    public void getMovies_whenHttpUnavailable_throwServiceUnavailable() throws Exception {
+    //Aqui la Fase de Verificación se realiza en: "(expected = RemoteError.ServiceUnavailable.class)"
+    @Test(expected = RemoteError.ServiceUnavailable.class)
+    public void getItems_whenHttpUnavailable_throwServiceUnavailable() throws Exception {
         //Fase de Configuración
+        int anyPage = 1;
         simulatedServer.enqueueEmpty(HttpURLConnection.HTTP_UNAVAILABLE);
         //Fase de Ejecución
-        repository.getMovies(1).get();
+        repository.geItems(anyPage).get();
     }
 
-    //Aqui la Fase de Verificación se realiza en: "(expected = MovieRemoteError.Unauthorised.class)"
-    @Test(expected = MovieRemoteError.Unauthorised.class)
-    public void getMovies_whenHttpUnauthorized_throwUnauthorised() throws Exception {
+    //Aqui la Fase de Verificación se realiza en: "(expected = RemoteError.Unauthorised.class)"
+    @Test(expected = RemoteError.Unauthorised.class)
+    public void getItems_whenHttpUnauthorized_throwUnauthorised() throws Exception {
         //Fase de Configuración
+        int anyPage = 1;
         simulatedServer.enqueueEmpty(HttpURLConnection.HTTP_UNAUTHORIZED);
         //Fase de Ejecución
-        repository.getMovies(1).get();
+        repository.getItems(anyPage).get();
     }
 
     //...
 
 }
 ```
-
-# Entendiendo las pruebas
-Independiente de las herramientas que estés utilizando para las pruebas puedes entender lo siguiente:
-
-
-# Convenciones de nomenclatura de pruebas
-La siguiente convención difiere sutilmente de la planteada en el libro pero la esencia es la misma:
-
-1. Cuando necesitas agregar contexto: [Método o característica a probar] + [Escenario de prueba] + [Comportamiento esperado]
-1. Cuando la prueba es simple: [Método o característica a probar] + [Comportamiento esperado]
-
-# Conceptos básicos
 
 # Tipos de pruebas de software
 Aunque todas las pruebas son iguales desde un punto de vista arquitectónico, se pueden distinguir diferentes tipos según el contexto:
