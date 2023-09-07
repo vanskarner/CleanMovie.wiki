@@ -1,3 +1,8 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Testing'>English</a>
+</div>
+<br>
+
 _La elaboración de esta sección se basa en el libro **XUnit Test Patterns: Refactoring Test Code** (2007) de Gerard Meszaros, presentando el contenido de manera simplificada y centrándose en los fragmentos esenciales para comprender lo importante en las pruebas. Para obtener información más detallada sobre los patrones relacionados con las pruebas y otros conceptos, se recomienda consultar el libro._
 
 <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/4bbe8a10-66a6-489b-91a7-9dfae047a39f" alt="Testing" style="display: block; margin: auto;"></p>
