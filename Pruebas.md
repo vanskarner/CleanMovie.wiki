@@ -177,7 +177,6 @@ En el siguiente ejemplo, se utiliza correctamente la configuración y limpieza d
 public class CustomRepositoryTest {
     static TestSimulatedServer simulatedServer;
     static TestJsonParser jsonService;
-    static String baseImageUrl = "https://image.tmdb.org/t/p/w500";
     static CustomRepository repository;
 
     @BeforeClass
