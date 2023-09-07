@@ -1,3 +1,5 @@
+_La elaboración de esta sección se basa en el libro **XUnit Test Patterns: Refactoring Test Code** (2007) de Gerard Meszaros, presentando el contenido de manera simplificada y centrándose en los fragmentos esenciales para comprender lo importante en las pruebas. Para obtener información más detallada sobre los patrones relacionados con las pruebas y otros conceptos, se recomienda consultar el libro._
+
 <p align="center"><img src="https://github.com/vanskarner/CleanMovie/assets/39975255/4bbe8a10-66a6-489b-91a7-9dfae047a39f" alt="Testing" style="display: block; margin: auto;"></p>
 
 Toda buena arquitectura dispone de pruebas que ayuden a garantizar la calidad del software, validar los cambios, mantener la integridad de la arquitectura y facilitar la refactorización. En otras palabras, las pruebas, al igual que el código de producción, también se diseñan para generar estructuras de alta cohesión y bajo acoplamiento.
@@ -9,9 +11,7 @@ Toda buena arquitectura dispone de pruebas que ayuden a garantizar la calidad de
 * Una prueba que es difícil de probar generalmente está mal diseñada.
 * Todas las pruebas son iguales desde un punto de vista arquitectónico.
 
-# Conceptos básicos
-
-# Convenciones de nomenclatura de pruebas
+# Convenciones de nomenclatura
 Por lo general, las convenciones de nomenclatura dependerán de su equipo de desarrollo; sin embargo, en términos generales, se pueden resumir de la siguiente manera:
 
 | Cuando necesitas agregar contexto | Cuando no se necesita del contexto |
@@ -19,23 +19,55 @@ Por lo general, las convenciones de nomenclatura dependerán de su equipo de des
 | [Característica a probar] + [Escenario de prueba] + [Comportamiento esperado] | <p align="center">[Característica a probar] + [Comportamiento esperado]</p> |
 | Ejemplos para Use Cases: <br><br> `execute_withValidID_itemExists` <br>`testExecuteWithValidIDShouldBeTheItem` | Ejemplos para Use Cases: <br><br> `execute_numberItemsDeleted` <br> `testExecuteShouldGetNumberItemsDeleted` |
 
+# Conceptos básicos
+1. **Fixtures**: También conocido como "Test Fixtures", se refiere a todo lo necesario para poder ejecutar el sistema bajo prueba (SUT). Podemos considerarlo como "accesorios de prueba".
+
+1. **System Under Test (SUT)**: El sistema bajo prueba es todo aquello que se está probando. Esto puede incluir una clase, un método, un componente o incluso la aplicación completa, dependiendo del tipo de prueba que se esté llevando a cabo.
+
+## Ejemplo
+
+```java
+public class CheckItemUseCaseTest {
+
+    @Test
+    public void execute_withValidID_itemExists() throws Exception {
+        //Inicio de Fixtures
+        Item item = createSampleItem();
+        ExecutorService executorService = TestExecutorServiceFactory.create();
+        Repository fakeRepository = FakeRepositoryFactory.createRepository();
+        fakeRepository.saveItem(item).await();        
+        CheckItemUseCase useCase = new CheckItemUseCase(executorService,fakeRepository);
+        //Fin de Fixtures
+
+        //Inicio de SUT
+        boolean exists = useCase.execute(item.id).get();
+        //Fin de SUT
+
+        assertTrue(exists);
+        usecase.clear();
+    }
+
+    //...
+
+}
+```
+
 # Fases
 Toda prueba puede presentar las siguientes fases:
 
-1. Configuración (Setup): Preparación de los recursos y condiciones iniciales necesarios para la prueba, como puede ser la creación de objetos o la configuración del entorno. A estos recursos y condiciones iniciales se les conoce como "Test Fixtures" o simplemente como "Fixtures".
-1. Ejecución (Exercise): Ejecución del código o componente que se desea probar. Aquello que se está probando se le conoce como "SUT" (System Under Test), y puede ser una clase o método e inclusive la aplicación completa dependiendo del tipo de prueba que se esté llevando a cabo.
-1. Verificación (Verify): Comprobación del comportamiento o resultado de la acción ejecutada en la fase de anterior satisfaga las expectativas y requisitos definidos para la prueba.
-1. Limpieza (Teardown): Liberación de recursos o restauración del entorno a su estado original, garantizando que la prueba no tenga efectos secundarios que puedan afectar otras pruebas.
+1. **Configuración (Setup)**: Preparación de los recursos y condiciones iniciales necesarios para la prueba, como puede ser la creación de objetos o la configuración del entorno. Aquí se crean y configuran los accesorios de prueba (Fixtures).
+1. **Ejecución (Exercise)**: Ejecución del sistema bajo prueba (SUT).
+1. **Verificación (Verify)**: Comprobación del comportamiento o resultado de la ejecución.
+1. **Limpieza (Teardown)**: Liberación de recursos o restauración del entorno a su estado original, garantizando que la prueba no tenga efectos secundarios que puedan afectar otras pruebas.
 
-## Ejemplos
-### Usando sólo métodos de prueba
-Cada método de prueba crea o delega la creación de sus propios accesorios (fixtures) y es independiente de las otras pruebas. Estos métodos de prueba deben incluir, en la medida de lo posible, solo las particularidades necesarias para su propósito.
+## Usando sólo métodos de prueba
+Cada método de prueba crea o delega la creación de sus propios accesorios de prueba (Fixtures) y es independiente de las otras pruebas. Estos métodos de prueba deben incluir, en la medida de lo posible, solo las particularidades necesarias para su propósito.
 
 | Ventajas | Desventajas |
 | --- | --- |
 | - Pruebas independientes: Cada prueba no depende de las otras por lo que no causarán problemas. | - Código repetitivo: Es evidente la cantidad de código repetitivo producto de la creación o configuración de los accesorios.<br> - Pruebas lentas: Como cada prueba crea y configura sus accesorios hace que sea lenta la ejecución de la clase de prueba. |
 
-En el siguiente ejemplo se utiliza JUnit 4.0 y la ejecución de las pruebas no presenta un problema, pero se puede mejorar debido a la evidente cantidad de código repetitivo.
+En el siguiente ejemplo, la ejecución de las pruebas no presenta problemas, pero se puede mejorar debido a la evidente cantidad de código repetitivo.
 
 ```java
 public class CheckItemUseCaseTest {
@@ -74,14 +106,15 @@ public class CheckItemUseCaseTest {
 
 }
 ```
-### Usando la configuración y limpieza implícita
+
+## Usando la configuración y limpieza implícita
 Consiste en agrupar las fases de configuración y limpieza de accesorios esenciales y comunes para varias pruebas, de modo que cada prueba llame a dichas fases de forma implícita durante su ejecución, permitiendo a la prueba en particular enfocarse en lo importante.
 
 | Ventajas | Desventajas |
 | --- | --- |
 | - Mayor legibilidad: Al disponer de los accesorios necesarios pero irrelevantes en otro lugar, la prueba se vuelve más fácil de entender. <br>  - Eliminación de duplicación de código: Gran parte de la duplicación de código producto de la fase de configuración y limpieza desaparece. | - Posibilidad de pruebas oscuras: Son pruebas que resultan difíciles de comprender a primera vista, y esto ocurre cuando los accesorios específicos (no comunes) de una prueba no son visibles para entender dicha prueba en particular. <br> - Posibilidad de pruebas frágiles: Ocurre cuando hay pruebas que realmente no requieren accesorios idénticos y cuando se modifica un accesorio común para adaptarse a una nueva prueba, varias otras pruebas fallan. |
 
-En el siguiente ejemplo, se utiliza correctamente la configuración y limpieza implícita con JUnit 4.0. Esta versión de JUnit cuenta con la etiqueta @Before para la fase de configuración y la etiqueta @After para la fase de limpieza. Por lo tanto, el método execute_withValidID_itemExists primero invocará a setup, luego ejecutará su contenido y, finalmente, llamará a tearDown, proceso que se repetirá en los demás pruebas.
+En el siguiente ejemplo, se utiliza correctamente la configuración y limpieza implícita. Esta versión usa JUnit 4.0 y cuenta con la etiqueta `@Before` para la fase de configuración y la etiqueta `@After` para la fase de limpieza. Por lo tanto, el método `execute_withValidID_itemExists` primero invocará a setup, luego ejecutará su contenido y, finalmente, llamará a tearDown, proceso que se repetirá en los demás pruebas.
 
 ```java
 public class CheckItemUseCaseTest {
@@ -126,14 +159,14 @@ public class CheckItemUseCaseTest {
 }
 ```
 
-### Usando configuración y Limpieza en conjunto de accesorios compartidos
+## Usando configuración y limpieza en conjunto de accesorios compartidos
 Consiste en agrupar la fase de configuración y limpieza de aquellos accesorios compartidos esenciales que necesitan ejecutarse sólo una vez. De esta forma, la fase de configuración se ejecutará sólo una vez para todas las pruebas, y la fase de limpieza se realizará únicamente al finalizar la última prueba.
 
 | Ventajas | Desventajas |
 | --- | --- |
 | - Pruebas más rápidas: Al configurar los accesorios compartidos una vez para todas las pruebas en lugar de hacerlo repetidamente para cada prueba, se ahorra tiempo y recursos, acelerando la ejecución de las pruebas. <br> - Mantiene la consistencia: Garantiza que todas las pruebas que comparten accesorios se ejecuten en un estado consistente y reduce errores de configuración. | - Mayor complejidad inicial: Configurar los accesorios compartidos puede requerir más esfuerzo y planificación inicial, especialmente cuando se tienen pruebas con diferentes requerimientos de accesorios.<br> - Potencial para efectos secundarios no deseados: Si no se maneja adecuadamente, el uso de accesorios compartidos puede llevar a efectos secundarios no deseados entre pruebas, lo que puede dificultar la detección y corrección de errores. <br> - Posibilidad de pruebas frágiles: Al compartir accesorios entre pruebas, existe la posibilidad de que una prueba afecte accidentalmente el estado de los accesorios de otra prueba, lo que puede dificultar el aislamiento de las pruebas y conducir a fallos.|
 
-En el siguiente ejemplo, se utiliza correctamente la configuración y limpieza de accesorios compartidos con JUnit 4.0. Esta versión de JUnit cuenta con la etiqueta @BeforeClass para la fase de configuración y la etiqueta @AfterClass para la fase de limpieza. Por lo tanto, al ejecutar CustomRepositoryTest, primero se ejecuta el método setupClass una única vez, luego se ejecutan los demás métodos de prueba, y finalmente se llama una sola vez al método tearDownClass.
+En el siguiente ejemplo, se utiliza correctamente la configuración y limpieza de accesorios compartidos. Esta versión usa JUnit 4.0 y cuenta con la etiqueta `@BeforeClass` para la fase de configuración y la etiqueta `@AfterClass` para la fase de limpieza. Por lo tanto, al ejecutar CustomRepositoryTest, primero se ejecuta el método setupClass una única vez, luego se ejecutan los demás métodos de prueba, y finalmente se llama una sola vez al método tearDownClass.
 
 ```java
 public class CustomRepositoryTest {
