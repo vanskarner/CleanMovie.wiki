@@ -89,7 +89,7 @@ SDP cuenta con la fórmula llamada _**Inestabilidad (I)**_ y establece que la m�
 
 | Fórmula | Descripción |
 | --- | --- |
-| $I=\displaystyle\frac{Fan-out}{Fan-in + Fan-out}$ | **I**: Inestabilidad <br> **Fan-in**: Número de clases externas con dependencias entrantes <br> **Fan-out**: Número de clases internas con dependencias entrantes<br><br>**Donde**: <br>I : rango [0,1] <br> I = 0 : Componente Máximamente Estable <br> I = 1 : Componente Máximamente Inestable |
+| $I=\displaystyle\frac{Fan-out}{Fan-in + Fan-out}$ | **I**: Inestabilidad <br> **Fan-in**: Número de clases externas con dependencias entrantes <br> **Fan-out**: Número de clases internas con dependencias salientes<br><br>**Donde**: <br>I : rango [0,1] <br> I = 0 : Componente Máximamente Estable <br> I = 1 : Componente Máximamente Inestable |
 
 | Ejemplo: Calculando la métrica en el componente User |
 | --- |
