@@ -121,7 +121,7 @@ SAP cuenta con la fórmula _**Abstracción (A)**_ y su valor representa la propo
 
 | Fórmula | Descripción |
 | --- | --- |
-| $A=\displaystyle\frac{Na}{Nc}$ | **A**: Abstracción<br> **Na**: Número de clases abstractas e interfaces en el componente <br> **Nc**: Número de clases concretas en el componente<br><br>**Donde**: <br>A : rango [0,1] <br> A = 0 : Componente Máximamente Concreto  <br> A = 1 : Componente Máximamente Abstracto|
+| $A=\displaystyle\frac{Na}{Nc}$ | **A**: Abstracción<br> **Na**: Número de clases abstractas e interfaces en el componente <br> **Nc**: Número de clases en total en el componente<br><br>**Donde**: <br>A : rango [0,1] <br> A = 0 : Componente Máximamente Concreto  <br> A = 1 : Componente Máximamente Abstracto|
 
 | Ejemplo: Calculando la métrica en el componente User |
 | --- |
