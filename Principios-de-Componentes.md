@@ -125,8 +125,8 @@ SAP cuenta con la fórmula _**Abstracción (A)**_ y su valor representa la propo
 
 | Ejemplo: Calculando la métrica en el componente User |
 | --- |
-| Métrica en Componente User:<br>El valor de **Na** es 3<br>El valor de **Nc** es 3<br>Por lo tanto:  $A=\displaystyle\frac{3}{3}$ = 1 <br><br>Se puede observar que los componentes User y Publication son tan estables como abstractos. Esta abstracción les permite ser extendidos y además, estos componentes incluyen las políticas de alto nivel. |
-| ![SAP_Example](https://github.com/vanskarner/CleanMovie/assets/39975255/90556a87-9662-4933-9d40-e448766009ad) |
+| Métrica en Componente User:<br>El valor de **Na** es 3<br>El valor de **Nc** es 6<br>Por lo tanto:  $A=\displaystyle\frac{3}{6}$ = 0.5 <br><br>Se puede observar que los componentes User y Publication son tan estables como abstractos. Esta abstracción les permite ser extendidos y además, estos componentes incluyen las políticas de alto nivel. |
+| ![SAP_Example](https://github.com/vanskarner/CleanMovie/assets/39975255/db40aecd-d8b9-4d4c-a716-c7eac29154df) |
 
 ## Gráfico de Inestabilidad/Abstracción
 El siguiente gráfico está basado al mostrado en el libro **Clean Architecture: A Craftsman’s Guide to Software Structure and Design** (2017). Nos ayuda a identificar las zonas a las que debemos apuntar (zona verde) y las zonas que debemos evitar (zona roja) al distribuir las métricas mostradas en SDP y SAP de cada componente.
@@ -141,10 +141,10 @@ El siguiente gráfico está basado al mostrado en el libro **Clean Architecture:
 
 :green_square: **La Secuencia Principal**: Es la zona más deseable donde se deben ubicar los componentes. Debemos apuntar a los extremos de la secuencia principal (puntos verdes) o cerca de esta (línea verde).
 
-| Ejemplo: Ubicando componentes en el grafico de Inestabilidad/Abstracción |
+| Ejemplo: Ubicando componentes en el gráfico de Inestabilidad/Abstracción |
 | --- |
 | Es fundamental destacar que este ejemplo es meramente ilustrativo. Para lograr una representación más adecuada, sería necesario incluir muchos más componentes, y dentro de estos componentes, muchos más elementos de software. |
-| ![SDP_SAP_LocationDiagram](https://github.com/vanskarner/CleanMovie/assets/39975255/b4bfabb8-b41c-4340-9bc8-9d5d405021d1) |
+| ![SDP_SAP_LocationDiagram](https://github.com/vanskarner/CleanMovie/assets/39975255/e123fff3-bbb8-4297-b17d-296049c208ff) |
 
 ### Métrica de la Distancia de la Secuencia Principal
 Esta métrica representa cuán alejado está un componente de la Secuencia principal. Si la métrica D de un componente no es cercana a cero, es recomendable revisarlo y, de ser necesario, reestructurarlo.
@@ -155,8 +155,8 @@ Esta métrica representa cuán alejado está un componente de la Secuencia princ
 
 | Ejemplo: Calculando D en el Componente User  |
 | --- |
-| Métrica en Componente User:<br>El valor de **A** es 1<br>El valor de **I** es 0.25<br>Por lo tanto: $D= \left\|1+0.25-1\right\|$ = $\left\|1.25-1\right\|$ = 0.25 |
-| ![DInComponents](https://github.com/vanskarner/CleanMovie/assets/39975255/2a65248a-8089-4f6d-90ab-cd01ac588731) |
+| Métrica en Componente User:<br>El valor de **A** es 0.5<br>El valor de **I** es 0.25<br>Por lo tanto: $D= \left\|0.5+0.25-1\right\|$ = $\left\|0.75-1\right\|$ = 0.25 |
+| ![DInComponents](https://github.com/vanskarner/CleanMovie/assets/39975255/9e413863-d50f-49dd-9fb4-e3c3300e8590) |
 
 |Ejemplo: Seguimiento del Componente User |
 |---|
