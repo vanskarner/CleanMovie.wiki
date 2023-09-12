@@ -121,12 +121,13 @@ SAP has the _**Abstractness (A)**_ formula and its value represents the ratio of
 
 | Formula | Description |
 | --- | --- |
-| $A=\displaystyle\frac{Na}{Nc}$ | **A**: Abstractness<br> **Na**: Number of abstract classes and interfaces in the component <br> **Nc**: Number of classes in the component<br><br>**Where**: <br>A : range [0,1] <br> A = 0 : Maximum concrete component <br> A = 1 : Maximum abstract component |
+| $A=\displaystyle\frac{Na}{Nc}$ | **A**: Abstractness<br> **Na**: Number of abstract classes and interfaces in the component <br> **Nc**: Number of classes in total of the component<br><br>**Where**: <br>A : range [0,1] <br> A = 0 : Maximum concrete component <br> A = 1 : Maximum abstract component |
 
 | Example: Calculating the metric in the User component |
 | --- |
-| Metrics in Component User:<br>The value of **Na** is 3<br>The value of **Nc** is 3<br>Therefore:  $A=\displaystyle\frac{3}{3}$ = 1 <br><br>It can be observed that the User and Publication components are as stable as they are abstract. This abstraction allows them to be extended and, in addition, these components include high-level policies. |
-| ![SAP_Example](https://github.com/vanskarner/CleanMovie/assets/39975255/90556a87-9662-4933-9d40-e448766009ad) |
+| Metrics in Component User:<br>The value of **Na** is 3<br>The value of **Nc** is 6<br>Therefore:  $A=\displaystyle\frac{3}{6}$ = 0.5 <br><br>It can be observed that the User and Publication components are as stable as they are abstract. This abstraction allows them to be extended and, in addition, these components include high-level policies. |
+| ![SAP_Example](https://github.com/vanskarner/CleanMovie/assets/39975255/db40aecd-d8b9-4d4c-a716-c7eac29154df) |
+
 
 ## Instability/Abstractness Graph
 The following graphic is based on the one shown in the book **Clean Architecture: A Craftsman's Guide to Software Structure and Design** (2017). It helps us identify the areas to target (green zone) and the areas to avoid (red zone) when distributing the metrics shown in SDP and SAP for each component.
@@ -144,7 +145,8 @@ The following graphic is based on the one shown in the book **Clean Architecture
 | Example: Locating components on the Instability/Abstraction Graph |
 | --- |
 | It is essential to emphasize that this example is merely illustrative. To achieve a more adequate representation, it would be necessary to include many more components, and within these components, many more software elements. |
-| ![SDP_SAP_LocationDiagram](https://github.com/vanskarner/CleanMovie/assets/39975255/b4bfabb8-b41c-4340-9bc8-9d5d405021d1) |
+| ![SDP_SAP_LocationDiagram](https://github.com/vanskarner/CleanMovie/assets/39975255/e123fff3-bbb8-4297-b17d-296049c208ff) |
+
 
 ### Main Sequence Distance Metric
 This metric represents how far a component is from the Main Sequence. If the D metric of a component is not close to zero, it is advisable to review it and, if necessary, restructure it.
@@ -153,17 +155,16 @@ This metric represents how far a component is from the Main Sequence. If the D m
 | --- | --- |
 | $D= \left\|A+I-1\right\|$ | **D**: Main Sequence Distance <br> **A**: SAP Metric<br>**I**: SDP Metric<br><br>**Where**: <br>D : range [0,1] <br> D = 0 : The component is directly in the main sequence <br> D = 1 : The component is as far away from the main sequence as possible. |
 
-
 | Example: Calculating D in the User Component  |
 | --- |
-| Metrics in Component User:<br>The value of **A** is 1<br>The value of **I** is 0.25<br>Therefore: $D= \left\|1+0.25-1\right\|$ = $\left\|1.25-1\right\|$ = 0.25 |
-| ![DInComponents](https://github.com/vanskarner/CleanMovie/assets/39975255/2a65248a-8089-4f6d-90ab-cd01ac588731) |
+| Metrics in Component User:<br>The value of **A** is 0.5<br>The value of **I** is 0.25<br>Therefore: $D= \left\|0.5+0.25-1\right\|$ = $\left\|0.75-1\right\|$ = 0.25 |
+| ![DInComponents](https://github.com/vanskarner/CleanMovie/assets/39975255/9e413863-d50f-49dd-9fb4-e3c3300e8590) |
 
 | Example: User Component Tracking |
 |---|
 | We can apply control limits when analyzing the versions of a component and its Main Sequence Distance metrics. For example, let's imagine that the User component has several versions, as shown in the image; in this case, we can notice that the control limit is exceeded in version 2.2, so it would be desirable to analyze this version. |
 | ![DVersionesUser](https://github.com/vanskarner/CleanMovie/assets/39975255/1163e505-490c-4edf-8162-28c40f2a9975) |
 
-## Metrics are Benchmarks
+## Metrics are Referential
 
 All the metrics presented are not absolute laws, they are simply references to be taken into account when analyzing the components of an architecture. Also, all the examples presented are merely illustrative, as they should include many more software elements.
