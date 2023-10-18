@@ -1,8 +1,16 @@
 _Aclaración: La relevancia de esta wiki y del proyecto no trata de lo que hace este sistema, sino que su creación tiene como objetivo principal demostrar y conectar los conceptos clave de la arquitectura limpia en un sistema funcional._
 
+# Condiciones Iniciales
+- IDE: Android Studio Giraffe | 2022.3.1
+- Lenguaje: Java
+- Compatibilidad: API 21 (5.0) - API 31 (13.0)
+- Prioridad: Las soluciones o características planteadas deberán ser compatibles desde la mínima versión hasta la última versión, tendiendo a ser generales.
+
+# Ramas
+
 Este proyecto tiene 4 ramas y representa la forma en la se ha desacoplado el código, pero todos las ramas hacen lo mismo solo que con algunas pequeñas diferencias:
 
-# Paquete por Componente - Principal
+## Paquete por Componente - Principal
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/a16ad6fc-ef8f-4d24-9e34-9c3fb77ec9a8" alt="Package per Component - Main" style="display: block; margin: auto;">
@@ -12,7 +20,7 @@ Esta rama sigue el enfoque arquitectónico: "Paquete por Componente”, y se dis
 
 Considero que esta rama sobresale ante el resto de las otras y se adapta mejor al concepto de las reglas de negocio de la empresa como un conjunto pequeño encapsulado de reglas comerciales.
 
-# Paquete por Componente - Secundario
+## Paquete por Componente - Secundario
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/66b24d35-881b-416b-8960-fcaae7b79d75" alt="Package per Component - Secondary" style="display: block; margin: auto;">
@@ -20,7 +28,7 @@ Considero que esta rama sobresale ante el resto de las otras y se adapta mejor a
 
 Esta rama sigue el enfoque arquitectónico: "Paquete por Componente”. Aquí los repositorios tienen dependencias con los objetos o entidades de negocio siendo necesario un mapeador entre los objetos de negocio y las estructuras de datos. La intención de este enfoque es exponer los servicios de las reglas de negocio.
 
-# Paquete por Característica
+## Paquete por Característica
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/7405f437-2f2d-4fe3-8fda-83a07e9ed030" alt="Package Per Feature" style="display: block; margin: auto;">
@@ -30,7 +38,7 @@ Esta rama sigue el enfoque arquitectónico: "Paquete por Característica”. Aqu
 
 Si bien la arquitectura debe ser independiente del detalle, el componente llamado AndroidView se puso en el diagrama sólo para fines ilustrativos para demostrar quién utilizaría los servicios del componente Movie. 
 
-# Paquete por Capa
+## Paquete por Capa
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/dccae6ad-a11e-42b6-bc27-2dcebe618cf7" alt="Package per Layer" style="display: block; margin: auto;">
@@ -38,7 +46,7 @@ Si bien la arquitectura debe ser independiente del detalle, el componente llamad
 
 Esta rama sigue el enfoque arquitectónico: "Paquete por Capa”. Aquí los repositorios tienen dependencias con los objetos o entidades de negocio siendo necesario un mapeador entre los objetos de negocio y las estructuras de datos. La intención de este enfoque es la separación desde una perspectiva técnica de los componentes.
 
-## Sobre el Componente Core
+# Sobre el Componente Core
 
 Independientemente de la rama, el componente core es el mismo para todas ellas.
 
