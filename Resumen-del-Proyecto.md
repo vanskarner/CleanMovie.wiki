@@ -1,6 +1,8 @@
 _Aclaración: La relevancia de esta wiki y del proyecto no trata de lo que hace este sistema, sino que su creación tiene como objetivo principal demostrar y conectar los conceptos clave de la arquitectura limpia en un sistema funcional._
 
-# Condiciones Iniciales
+# Información Inicial del Proyecto
+Estas son las condiciones iniciales sobre las cuales se llevó a cabo el proyecto:
+
 - IDE: Android Studio Giraffe | 2022.3.1
 - Lenguaje: Java
 - Compatibilidad: API 21 (5.0) - API 31 (13.0)
