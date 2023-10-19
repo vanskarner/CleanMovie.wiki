@@ -16,20 +16,32 @@ En todos los diagramas de componentes, el rectángulo denominado 'UI/Presentatio
 |:---:|
 | ![Package by Component with Main](https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b) |
 
+Es así que a partir de los diagramas podemos identificar los siguientes componentes:
+
+## Componente Main
+
+El paquete que representa a este componente se encuentra dentro del módulo gradle app llamado main. La relación que tiene el componente main con los demás componentes es representado por la relación que tiene con los otros paquetes main y módulos dagger ubicados en los demás componentes. Recordemos que este componente es el más sucio de todos y es el de más bajo nivel, revise la sección [Componente Main](https://github.com/vanskarner/CleanMovie/wiki/Componente-Main).
+
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/cee67538-f8b0-4471-bc27-0c8dea9e632e" alt="Main Component Configuration" style="display: block; margin: auto;">
 </p>
 
-Es así que a partir de los diagramas podemos identificar los siguientes componentes:
-
 ## Componente Movie
 
-<p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/bc756acb-aad5-448f-a752-6659e8a7e65b" alt="Diagrama2 " style="display: block; margin: auto;">
-</p>
+### Contenido del componente Movie
+
+El componente movie es representado por el paquete _com.vanskarner.movie_ y se presenta en el siguiente diagrama:
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/be599280-c1c1-43f5-8937-334f1a2ba346" alt="Diagrama3 " style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/bc756acb-aad5-448f-a752-6659e8a7e65b" alt="Diagrama de Clases del Paquete Movie" style="display: block; margin: auto;">
+</p>
+
+A partir del diagrama se puede ver que tanto la persistencia local y remota son las que dependen del paquete de reglas de negocio
+
+### Dependencias con el componente Core
+
+<p align="center">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/be599280-c1c1-43f5-8937-334f1a2ba346" alt="Dependency with the Core Component" style="display: block; margin: auto;">
 </p>
 
 ### Pruebas
@@ -45,11 +57,11 @@ Es así que a partir de los diagramas podemos identificar los siguientes compone
 ## Componentes UI
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/61786c43-0a91-474b-8811-0783d782996a" alt="Diagrama 1212" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3cc2f7a6-72a8-4e1a-a90d-61e14ce8276e" alt="UI class diagram" style="display: block; margin: auto;">
 </p>
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/e446597d-5204-4278-b8f0-aea44caca83d" alt="Diagrama12 " style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/e446597d-5204-4278-b8f0-aea44caca83d" alt="Relationship with the Movie Component" style="display: block; margin: auto;">
 </p>
 
 ### Pruebas
