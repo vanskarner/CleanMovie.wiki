@@ -115,18 +115,29 @@ Este otro informe corresponde a las pruebas instrumentadas ya que se necesita de
 
 ## Gráfico de Inestabilidad/Abstracción
 
+### General
+
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/d53b82e6-8b1a-4e2f-89e7-8828974283d6" alt="Instability/Abstraction Graph" style="display: block; margin: auto;">
 </p>
 
+### Core
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/f6d4339a-997e-4c23-8570-ef82cfaeac8e" alt="Core Instability/Abstraction Graph" style="display: block; margin: auto;">
 </p>
+
+### Movie
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/53f5f3d3-03be-4f1e-ac50-d4ecca3511ef" alt="Movie Instability/Abstraction Graph" style="display: block; margin: auto;">
 </p>
 
+### App
+Si bien el módulo app se encuentra fuera de la franja verde se podría pensar que algo anda mal con este módulo, sin embargo un módulo gradle no necesariamente significa que representa un componente en la arquitectura de nuestro sistema, de hecho en el modulo gradle app contiene el componente main y los componentes de la UI: upcoming, upcomingDetail y favorites. 
+
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3183fc57-a548-4538-9438-1bd1655d8e6f" alt="App Instability/Abstraction Graph" style="display: block; margin: auto;">
 </p>
+
+Por lo tanto, una mejor forma de analizarlo sería hacerlo por separado. Para esto, se ha diseñado una regla que permite medir los valores de Inestabilidad, Abstracción y Distancia de la Secuencia principal de cada componente de la UI:
+
