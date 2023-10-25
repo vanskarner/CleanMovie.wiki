@@ -1,12 +1,12 @@
 _Aclaración: La relevancia de esta wiki y del proyecto no trata de lo que hace este sistema, sino que su creación tiene como objetivo principal demostrar y conectar los conceptos clave de la arquitectura limpia en un sistema funcional._
 
-# Información Inicial del Proyecto
-Estas son las condiciones iniciales sobre las cuales se llevó a cabo el proyecto:
+# Información del Proyecto
 
 - IDE: Android Studio Giraffe | 2022.3.1
 - Lenguaje: Java
 - Compatibilidad: API 21 (5.0) - API 31 (13.0)
-- Prioridad: Las soluciones o características planteadas deberán ser compatibles desde la mínima versión hasta la última versión, tendiendo a ser generales.
+- Descripción: Este proyecto tiene como objetivo demostrar las diferentes formas de implementar la arquitectura limpia en un sistema funcional. Estas implementaciones están diseñadas para asegurar que las soluciones o características propuestas sean compatibles desde la mínima versión hasta la última versión, manteniendo un enfoque general en su aplicabilidad.
+- Análisis: Se ha utilizado la herramienta de análisis estático para código Java llamado **JArchitect** en su versión 2023.1.0. Esta herramienta ofrece un conjunto de reglas predefinidas, métricas y gráficos útiles para el análisis de proyectos, proporcionando una visión integral del estado del proyecto.
 
 # Ramas
 
@@ -60,8 +60,12 @@ Sobre la funcionalidad que aborda este componente podemos especificar lo siguien
 
 - Emplea programación funcional tanto para las operaciones síncronas (Result) como para las operaciones asíncronas (FutureResult y FutureSimpleResult). Estos mecanismos reciben el nombre Monad y encapsulan un valor o una función en un contexto, proporcionando operaciones para trabajar con él de manera modular y funcional, permiten manejar efectos secundarios, representar computaciones con estado o errores, y componer operaciones de manera elegante y segura.
 
-- Al utilizar abstracciones como FutureResult y FutureSimpleResult para las operaciones asíncronas, tenemos la flexibilidad de cambiar el framework según sea necesario. En este caso, estamos usando RxJava del lado del detalle.
+- Utiliza abstracciones como FutureResult y FutureSimpleResult para las operaciones asíncronas, esto permite tener la flexibilidad de cambiar el framework según sea necesario. En este caso, estamos usando RxJava del lado del detalle.
 
-- Aunque la interfaz RxFutureFactory es una abstracción, está relacionada con el detalle, ya que tiene dependencias hacia RxJava y justamente será utilizada solo por el detalle, en concreto por las implementaciones MovieRemoteRxRepository y MovieLocalRxRepository.
+- Aunque la interfaz RxFutureFactory es una abstracción, está relacionada con el detalle, ya que tiene dependencias hacia RxJava y justamente será utilizada solo por el detalle, en concreto por las implementaciones MovieRemoteRxRepository y MovieLocalRxRepository de cada rama.
 
+# Sobre Componente Main
 
+El componente Main en todas las ramas es representado por el paquete main que se encuentra dentro del módulo gradle "app" y las relaciones de dependencia están representados por la dependencia que tiene este paquete con los otros paquetes main y módulos dagger ubicados en los demás componentes. Mientras que la diferencia de este componente en las diferentes ramas radica en cómo se ha dispuesto esta configuración.
+
+Este componente es el más sucio de todos, tiene el más bajo nivel, y también está compuesto por todas las fábricas, estrategias, instalaciones globales y marcos de inyección de dependencia. Revise la sección [Componente Main](https://github.com/vanskarner/CleanMovie/wiki/Componente-Main).
