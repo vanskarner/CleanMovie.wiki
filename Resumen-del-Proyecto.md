@@ -1,6 +1,6 @@
 _Aclaración: La relevancia de esta wiki y del proyecto no trata de lo que hace este sistema, sino que su creación tiene como objetivo principal demostrar y conectar los conceptos clave de la arquitectura limpia en un sistema funcional._
 
-# Información del Proyecto
+# Información Básica
 
 - IDE: Android Studio Giraffe | 2022.3.1
 - Lenguaje: Java
@@ -10,7 +10,7 @@ _Aclaración: La relevancia de esta wiki y del proyecto no trata de lo que hace 
 
 # Otros conceptos
 
-Me ha parecido útil incluir información sobre estos otros conceptos en el campo de la ingeniería de software que no se incluyen originalmente en el libro de Clean Architecture, los cuales también encontrarán en la herramienta JArchitect:
+Me ha parecido útil incluir información sobre estos conceptos adicionales, los cuales encontrarán al usar **JArchitect** y que no se encuentran en el libro Clean Architecture: A Craftsman’s Guide to Software Structure and Design.
 
 ## Cohesión Relacional
 
@@ -22,11 +22,11 @@ La cohesión relacional es un término que se utiliza para representar la relaci
 
 La sugerencia para los valores para esta métrica son:
 
-- H < 1.5 : Baja cohesión o bajo acoplamiento interno
-- H > 4.0 : Sobre cohesión o sobreacoplamiento interno
+- H < 1.5 : Pobre cohesión o bajo acoplamiento interno
+- H > 4.0 : Excesiva cohesión o sobreacoplamiento interno
 - 1.5 < H < 4.0 : Rango ideal para la cohesión
 
-Bajo mi perspectiva esta métrica puede ayudarnos a entender si los artefactos contenidos en un componente comparten una razón significativa para estar juntos. Sin embargo, hay que tener en cuenta que una métrica es solo una referencia, y en algunos casos, puede ser necesario ajustar la escala o fórmula según las necesidades específicas del proyecto.
+Bajo mi perspectiva esta métrica puede ayudar a entender si los artefactos contenidos en un componente comparten una razón significativa para estar juntos. Sin embargo, hay que tener en cuenta que una métrica es solo una referencia, y en algunos casos, puede ser necesario ajustar la escala o fórmula según las necesidades específicas del proyecto.
 
 ## Deuda Técnica
 
@@ -44,9 +44,7 @@ JArchitect mide esta deuda especificando lo siguiente:
 <footer>- JArchitect, <a href="https://www.jarchitect.com/Doc_TechnicalDebt">Compute and Manage the Technical Debt with JArchitect</a></footer>
 </blockquote>
 
-La fórmula a cargo de la deuda técnica es propia de la herramienta, estas herramientas clasifican qué tipos de fallas se consideran como Deuda Técnica a partir de sus reglas para calcular su estimación. Adicionalmente se puede ajustar la configuración de esta deuda desde JArchitect > Project Properties > Issues and Debt.
-
-En todas las ramas del proyecto se tiene una muy buena estimación de la deuda técnica, siendo la mejor la rama: package_by_component_Main.
+La fórmula a cargo de la deuda técnica es propia de la herramienta, esta herramienta clasifica qué tipos de fallas se consideran como Deuda Técnica a partir de sus reglas para calcular su estimación. Adicionalmente se puede ajustar la configuración de esta deuda desde JArchitect > Project Properties > Issues and Debt.
 
 # Ramas
 
