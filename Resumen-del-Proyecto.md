@@ -104,7 +104,7 @@ La sugerencia del rango ideal para esta métrica es: 1.5 < H < 4.0
 
 Bajo mi perspectiva esta métrica puede ayudar a entender si los artefactos contenidos en un componente comparten una razón significativa para estar juntos. Sin embargo, hay que tener en cuenta que una métrica es solo una referencia, y en algunos casos, puede ser necesario ajustar la escala o fórmula según las necesidades específicas del proyecto.
 
-## Deuda Técnica
+### Deuda Técnica
 
 Para obtener un mayor entendimiento sobre este concepto, se recomienda la lectura del artículo de Martin Fowler disponible en: [TechnicalDebt](https://martinfowler.com/bliki/TechnicalDebt.html).
 
