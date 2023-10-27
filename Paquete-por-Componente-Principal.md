@@ -95,15 +95,7 @@ Mediante este diagrama se muestra la dependencia que existe de los componentes U
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/23289616-f3cf-4fe0-b43b-8857cbb5c368" alt="Tests in 'com.vanskarner.cleanmovie.ui.movie'" style="display: block; margin: auto;">
 </p>
 
-# Métricas - JArchitect
-
-Las métricas se localizan en la carpeta [architecture_resources](https://github.com/vanskarner/CleanMovie/tree/package_by_component_Main/architecture_resources) dentro del archivo comprimido denominado _**MetricsByComponentMain.rar**_, que contiene el siguiente contenido:
-
-- _**MetricsByComponentMain.jdproj**_: Este es el archivo que proporciona JArchitect al guardar el análisis de un proyecto, específicamente sobre la rama _package_by_component_Main_. Use la herramienta JArchitect en su computadora para abrir este tipo de archivo.
-
-- _**QueryResultByComponentMain.htm**_: Este archivo contiene las reglas en sintaxis CQLinq usadas en el análisis del proyecto. Las reglas de este archivo no se verifican aquí, sino en el reporte HTML generado al analizar el proyecto,ya que este archivo solo contiene el conjunto de reglas utilizadas.
-
-- _**JArchitectOutByComponentMain**_: Esta carpeta contiene el resultado del análisis que hace la herramienta JArchitect, aquí también se encuentra el reporte en html llamado: _**JArchitectReport.html**_, que contiene todas las métricas, cuadros y gráficos realizadas sobre el proyecto.
+# Métricas
 
 ## Aplicación
 
