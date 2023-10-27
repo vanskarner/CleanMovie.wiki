@@ -13,6 +13,8 @@ Este proyecto tiene 4 ramas y representa la forma en la se ha desacoplado el có
 
 ## Paquete por Componente - Principal
 
+Puedes ver los diagramas, pruebas y métricas de esta rama [aquí](https://github.com/vanskarner/CleanMovie/wiki/Paquete-por-Componente-Principal).
+
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/a16ad6fc-ef8f-4d24-9e34-9c3fb77ec9a8" alt="Package per Component - Main" style="display: block; margin: auto;">
 </p>
