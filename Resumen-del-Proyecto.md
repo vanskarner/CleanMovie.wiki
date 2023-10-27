@@ -6,45 +6,6 @@ _Aclaración: La relevancia de esta wiki y del proyecto no trata de lo que hace 
 - Lenguaje: Java
 - Compatibilidad: API 21 (5.0) - API 31 (13.0)
 - Descripción: Este proyecto tiene como objetivo demostrar las diferentes formas de implementar la arquitectura limpia en un sistema funcional. Estas implementaciones están diseñadas para asegurar que las soluciones o características propuestas sean compatibles desde la mínima versión hasta la última versión, manteniendo un enfoque general en su aplicabilidad.
-- Análisis: Se ha utilizado la herramienta de análisis estático para código Java llamado **JArchitect** en su versión 2023.1.0. Esta herramienta ofrece un conjunto de reglas predefinidas, métricas y gráficos útiles para el análisis de proyectos, proporcionando una visión integral del estado del proyecto.
-
-# Otros conceptos
-
-Me ha parecido útil incluir información sobre estos conceptos adicionales, los cuales encontrarán al usar **JArchitect** y que no se encuentran en el libro Clean Architecture: A Craftsman’s Guide to Software Structure and Design.
-
-## Cohesión Relacional
-
-La cohesión relacional es un término que se utiliza para representar la relación de un componente tiene con todos sus tipos. En otras palabras, un componente tiene una alta cohesión relacional si todos sus tipos están fuertemente relacionados.
-
-| Fórmula | Descripción |
-| --- | --- |
-| $H=\displaystyle\frac{R+1}{N}$ | **H**: Cohesión Relacional <br> **R**: Número de relaciones de tipo que son internas al componente <br> **N**: Número de tipos del componente.|
-
-La sugerencia para los valores para esta métrica son:
-
-- H < 1.5 : Pobre cohesión o bajo acoplamiento interno
-- H > 4.0 : Excesiva cohesión o sobreacoplamiento interno
-- 1.5 < H < 4.0 : Rango ideal para la cohesión
-
-Bajo mi perspectiva esta métrica puede ayudar a entender si los artefactos contenidos en un componente comparten una razón significativa para estar juntos. Sin embargo, hay que tener en cuenta que una métrica es solo una referencia, y en algunos casos, puede ser necesario ajustar la escala o fórmula según las necesidades específicas del proyecto.
-
-## Deuda Técnica
-
-Para obtener un mayor entendimiento sobre este concepto, se recomienda la lectura del artículo de Martin Fowler disponible en: [TechnicalDebt](https://martinfowler.com/bliki/TechnicalDebt.html).
-
-De forma simplificada la deuda técnica representa el costo futuro asociado con la elección de soluciones rápidas o atajos en el desarrollo de software en lugar de seguir buenas prácticas de desarrollo que requerirían más tiempo o recursos en el corto plazo. Esta deuda técnica puede acumularse a medida que los desarrolladores toman decisiones que, por ejemplo, pueden implicar código mal estructurado, falta de documentación, omisión de pruebas de calidad, entre otros. Con el tiempo, esta deuda puede hacer que el código sea más difícil de mantener y extender, lo que resulta en un aumento de los costos a largo plazo.
-
-JArchitect mide esta deuda especificando lo siguiente:
-<blockquote>
-<p>Tanto la deuda técnica como el interés anual de una emisión se miden en tiempo-hombre.</p>
-<ul>
-  <li>La deuda técnica es el tiempo humano estimado que se necesitaría para solucionar el problema.</li>
-  <li>El interés anual es el tiempo humano estimado consumido por año si el problema no se soluciona. Esto proporciona una estimación del impacto empresarial del problema.</li>
-</ul>
-<footer>- JArchitect, <a href="https://www.jarchitect.com/Doc_TechnicalDebt">Compute and Manage the Technical Debt with JArchitect</a></footer>
-</blockquote>
-
-La fórmula a cargo de la deuda técnica es propia de la herramienta, esta herramienta clasifica qué tipos de fallas se consideran como Deuda Técnica a partir de sus reglas para calcular su estimación. Adicionalmente se puede ajustar la configuración de esta deuda desde JArchitect > Project Properties > Issues and Debt.
 
 # Ramas
 
@@ -111,3 +72,52 @@ Cualquier proyecto dispone de un componente Main, que es el encargado de estable
 En este proyecto, el componente Main en todas las ramas es representado por el paquete main que se encuentra dentro del módulo gradle "app" y las relaciones de dependencia están representados por la dependencia que tiene este paquete con los otros paquetes main y módulos dagger ubicados en los demás componentes. Mientras que la diferencia del componente en las diferentes ramas radica en cómo se ha dispuesto esta configuración. 
 
 Este componente también está compuesto por todas las fábricas, estrategias, instalaciones globales y marcos de inyección de dependencia. Revise la sección [Componente Main](https://github.com/vanskarner/CleanMovie/wiki/Componente-Main).
+
+# Análisis
+
+Se ha utilizado la herramienta de análisis estático para código Java llamado **JArchitect** en su versión _2023.1.0_. Esta herramienta ofrece un conjunto de reglas predefinidas, métricas y gráficos útiles para el análisis, proporcionando una visión integral del estado de un proyecto.
+
+Cada rama tiene los resultados de su propio análisis ubicados en la raíz del proyecto, dentro de la carpeta _architecture_resources_ en la cual hay un archivo comprimido con un nombre similar a: **_MetricsBy..._**.rar. Este archivo comprimido contiene:
+
+- _**MetricsBy...**_.jdproj: Este es el archivo que proporciona JArchitect al guardar el análisis de un proyecto. Use la herramienta JArchitect en su computadora para abrir este tipo de archivo.
+
+- _**QueryResultBy...**_.htm: Este archivo contiene las reglas en sintaxis CQLinq usadas en el análisis del proyecto. Las reglas de este archivo no se verifican aquí, sino en el reporte HTML generado al analizar el proyecto,ya que este archivo solo contiene el conjunto de reglas utilizadas.
+
+- _**JArchitectOutBy...**_: Esta carpeta contiene el resultado del análisis que hace la herramienta JArchitect, aquí también se encuentra el reporte en html llamado: _**JArchitectReport.html**_, que contiene todas las métricas, cuadros y gráficos sobre el proyecto.
+
+## Otros Conceptos
+
+Me ha parecido útil incluir información sobre estos conceptos adicionales, los cuales encontrarán al ver el reporte o al usar **JArchitect** y que no se encuentran en el libro Clean Architecture: A Craftsman’s Guide to Software Structure and Design.
+
+### Cohesión Relacional
+Uno de los primeros libros en donde se aborda la cohesión en el campo de ingeniería de software es **Structured Design: Fundamentals of a Discipline of Computer Program and Systems Design** (1979) de Edward Yourdon y Larry L. Constantine. 
+
+Esta cohesión se refiere al grado en que todos los elementos de un componente están relacionados entre sí. En otras palabras, un componente tiene una alta cohesión relacional si todos sus elementos que lo componen están fuertemente relacionados. 
+
+La siguiente fórmula ha sido extraída de la [Definición de Métricas de Jarchitect](https://www.jarchitect.com/Metrics)
+
+| Fórmula | Descripción |
+| --- | --- |
+| $H=\displaystyle\frac{(R+1)}{N}$ | **H**: Cohesión Relacional <br> **R**: Número de relaciones de tipo que son internas al componente <br> **N**: Número de tipos del componente.|
+
+La sugerencia del rango ideal para esta métrica es: 1.5 < H < 4.0
+
+Bajo mi perspectiva esta métrica puede ayudar a entender si los artefactos contenidos en un componente comparten una razón significativa para estar juntos. Sin embargo, hay que tener en cuenta que una métrica es solo una referencia, y en algunos casos, puede ser necesario ajustar la escala o fórmula según las necesidades específicas del proyecto.
+
+## Deuda Técnica
+
+Para obtener un mayor entendimiento sobre este concepto, se recomienda la lectura del artículo de Martin Fowler disponible en: [TechnicalDebt](https://martinfowler.com/bliki/TechnicalDebt.html).
+
+De forma simplificada la deuda técnica representa el costo futuro asociado con la elección de soluciones rápidas o atajos en el desarrollo de software en lugar de seguir buenas prácticas de desarrollo que requerirían más tiempo o recursos en el corto plazo. Esta deuda técnica puede acumularse a medida que los desarrolladores toman decisiones que, por ejemplo, pueden implicar código mal estructurado, falta de documentación, omisión de pruebas de calidad, entre otros. Con el tiempo, esta deuda puede hacer que el código sea más difícil de mantener y extender, lo que resulta en un aumento de los costos a largo plazo.
+
+JArchitect mide esta deuda especificando lo siguiente:
+<blockquote>
+<p>Tanto la deuda técnica como el interés anual de una emisión se miden en tiempo-hombre.</p>
+<ul>
+  <li>La deuda técnica es el tiempo humano estimado que se necesitaría para solucionar el problema.</li>
+  <li>El interés anual es el tiempo humano estimado consumido por año si el problema no se soluciona. Esto proporciona una estimación del impacto empresarial del problema.</li>
+</ul>
+<footer>- JArchitect, <a href="https://www.jarchitect.com/Doc_TechnicalDebt">Compute and Manage the Technical Debt with JArchitect</a></footer>
+</blockquote>
+
+La fórmula a cargo de la deuda técnica es propia de la herramienta, esta herramienta clasifica qué tipos de fallas se consideran como Deuda Técnica a partir de sus reglas para calcular su estimación. Adicionalmente se puede ajustar la configuración de esta deuda desde JArchitect > Project Properties > Issues and Debt.
