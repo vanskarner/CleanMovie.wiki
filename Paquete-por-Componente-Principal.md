@@ -20,9 +20,7 @@ Es importante recordar que el componente Core en los diagramas, es un componente
 
 ## Componente Main
 
-El componente Main es representado por el paquete main que se encuentra dentro del módulo gradle "app" y las relaciones de dependencia están representados por la dependencia que tiene con los otros paquetes main y módulos dagger ubicados en los demás componentes. Este componente es el más sucio de todos, tiene el más bajo nivel, y también está compuesto por todas las fábricas, estrategias, instalaciones globales y marcos de inyección de dependencia. 
-
-Revise la sección [Componente Main](https://github.com/vanskarner/CleanMovie/wiki/Componente-Main).
+El componente main está conformado por la configuración de los módulos e incluye también código autogenerado producto del marco de inyección de dependencia.
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/cee67538-f8b0-4471-bc27-0c8dea9e632e" alt="Main Component Configuration" style="display: block; margin: auto;">
