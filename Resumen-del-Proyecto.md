@@ -67,6 +67,13 @@ En relación a la función que este componente aborda en el proyecto, es importa
 
 - Aunque la interfaz RxFutureFactory es una abstracción, está relacionada con el detalle, ya que tiene dependencias hacia RxJava y justamente será utilizada solo por el detalle, en concreto por las implementaciones MovieRemoteRxRepository y MovieLocalRxRepository de cada rama.
 
+### Pruebas
+Estas son las pruebas del componente core y son las mismas en todas las ramas:
+
+<p align="center">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/29da291d-9439-40e1-ab36-67b85bf6aaed" alt="Tests in com.vanskarner.core" style="display: block; margin: auto;">
+</p>
+
 ## Componente Main
 
 Cualquier proyecto dispone de un componente Main, que es el encargado de establecer las condiciones y configuraciones del proyecto.
