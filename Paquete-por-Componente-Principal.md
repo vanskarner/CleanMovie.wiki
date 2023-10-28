@@ -16,8 +16,6 @@ En todos los diagramas de componentes, el rectángulo denominado 'UI/Presentatio
 |:---:|
 | ![Package by Component with Main](https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b) |
 
-Es importante recordar que el componente Core en los diagramas, es un componente común y es el mismo para las 4 ramas del proyecto, tal como se detalla en la sección de [Resumen del Proyecto](https://github.com/vanskarner/CleanMovie/wiki/Resumen-del-Proyecto#componente-core)
-
 ## Componente Main
 
 El componente main está conformado por la configuración de los módulos e incluye también código autogenerado producto del marco de inyección de dependencia.
