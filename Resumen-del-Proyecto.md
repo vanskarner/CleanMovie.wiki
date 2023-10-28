@@ -25,6 +25,8 @@ Considero que esta rama sobresale ante el resto de las otras y se adapta mejor a
 
 ## Paquete por Componente - Secundario
 
+Puedes ver los diagramas, pruebas y métricas de esta rama [aquí](https://github.com/vanskarner/CleanMovie/wiki/Rama:-package_by_component_Secondary).
+
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b" alt="Package per Component - Secondary" style="display: block; margin: auto;">
 </p>
