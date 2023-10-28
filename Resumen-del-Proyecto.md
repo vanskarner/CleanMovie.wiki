@@ -77,7 +77,7 @@ Este componente también está compuesto por todas las fábricas, estrategias, i
 
 # Análisis
 
-Se ha utilizado la herramienta de análisis estático para código Java llamado **JArchitect** en su versión _2023.1.0_. Esta herramienta ofrece un conjunto de reglas predefinidas, métricas y gráficos útiles para el análisis, proporcionando una visión integral del estado de un proyecto.
+Se ha utilizado la herramienta de análisis estático para código Java llamado [**JArchitect**](https://www.jarchitect.com/) en su versión _2023.1.0_. Esta herramienta ofrece un conjunto de reglas predefinidas, métricas y gráficos útiles para el análisis, proporcionando una visión integral del estado de un proyecto.
 
 Cada rama tiene los resultados de su propio análisis ubicados en la raíz del proyecto, dentro de la carpeta _architecture_resources_ en la cual hay un archivo comprimido con un nombre similar a: **_MetricsBy..._**.rar. Este archivo comprimido contiene:
 
