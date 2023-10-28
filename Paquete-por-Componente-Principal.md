@@ -95,11 +95,15 @@ Mediante este diagrama se muestra la dependencia que existe de los componentes U
 
 ## Aplicación
 
+Resumen de las métricas de la aplicación.
+
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/cca18288-91f2-450e-bf55-b37286a4bd22" alt="Application Metrics in this Branch" style="display: block; margin: auto;">
 </p>
 
 ## Gráfico de Inestabilidad/Abstracción
+
+Todos los módulos gradle se ubican en este gráfico.
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/d53b82e6-8b1a-4e2f-89e7-8828974283d6" alt="Instability/Abstraction Graph" style="display: block; margin: auto;">
@@ -119,7 +123,7 @@ Mediante este diagrama se muestra la dependencia que existe de los componentes U
 
 ### App
 
-A pesar de que el módulo "app" se sitúa fuera de la franja verde, es importante tener en cuenta que un módulo gradle no siempre representa a un componente en la arquitectura de nuestro sistema. De hecho, el módulo "app" en gradle alberga tanto el componente Main como los componentes de la UI, tales como: upcoming, upcomingDetail y favorites. 
+A pesar de que el módulo gradle "app" se sitúa fuera de la franja verde, es importante tener en cuenta que un módulo gradle no siempre representa a un componente en la arquitectura de un sistema. De hecho, el módulo gradle "app" alberga tanto el componente Main como los componentes de la UI, tales como: upcoming, upcomingDetail y favorites. 
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3183fc57-a548-4538-9438-1bd1655d8e6f" alt="App Instability/Abstraction Graph" style="display: block; margin: auto;">
