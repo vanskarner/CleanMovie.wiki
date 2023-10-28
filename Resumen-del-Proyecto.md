@@ -16,7 +16,7 @@ Este proyecto tiene 4 ramas y representa la forma en la se ha desacoplado el có
 Puedes ver los diagramas, pruebas y métricas de esta rama [aquí](https://github.com/vanskarner/CleanMovie/wiki/Paquete-por-Componente-Principal).
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/a16ad6fc-ef8f-4d24-9e34-9c3fb77ec9a8" alt="Package per Component - Main" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b" alt="Package per Component - Main" style="display: block; margin: auto;">
 </p>
 
 Esta rama sigue el enfoque arquitectónico: "Paquete por Componente”, y se distingue de las demás ramas en el sentido de que los repositorios no tienen dependencias hacia los objetos o entidades de negocio, limitándose en su lugar a emplear estructuras de datos simples. Esta particularidad elimina la necesidad de efectuar mapeos en el componente Movie. 
@@ -26,7 +26,7 @@ Considero que esta rama sobresale ante el resto de las otras y se adapta mejor a
 ## Paquete por Componente - Secundario
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/66b24d35-881b-416b-8960-fcaae7b79d75" alt="Package per Component - Secondary" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b" alt="Package per Component - Secondary" style="display: block; margin: auto;">
 </p>
 
 Esta rama sigue el enfoque arquitectónico: "Paquete por Componente”. Aquí los repositorios tienen dependencias con los objetos o entidades de negocio siendo necesario un mapeador entre los objetos de negocio y las estructuras de datos. La intención de este enfoque es exponer los servicios de las reglas de negocio.
