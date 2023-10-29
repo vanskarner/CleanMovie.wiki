@@ -60,7 +60,7 @@ Mediante este diagrama se muestra la dependencia que existe del componente Movie
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/1e851426-6d1c-432a-81da-417aa21a40e4" alt="Tests in 'com.vanskarner.movie.persistence.local'" style="display: block; margin: auto;">
 </p>
 
-## Componente Android View
+## Componente AndroidView
 
 Este componente contiene el detalle de la vista en Android. Es un componente máximamente concreto (A = 0) y es el que consume los servicios de presentación del componente Movie. Sin embargo, desde una perspectiva arquitectónica, no representa a la vista, ya que la vista es en realidad la abstracción implementada por los fragments.
 
@@ -127,6 +127,6 @@ Es importante tener en cuenta que un módulo gradle no siempre representa necesa
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/75d0a229-3481-4872-802c-06ba41f4b75c" alt="App Instability/Abstraction Graph" style="display: block; margin: auto;">
 </p>
 
-Estas son las métricas de los paquetes upcoming, upcomingDetail y favorites:
+Aunque no sea tan relevante, estas son las métricas de los paquetes upcoming, upcomingDetail y favorites:
 
 !["Metrics for the packages of the AndroidView component](https://github.com/vanskarner/CleanMovie/assets/39975255/7f701134-a8f2-4e15-ad8a-8d1bec1719f4)
