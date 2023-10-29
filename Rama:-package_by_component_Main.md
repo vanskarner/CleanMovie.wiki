@@ -29,7 +29,7 @@ El componente main está conformado por la configuración de los módulos e incl
 El componente Movie es representado por el paquete _com.vanskarner.movie_, tal como se muestra en el siguiente diagrama:
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/bc756acb-aad5-448f-a752-6659e8a7e65b" alt="Diagrama de Clases del Paquete Movie" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/bc756acb-aad5-448f-a752-6659e8a7e65b" alt="Movie Package Class Diagram" style="display: block; margin: auto;">
 </p>
 
 Nótese que tanto la persistencia local como la remota dependen del paquete de lógica de negocio, al igual como se muestra en la estructura interna del componente Movie en el diagrama de componentes.
@@ -38,14 +38,14 @@ Nótese que tanto la persistencia local como la remota dependen del paquete de l
 
 Estos son los artefactos de software que son visibles para el cliente o consumidor de este componente:
 
-![image](https://github.com/vanskarner/CleanMovie/assets/39975255/f8f9e820-a8fb-4ba5-ac91-00b6f0dfc2c0)
+![Service Exposure](https://github.com/vanskarner/CleanMovie/assets/39975255/f8f9e820-a8fb-4ba5-ac91-00b6f0dfc2c0)
 
 ### Dependencias con el Componente Core
 
 Mediante este diagrama se muestra la dependencia que existe del componente Movie hacia el componente Core:
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/be599280-c1c1-43f5-8937-334f1a2ba346" alt="Dependency with the Core Component" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/be599280-c1c1-43f5-8937-334f1a2ba346" alt="Movie Component Dependency" style="display: block; margin: auto;">
 </p>
 
 ### Pruebas
@@ -74,7 +74,7 @@ Los componentes UpcomingUI, UpcomingDetailUI y FavoritesUI estan representados p
 Mediante este diagrama se muestra la dependencia que existe de los componentes UI hacia el componente Movie:
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/e446597d-5204-4278-b8f0-aea44caca83d" alt="Relationship with the Movie Component" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/e446597d-5204-4278-b8f0-aea44caca83d" alt="UI component dependencies" style="display: block; margin: auto;">
 </p>
 
 ### Pruebas
