@@ -35,6 +35,8 @@ Esta rama sigue el enfoque arquitectónico: "Paquete por Componente”. Aquí lo
 
 ## Paquete por Característica
 
+Puedes ver los diagramas, pruebas y métricas de esta rama [aquí](https://github.com/vanskarner/CleanMovie/wiki/Rama:-package_by_feature).
+
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/7405f437-2f2d-4fe3-8fda-83a07e9ed030" alt="Package Per Feature" style="display: block; margin: auto;">
 </p>
