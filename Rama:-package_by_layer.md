@@ -47,7 +47,7 @@ Mediante este diagrama se muestra la dependencia que existe del componente Domai
 #### Locales
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/98581db9-1ac3-495f-a429-26797bf0788b" alt="Local Tests in 'com.vanskarner movie'" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/98581db9-1ac3-495f-a429-26797bf0788b" alt="Local Tests in com.vanskarner movie" style="display: block; margin: auto;">
 </p>
 
 ## Componente RemoteData
@@ -125,7 +125,7 @@ Mediante este diagrama se muestra la dependencia que existe de los componentes U
 #### Locales
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/5ae5350f-649c-42c0-a48b-b14ec1b989dd" alt="Local Tests in 'com.vanskarner.cleanmovie.ui.movie'" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/5ae5350f-649c-42c0-a48b-b14ec1b989dd" alt="Local Tests in com.vanskarner.cleanmovie.ui.movie" style="display: block; margin: auto;">
 </p>
 
 #### Instrumentadas
