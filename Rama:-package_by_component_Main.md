@@ -40,7 +40,7 @@ Estos son los artefactos de software que son visibles para el cliente o consumid
 
 ![Service Exposure](https://github.com/vanskarner/CleanMovie/assets/39975255/f8f9e820-a8fb-4ba5-ac91-00b6f0dfc2c0)
 
-### Dependencias con el Componente Core
+### Dependencias de Movie
 
 Mediante este diagrama se muestra la dependencia que existe del componente Movie hacia el componente Core:
 
@@ -53,13 +53,13 @@ Mediante este diagrama se muestra la dependencia que existe del componente Movie
 #### Locales
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/e15549ab-edc6-49c2-909f-011269b56739" alt="Tests in 'com.vanskarner movie'" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/d60e79d1-9fb1-4f12-b652-c3f9841c1862" alt="Local Tests in com.vanskarner movie" style="display: block; margin: auto;">
 </p>
 
 #### Instrumentadas
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/4d81e88b-b36d-4d7a-b0f0-24d163d034c6" alt="Tests in 'com.vanskarner.movie.persistence.local'" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/a3f61623-d6e5-4ea9-ad71-156fe19c974b" alt="Instrumented Tests in com.vanskarner.movie.persistence.local" style="display: block; margin: auto;">
 </p>
 
 ## Componentes UI
@@ -70,7 +70,8 @@ Los componentes UpcomingUI, UpcomingDetailUI y FavoritesUI estan representados p
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3cc2f7a6-72a8-4e1a-a90d-61e14ce8276e" alt="UI class diagram" style="display: block; margin: auto;">
 </p>
 
-### Dependencias con el Componente Movie
+### Dependencias de UI
+
 Mediante este diagrama se muestra la dependencia que existe de los componentes UI hacia el componente Movie:
 
 <p align="center">
@@ -82,13 +83,13 @@ Mediante este diagrama se muestra la dependencia que existe de los componentes U
 #### Locales
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/088fa8df-b5f4-47b9-a1d7-f568601e00eb" alt="Tests in 'com.vanskarner.cleanmovie.ui.movie'" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6f5d15fe-0e49-46f8-8e38-66c8f1a81a22" alt="Local Tests in com.vanskarner.cleanmovie.ui.movie" style="display: block; margin: auto;">
 </p>
 
 #### Instrumentadas
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/23289616-f3cf-4fe0-b43b-8857cbb5c368" alt="Tests in 'com.vanskarner.cleanmovie.ui.movie'" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/a00684bb-6d87-4761-bbeb-426f47e09037" alt="Instrumented Tests in com.vanskarner.cleanmovie.ui.movie" style="display: block; margin: auto;">
 </p>
 
 # Métricas
