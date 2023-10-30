@@ -16,7 +16,7 @@ Este proyecto tiene 4 ramas y representa la forma en la se ha desacoplado el có
 Puedes ver los diagramas, pruebas y métricas de esta rama [aquí](https://github.com/vanskarner/CleanMovie/wiki/Rama:-package_by_component_Main).
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b" alt="Package per Component - Main" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b" alt="Package By Component - Main" style="display: block; margin: auto;">
 </p>
 
 Esta rama sigue el enfoque arquitectónico: "Paquete por Componente”, y se distingue de las demás ramas en el sentido de que los repositorios no tienen dependencias hacia los objetos o entidades de negocio, limitándose en su lugar a emplear estructuras de datos simples. Esta particularidad elimina la necesidad de efectuar mapeos en el componente Movie. 
@@ -28,7 +28,7 @@ Considero que esta rama sobresale ante el resto de las otras y se adapta mejor a
 Puedes ver los diagramas, pruebas y métricas de esta rama [aquí](https://github.com/vanskarner/CleanMovie/wiki/Rama:-package_by_component_Secondary).
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b" alt="Package per Component - Secondary" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b" alt="Package By Component - Secondary" style="display: block; margin: auto;">
 </p>
 
 Esta rama sigue el enfoque arquitectónico: "Paquete por Componente”. Aquí los repositorios tienen dependencias con los objetos o entidades de negocio siendo necesario un mapeador entre los objetos de negocio y las estructuras de datos. La intención de este enfoque es exponer los servicios de las reglas de negocio.
@@ -38,19 +38,19 @@ Esta rama sigue el enfoque arquitectónico: "Paquete por Componente”. Aquí lo
 Puedes ver los diagramas, pruebas y métricas de esta rama [aquí](https://github.com/vanskarner/CleanMovie/wiki/Rama:-package_by_feature).
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/7405f437-2f2d-4fe3-8fda-83a07e9ed030" alt="Package Per Feature" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/2558784a-876b-4834-9079-35e2f02a75b6" alt="Package By Feature" style="display: block; margin: auto;">
 </p>
 
 Esta rama sigue el enfoque arquitectónico: "Paquete por Característica”. Aquí los repositorios tienen dependencias con los objetos o entidades de negocio siendo necesario un mapeador entre los objetos de negocio y las estructuras de datos. La intención de este enfoque no es exponer los servicios como lo hace paquete por componente sino es exponer los servicios de presentación.
 
-Si bien la arquitectura debe ser independiente del detalle, el componente llamado AndroidView se puso en el diagrama sólo para fines ilustrativos para demostrar quién utilizaría los servicios del componente Movie. 
+El componente AndroidView es un componente concreto que consume los servicios del componente Movie y no condiciona a la arquitectura ya que esta es independiente al detalle.
 
 ## Paquete por Capa
 
 Puedes ver los diagramas, pruebas y métricas de esta rama [aquí](https://github.com/vanskarner/CleanMovie/wiki/Rama:-package_by_layer).
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/dccae6ad-a11e-42b6-bc27-2dcebe618cf7" alt="Package per Layer" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/2f2d9001-032b-49a2-bbe2-09b05072be92" alt="Package By Layer" style="display: block; margin: auto;">
 </p>
 
 Esta rama sigue el enfoque arquitectónico: "Paquete por Capa”. Aquí los repositorios tienen dependencias con los objetos o entidades de negocio siendo necesario un mapeador entre los objetos de negocio y las estructuras de datos. La intención de este enfoque es la separación desde una perspectiva técnica de los componentes.
