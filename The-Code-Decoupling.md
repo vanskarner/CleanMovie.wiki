@@ -23,7 +23,7 @@ It separates the source code based on domain-related features, putting everythin
 |Package by Feature|
 |:---:|
 |![ByFeature](https://user-images.githubusercontent.com/39975255/234435271-dd891761-0c1e-4630-a94e-7231f71a1d55.png)|
-|All classes and other elements in the package perform domain-related functions.|
+|All classes and other elements in the package perform domain-related functions. The project uses this approach in its branch: [package_by_feature](https://github.com/vanskarner/CleanMovie/tree/package_by_feature).|
 
 # Ports and Adapters
 We organize the code taking into account that the code base is only composed of an inner (domain) and an outer (infrastructure).
@@ -41,7 +41,7 @@ Grouping of all responsibilities related to a component into a single package, w
 |![ByComponent](https://github.com/vanskarner/CleanMovie/assets/39975255/cb104bb7-1f47-4234-a9b7-0b7c9673c3dd)|
 | In this example, both the business logic and the persistence code reside in a single package, with the purpose of offering services exclusively through an abstraction (interface). This interface can be called **component**, but I also consider it valid to call it **service**, because that is exactly what a component offers. |
 
-The project has an attempt at this approach in its main branch: [package_by_component](https://github.com/vanskarner/CleanMovie/tree/package_per_component)
+The project tries this approach in its branches: [package_by_component_Main](https://github.com/vanskarner/CleanMovie/tree/package_by_component_Main) and [package_by_component_Secondary](https://github.com/vanskarner/CleanMovie/tree/package_by_component_Secondary)
 
 ### Observation
 Although the essence of this approach is to **"Bundle business logic and persistence code into a single component "**, I personally find it more appropriate to say **"Bundle all related responsibilities into a single component, excluding everything related to the user interface and delivery mechanisms "**. I mention this because there could be other concepts besides persistence code that could be contained in that coarse-grained component.
@@ -59,7 +59,7 @@ Let's look at the difference between not applying encapsulation and applying enc
 ## The discipline is not enough
 To enforce these approaches and ensure that only certain parts of the code are accessible from other parts, we need more than discipline to achieve this; for example, specifying that presenters cannot directly access repositories without first going through the use cases. To achieve this, we have the following options:
 
-* Using static analysis tools ([NDepend](https://www.ndepend.com/), [Structure101](https://structure101.com/), [Checkstyle](https://checkstyle.sourceforge.io/), and others).
+* Using static analysis tools ([NDepend](https://www.ndepend.com/), [Structure101](https://structure101.com/), [Checkstyle](https://checkstyle.sourceforge.io/), [JArchitect](https://www.jarchitect.com/), and others).
 * Using the compiler. (Preferable)
 
 It is always recommended to rely on the compiler as much as possible to comply with these approaches.
