@@ -71,7 +71,7 @@ Mediante este diagrama se muestra la dependencia que existe del componente Movie
 Los componentes UpcomingUI, UpcomingDetailUI y FavoritesUI estan representados por los paquetes upcoming, upcomingDetail y favorites, respectivamente:
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3cc2f7a6-72a8-4e1a-a90d-61e14ce8276e" alt="UI class diagram" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6e5a0a49-1112-4277-a4c7-8e6b019dcbf5" alt="UI class diagram" style="display: block; margin: auto;">
 </p>
 
 ### Dependencias de UI
