@@ -10,11 +10,11 @@ En todos los diagramas de componentes, el rectángulo denominado 'UI/Presentatio
 
 | Simplificado | Mostrando Estructura Interna del Componente Movie |
 |:---:|:---:|
-| ![Simplified Component Package](https://github.com/vanskarner/CleanMovie/assets/39975255/a16ad6fc-ef8f-4d24-9e34-9c3fb77ec9a8) | ![Package by Component with internal structure](https://github.com/vanskarner/CleanMovie/assets/39975255/b564c5b1-8308-4a17-b9b8-6f080f927248) |
+| ![Simplified component diagram](https://github.com/vanskarner/CleanMovie/assets/39975255/a16ad6fc-ef8f-4d24-9e34-9c3fb77ec9a8) | ![Diagram of components showing internal structure](https://github.com/vanskarner/CleanMovie/assets/39975255/b564c5b1-8308-4a17-b9b8-6f080f927248) |
 
 | Mostrando Componente Main |
 |:---:|
-| ![Package by Component with Main](https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b) |
+| ![Component diagram with main](https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b) |
 
 ## Componente Main
 
