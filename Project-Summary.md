@@ -1,3 +1,8 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Resumen-del-Proyecto'>Spanish</a>
+</div>
+<br>
+
 _Clarification: The relevance of this wiki and the project is not about what this system does, but its creation is primarily about demonstrating and connecting the key concepts of clean architecture into a functional system._
 
 # Basic information
