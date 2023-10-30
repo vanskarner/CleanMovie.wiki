@@ -30,7 +30,7 @@ Sin embargo, la realidad muestra que otros elementos, aparte del servicio, son v
 
 En el diagrama de paquete, podemos ver que la interfaz MovieLocalRepository es visible cuando en realidad no debería serlo, como también sucede con la interfaz MovieRemoteRepository. Se puede ver los elementos que no deberian ser visibles en la imagen marcado con un rectángulo rojo.
 
-Los módulos de dagger, los ámbitos, los calificadores y otros elementos de configuración son excepciones porque se relacionan con el [Componente Main](https://github.com/vanskarner/CleanMovie/wiki/Main-Component).
+Los módulos de dagger, los ámbitos, los calificadores y otros elementos de configuración son excepciones porque se relacionan con el [Componente Main](https://github.com/vanskarner/CleanMovie/wiki/Componente-Main).
 
 ## El problema no es Java
 
