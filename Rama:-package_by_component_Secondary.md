@@ -18,7 +18,7 @@ En todos los diagramas de componentes, el rectángulo denominado 'UI/Presentatio
 
 | Mostrando Componente Main |
 |:---:|
-| !Component Diagram with Main](https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b) |
+| ![Component Diagram with Main](https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b) |
 
 ## Componente Main
 
