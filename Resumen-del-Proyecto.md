@@ -63,7 +63,7 @@ Es común encontrar un componente denominado "core" en cualquier proyecto, aunqu
 
 En este proyecto, el componente core es el mismo para todas las ramas:
 
-![CoreComponent](https://github.com/vanskarner/CleanMovie/assets/39975255/a9358a83-e6e1-4253-b98a-51ffd8a5049e)
+![Core Component](https://github.com/vanskarner/CleanMovie/assets/39975255/a9358a83-e6e1-4253-b98a-51ffd8a5049e)
 
 En relación a la función que este componente aborda en el proyecto, es importante destacar lo siguiente:
 
