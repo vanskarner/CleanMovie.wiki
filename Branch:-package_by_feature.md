@@ -69,7 +69,7 @@ This diagram shows the dependency of the Movie component on the Core component:
 This component contains the detail of the view in Android. It is a maximally concrete component (A = 0) and is the one that consumes the presentation services of the Movie component. However, from an architectural perspective, it does not represent the view, since the view is actually the abstraction implemented by the fragments.
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/eee7b3d2-333d-4ee9-8319-3810cc6b8d61" alt="Android View Component Class Diagram" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/e584b4b2-20eb-46f6-a277-182028a05a1a" alt="Android View Component Class Diagram" style="display: block; margin: auto;">
 </p>
 
 ### AndroidView Dependencies
