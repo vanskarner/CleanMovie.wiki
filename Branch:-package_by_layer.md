@@ -113,7 +113,7 @@ This diagram shows the dependency of the LocalData component on the Domain and C
 The UpcomingUI, UpcomingDetailUI and FavoritesUI components are represented by the upcoming, upcomingDetail and favorites packages, respectively:
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/642bde15-bb4b-4453-98ba-ab3c74ba82a9" alt="Class diagram of the UI components" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/9fbb698d-c6aa-444c-9128-78477af33497" alt="Class diagram of the UI components" style="display: block; margin: auto;">
 </p>
 
 ### UI Dependencies
