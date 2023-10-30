@@ -141,3 +141,7 @@ JArchitect mide esta deuda especificando lo siguiente:
 </blockquote>
 
 La fórmula a cargo de la deuda técnica es propia de la herramienta, esta herramienta clasifica qué tipos de fallas se consideran como Deuda Técnica a partir de sus reglas para calcular su estimación. Adicionalmente se puede ajustar la configuración de esta deuda desde JArchitect > Project Properties > Issues and Debt.
+
+# Variaciones
+
+No están limitados a seguir las soluciones propuestas en todas las ramas disponibles en el proyecto, ya que existen múltiples formas válidas para la implementación del código. Por ejemplo, tienen la libertad de cambiar el manejo o propagación de errores, el uso del patrón Value Objects, la utilización de un único repositorio (cuya implementación use las ya existentes) o incluso variar la disposición de los elementos de configuración del componente Main. Lo esencial es que cualquier modificación o variación que realicen debe mantenerse alineada con los conceptos principales de la arquitectura limpia.
