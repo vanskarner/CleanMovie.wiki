@@ -32,7 +32,7 @@
   * [Main Component](https://github.com/vanskarner/CleanMovie/wiki/Main-Component)
   * [Testing](https://github.com/vanskarner/CleanMovie/wiki/Testing)
 ----------
-#### Project Summary
+#### [Project Summary](https://github.com/vanskarner/CleanMovie/wiki/Project-Summary)
 * [Branch: package_by_component_Main](https://github.com/vanskarner/CleanMovie/wiki/Branch:-package_by_component_Main)
 * [Branch: package_by_component_Secondary](https://github.com/vanskarner/CleanMovie/wiki/Branch:-package_by_component_Secondary)
 * [Branch: package_by_feature](https://github.com/vanskarner/CleanMovie/wiki/Branch:-package_by_feature)
