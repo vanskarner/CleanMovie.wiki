@@ -23,7 +23,7 @@ Separamos el código fuente en función de las características relacionadas con
 |Paquete por Característica|
 |:---:|
 |![ByFeature](https://user-images.githubusercontent.com/39975255/234435271-dd891761-0c1e-4630-a94e-7231f71a1d55.png)|
-|Todas las clases y demás elementos en el paquete realizan funciones relacionadas con el dominio.|
+|Todas las clases y demás elementos en el paquete realizan funciones relacionadas con el dominio. El proyecto utiliza este enfoque en su rama: [package_by_feature](https://github.com/vanskarner/CleanMovie/tree/package_by_feature)|
 
 # Puertos y Adaptadores
 Organizamos el código teniendo en cuenta que el código base solo está compuesto por un interior (dominio) y un exterior (infraestructura).
@@ -41,7 +41,7 @@ Agrupación de todas las responsabilidades relacionadas con un componente en un 
 |![ByComponent](https://github.com/vanskarner/CleanMovie/assets/39975255/cb104bb7-1f47-4234-a9b7-0b7c9673c3dd)|
 | En este ejemplo, tanto la lógica de negocio como el código de persistencia residen en un solo paquete, con el propósito de ofrecer servicios exclusivamente a través de una abstracción (interfaz). Esta interface se puede llamar **componente**, pero también considero valido llamarlo **servicio**, porque eso es justamente lo que ofrece un componente. |
 
-El proyecto tiene un intento de este enfoque en su rama principal: [package_by_component](https://github.com/vanskarner/CleanMovie/tree/package_per_component)
+El proyecto tiene un intento de este enfoque en su ramas : [package_by_component_Main](https://github.com/vanskarner/CleanMovie/tree/package_by_component_Main) y [package_by_component_Secondary](https://github.com/vanskarner/CleanMovie/tree/package_by_component_Secondary)
 
 ### Observación
 Aunque la esencia de este enfoque consiste en **"Agrupar la lógica de negocio y el código de persistencia en un solo componente"**, personalmente considero más apropiado decir **"Agrupar todas las responsabilidades relacionadas en un solo componente, excluyendo todo lo relacionado con la interfaz de usuario y los mecanismos de entrega"**. Menciono esto porque podría haber otros conceptos además del código de persistencia que podrían estar contenidos en ese componente de grano grueso.
@@ -59,7 +59,7 @@ Veamos la diferencia entre no aplicar la encapsulación y aplicarla:
 ## La disciplina no es suficiente
 Para hacer cumplir estos enfoques y garantizar que solo ciertas partes del código sean accesibles desde otras partes, necesitamos algo más que disciplina para lograrlo; por ejemplo, especificar que los presentadores no puedan acceder directamente a los repositorios sin antes pasar por los casos de uso. Para lograrlo, contamos con las siguientes opciones:
 
-* Uso de herramientas de análisis estático. ([NDepend](https://www.ndepend.com/), [Structure101](https://structure101.com/), [Checkstyle](https://checkstyle.sourceforge.io/), y otros).
+* Uso de herramientas de análisis estático. ([NDepend](https://www.ndepend.com/), [Structure101](https://structure101.com/), [Checkstyle](https://checkstyle.sourceforge.io/), [JArchitect](https://www.jarchitect.com/), y otros).
 * Uso del compilador. (Preferible)
 
 Se recomienda siempre confiar en el compilador en la medida de lo posible para cumplir con estos enfoques.
