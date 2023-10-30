@@ -1,7 +1,6 @@
 <div align="right" size="1px">
 <a href='https://github.com/vanskarner/CleanMovie/wiki/Rama:-package_by_component_Main'>Spanish</a>
 </div>
-<br>
 
 # Gradle Module Dependency
 
