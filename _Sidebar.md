@@ -33,6 +33,10 @@
   * [Testing](https://github.com/vanskarner/CleanMovie/wiki/Testing)
 ----------
 #### Project Summary
+* [Branch: package_by_component_Main](https://github.com/vanskarner/CleanMovie/wiki/Branch:-package_by_component_Main)
+* [Branch: package_by_component_Secondary](https://github.com/vanskarner/CleanMovie/wiki/Branch:-package_by_component_Secondary)
+* [Branch: package_by_feature](https://github.com/vanskarner/CleanMovie/wiki/Branch:-package_by_feature)
+* [Branch: package_by_layer](https://github.com/vanskarner/CleanMovie/wiki/Branch:-package_by_layer)
 ----------
 #### [Features of The Updated Clean Architecture](https://github.com/vanskarner/CleanMovie/wiki/Features-of-The-Updated-Clean-Architecture)
 ----------
