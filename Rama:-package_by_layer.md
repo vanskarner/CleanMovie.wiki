@@ -1,3 +1,7 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Branch:-package_by_layer'>English</a>
+</div>
+
 # Dependencia de Módulos Gradle
 
 <p align="center">
