@@ -49,7 +49,7 @@ Estos son los artefactos de software que son visibles para el cliente o consumid
 Mediante este diagrama se muestra la dependencia que existe del componente Movie hacia el componente Core:
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/eda3967d-e31d-467e-945b-6cb0ca1ec32a" alt="Movie Component Dependency" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/a37b8465-6aba-4218-9f66-1c17f78e9673" alt="Movie Component Dependency" style="display: block; margin: auto;">
 </p>
 
 ### Pruebas
