@@ -124,7 +124,7 @@ Todos los módulos gradle se ubican en este gráfico.
 
 ### App
 
-A pesar de que el módulo gradle "app" se sitúa fuera de la franja verde, es importante tener en cuenta que un módulo gradle no siempre representa a un componente en la arquitectura de un sistema. De hecho, el módulo gradle "app" alberga tanto el componente Main como los componentes de la UI, tales como: upcoming, upcomingDetail y favorites. 
+A pesar de que el módulo gradle "app" se sitúa fuera de la franja verde, es importante tener en cuenta que un módulo gradle no siempre representa necesariamente un solo componente. De hecho, el módulo gradle "app" alberga tanto el componente Main como los componentes de la UI, tales como: upcoming, upcomingDetail y favorites. 
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3183fc57-a548-4538-9438-1bd1655d8e6f" alt="App Instability/Abstraction Graph" style="display: block; margin: auto;">
