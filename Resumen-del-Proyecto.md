@@ -47,6 +47,8 @@ Si bien la arquitectura debe ser independiente del detalle, el componente llamad
 
 ## Paquete por Capa
 
+Puedes ver los diagramas, pruebas y métricas de esta rama [aquí](https://github.com/vanskarner/CleanMovie/wiki/Rama:-package_by_layer).
+
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/dccae6ad-a11e-42b6-bc27-2dcebe618cf7" alt="Package per Layer" style="display: block; margin: auto;">
 </p>
