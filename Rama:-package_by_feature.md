@@ -51,13 +51,13 @@ Mediante este diagrama se muestra la dependencia que existe del componente Movie
 #### Locales
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/94e097df-b34e-4541-ae07-5108c757163e" alt="Tests in 'com.vanskarner movie'" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/94e097df-b34e-4541-ae07-5108c757163e" alt="Local Tests in com.vanskarner movie" style="display: block; margin: auto;">
 </p>
 
 #### Instrumentadas
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/1e851426-6d1c-432a-81da-417aa21a40e4" alt="Tests in 'com.vanskarner.movie.persistence.local'" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/1e851426-6d1c-432a-81da-417aa21a40e4" alt="Instrumented Tests in com.vanskarner.movie.persistence.local" style="display: block; margin: auto;">
 </p>
 
 ## Componente AndroidView
@@ -80,13 +80,13 @@ Mediante este diagrama se muestra la dependencia que existe del componente Andro
 #### Locales
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/0a30be61-b9fa-4ab6-8a88-6814bb6fd5fa" alt="Tests in 'com.vanskarner.cleanmovie.ui.movie'" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/0a30be61-b9fa-4ab6-8a88-6814bb6fd5fa" alt="Local Tests in 'com.vanskarner.cleanmovie.ui.movie'" style="display: block; margin: auto;">
 </p>
 
 #### Instrumentadas
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/ffb2df7d-efd9-4bcb-8b4c-0e407e8d8354" alt="Tests in 'com.vanskarner.cleanmovie.ui.movie'" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/ffb2df7d-efd9-4bcb-8b4c-0e407e8d8354" alt="Instrumented Tests in 'com.vanskarner.cleanmovie.ui.movie'" style="display: block; margin: auto;">
 </p>
 
 # Métricas
