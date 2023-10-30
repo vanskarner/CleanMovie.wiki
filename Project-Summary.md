@@ -139,3 +139,7 @@ JArchitect measures this debt by specifying the following:
 </blockquote>
 
 The formula in charge of the technical debt is specific to the tool, this tool classifies which types of failures are considered as Technical Debt based on its rules to calculate its estimation. Additionally, the configuration of this debt can be adjusted from JArchitect > Project Properties > Issues and Debt.
+
+# Variations
+
+They are not limited to follow the solutions proposed in all the branches available in the project, as there are multiple valid ways to implement the code. For example, they are free to change the error handling or propagation, the use of the Value Objects pattern, the use of a single repository (whose implementation uses the existing ones) or even vary the layout of the configuration elements of the Main component. The essential thing is that any modification or variation they make must remain aligned with the main concepts of the clean architecture.
