@@ -38,7 +38,7 @@ Estos son los artefactos de software que son visibles para el cliente o consumid
 
 ![Service Exposure](https://github.com/vanskarner/CleanMovie/assets/39975255/6429a86b-c85b-4740-8db3-10f09b64c1b5)
 
-### Dependencias con el Componente Core
+### Dependencias de Movie
 
 Mediante este diagrama se muestra la dependencia que existe del componente Movie hacia el componente Core:
 
@@ -68,7 +68,7 @@ Este componente contiene el detalle de la vista en Android. Es un componente má
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/eee7b3d2-333d-4ee9-8319-3810cc6b8d61" alt="Android View Component Class Diagram" style="display: block; margin: auto;">
 </p>
 
-### Dependencias con el Componente Movie
+### Dependencias de AndroidView
 Mediante este diagrama se muestra la dependencia que existe del componente AndroidView hacia el componente Movie:
 
 <p align="center">
@@ -127,6 +127,6 @@ Es importante tener en cuenta que un módulo gradle no siempre representa necesa
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/75d0a229-3481-4872-802c-06ba41f4b75c" alt="App Instability/Abstraction Graph" style="display: block; margin: auto;">
 </p>
 
-Aunque no sea tan relevante, estas son las métricas de los paquetes upcoming, upcomingDetail y favorites:
+Tal vez no sea necesario mostrar aquí las métricas de las dependencias de los paquetes upcoming, upcomingDetail y favorites, pero las muestro solo con fines ilustrativos:
 
-!["Metrics for the packages of the AndroidView component](https://github.com/vanskarner/CleanMovie/assets/39975255/7f701134-a8f2-4e15-ad8a-8d1bec1719f4)
+![Metrics for the packages of the AndroidView component](https://github.com/vanskarner/CleanMovie/assets/39975255/7f701134-a8f2-4e15-ad8a-8d1bec1719f4)
