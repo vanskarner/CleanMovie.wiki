@@ -69,7 +69,7 @@ Mediante este diagrama se muestra la dependencia que existe del componente Movie
 Este componente contiene el detalle de la vista en Android. Es un componente máximamente concreto (A = 0) y es el que consume los servicios de presentación del componente Movie. Sin embargo, desde una perspectiva arquitectónica, no representa a la vista, ya que la vista es en realidad la abstracción implementada por los fragments.
 
 <p align="center">
-  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/eee7b3d2-333d-4ee9-8319-3810cc6b8d61" alt="Android View Component Class Diagram" style="display: block; margin: auto;">
+  <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/e584b4b2-20eb-46f6-a277-182028a05a1a" alt="Android View Component Class Diagram" style="display: block; margin: auto;">
 </p>
 
 ### Dependencias de AndroidView
