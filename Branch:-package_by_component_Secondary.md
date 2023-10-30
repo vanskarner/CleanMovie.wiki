@@ -18,7 +18,7 @@ In all component diagrams, the rectangle labeled 'UI/Presentation' is used simpl
 
 | Showing Main Component |
 |:---:|
-| !Component Diagram with Main](https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b) |
+| ![Component Diagram with Main](https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b) |
 
 ## Main Component
 
@@ -107,7 +107,7 @@ Summary of application metrics.
 
 ## Instability/Abstraction Graph
 
-Todos los módulos gradle se ubican en este gráfico.
+All gradle modules are located in this graph.
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/8bdeeea4-93c7-403f-9f23-8dbdb3ee457e" alt="Instability/Abstraction Graph" style="display: block; margin: auto;">
