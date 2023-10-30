@@ -40,7 +40,7 @@ Estos son los artefactos de software que son visibles para el cliente o consumid
 
 ![Services exhibition](https://github.com/vanskarner/CleanMovie/assets/39975255/f8f9e820-a8fb-4ba5-ac91-00b6f0dfc2c0)
 
-### Dependencias con el Componente Core
+### Dependencias de Movie
 
 Mediante este diagrama se muestra la dependencia que existe del componente Movie hacia el componente Core:
 
@@ -70,7 +70,7 @@ Los componentes UpcomingUI, UpcomingDetailUI y FavoritesUI estan representados p
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/3cc2f7a6-72a8-4e1a-a90d-61e14ce8276e" alt="UI class diagram" style="display: block; margin: auto;">
 </p>
 
-### Dependencias con el Componente Movie
+### Dependencias de UI
 Mediante este diagrama se muestra la dependencia que existe de los componentes UI hacia el componente Movie:
 
 <p align="center">
@@ -123,7 +123,7 @@ Todos los módulos gradle se ubican en este gráfico.
 
 ### App
 
-A pesar de que el módulo gradle "app" se sitúa fuera de la franja verde, es importante tener en cuenta que un módulo gradle no siempre representa a un componente en la arquitectura de un sistema. De hecho, el módulo gradle "app" alberga tanto el componente Main como los componentes de la UI, tales como: upcoming, upcomingDetail y favorites. 
+A pesar de que el módulo gradle "app" se sitúa fuera de la franja verde, es importante tener en cuenta que un módulo gradle no siempre representa necesariamente un solo componente. De hecho, el módulo gradle "app" alberga tanto el componente Main como los componentes de la UI, tales como: upcoming, upcomingDetail y favorites. 
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/c53d4f4c-85e6-4815-bab2-6f9c3b0b30bc" alt="App Instability/Abstraction Graph" style="display: block; margin: auto;">
