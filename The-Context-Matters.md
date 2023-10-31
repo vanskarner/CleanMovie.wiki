@@ -45,6 +45,10 @@ If, in spite of knowing the context, one would like to continue with the current
 
 * Use of static analysis tools: Under these conditions, the use of these tools would be justified.
 * Putting all the code in one place: If we put all the code of the movie package together, we could only show what is necessary. However, there would be no separation of concerns as established by the _Package by Component_ approach.
-* Further modularization: At this level, it is an impractical option.
+* Further modularization:  At this level, it is an impractical option and would no longer be the desired approach. 
 
 Although all these alternatives address the problem, they do not solve the underlying problem.
+
+## Reflexión
+
+With this section, I do not mean to say that context is everything, but rather that in some situations we must carefully consider the options available when faced with a scenario that requires us to anticipate its possible implications for the project.
