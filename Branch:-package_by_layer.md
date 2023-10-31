@@ -176,6 +176,8 @@ All gradle modules are located in this graph.
 
 ### LocalData
 
+While this component is placed outside the green band, this is expected due to the way this type of approach is decoupled. In fact, the more features that are added, it will be normal to see it within this band; however, it may be undesirable for analysis. Therefore, the best way to analyze it might be separately for each package representing each added feature.
+
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/c5e63ed6-0e2f-4aef-a9e3-da5309364330" alt="LocaData Instability/Abstraction Graph" style="display: block; margin: auto;">
 </p>
