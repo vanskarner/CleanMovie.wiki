@@ -45,6 +45,10 @@ Si, a pesar de conocer el contexto, se quisiera continuar con el desarrollo actu
 
 * Uso de herramientas de análisis estático: En estas condiciones, el uso de estas herramientas estaría justificado.
 * Poner todo el código en un solo lugar: Si pusiéramos todo el código del paquete movie junto, podríamos mostrar solo lo necesario. Sin embargo, no habría la separación de preocupaciones que establece el enfoque _Paquete por Componente_.
-* Mayor modularización: A este nivel, es una opción poco práctica.
+* Mayor modularización: A este nivel, es una opción poco práctica, además de que dejaría de ser el enfoque que se quiere cumplir.
 
 Aunque todas estas alternativas abordan el problema, no resuelven el problema de fondo.
+
+## Reflexión
+
+Con esta sección, no pretendo decir que el contexto lo sea todo, sino más bien que en algunas situaciones debemos considerar detenidamente las opciones disponibles frente a un escenario que requiere anticipar sus posibles implicaciones en el proyecto.
