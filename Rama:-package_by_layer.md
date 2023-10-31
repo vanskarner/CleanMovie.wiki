@@ -176,6 +176,8 @@ Todos los módulos gradle se ubican en este gráfico.
 
 ### LocalData
 
+Si bien este componente se sitúa fuera de la franja verde, esto es algo esperado debido a la forma en que se desacopla este tipo de enfoque. De hecho, cuanto más características sean añadidas, será normal verlo dentro de esta franja; sin embargo, puede resultar no deseable para el análisis. Por lo tanto, la mejor forma de analizarlo podría ser por separado para cada paquete que represente cada característica añadida
+
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/c5e63ed6-0e2f-4aef-a9e3-da5309364330" alt="LocaData Instability/Abstraction Graph" style="display: block; margin: auto;">
 </p>
