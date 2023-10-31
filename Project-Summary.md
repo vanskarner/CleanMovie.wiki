@@ -17,7 +17,7 @@ _Clarification: The relevance of this wiki and the project is not about what thi
 This project has 4 branches and represents the way the code has been decoupled, but all the branches do the same thing only with some small differences:
 
 ## Package by Component - Main
-You can see the diagrams, tests and metrics of this branch [here](https://github.com/vanskarner/CleanMovie/wiki/Rama:-package_by_component_Main).
+You can see the diagrams, tests and metrics of this branch [here](https://github.com/vanskarner/CleanMovie/wiki/Branch:-package_by_component_Main).
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b" alt="Package By Component - Main" style="display: block; margin: auto;">
@@ -29,7 +29,7 @@ I believe that this branch stands out from the rest of the others and is best su
 
 ## Package by Component - Secondary
 
-You can see the diagrams, tests and metrics of this branch [here](https://github.com/vanskarner/CleanMovie/wiki/Rama:-package_by_component_Secondary).
+You can see the diagrams, tests and metrics of this branch [here](https://github.com/vanskarner/CleanMovie/wiki/Branch:-package_by_component_Secondary).
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b" alt="Package By Component - Secondary" style="display: block; margin: auto;">
@@ -39,7 +39,7 @@ This branch follows the architectural approach: "Package by Component". Here the
 
 ## Package by Feature
 
-You can see the diagrams, tests and metrics of this branch [here](https://github.com/vanskarner/CleanMovie/wiki/Rama:-package_by_feature).
+You can see the diagrams, tests and metrics of this branch [here](https://github.com/vanskarner/CleanMovie/wiki/Branch:-package_by_feature).
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/2558784a-876b-4834-9079-35e2f02a75b6" alt="Package By Feature" style="display: block; margin: auto;">
@@ -51,7 +51,7 @@ The AndroidView component is a specific component that consumes the services of 
 
 ## Package by Layer
 
-You can see the diagrams, tests and metrics of this branch [here](https://github.com/vanskarner/CleanMovie/wiki/Rama:-package_by_layer).
+You can see the diagrams, tests and metrics of this branch [here](https://github.com/vanskarner/CleanMovie/wiki/Branch:-package_by_layer).
 
 <p align="center">
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/2f2d9001-032b-49a2-bbe2-09b05072be92" alt="Package By Layer" style="display: block; margin: auto;">
