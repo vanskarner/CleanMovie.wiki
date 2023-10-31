@@ -7,17 +7,17 @@ The fact that the project is developed in JAVA allows us to explain this relevan
 
 When referring to context, I'm not talking about the Android framework's Context class 😁, but rather understanding the project's environment to make the most appropriate implementation decisions. For this purpose, we will focus on the [_Package by Component_](https://github.com/vanskarner/CleanMovie/wiki/The-Code-Decoupling#package-by-component) approach, where it is mentioned:
 
-> The project tries this approach in its branches: package_by_component_Main and package_by_component_Secondary
+> The project has an attempt at this approach in its branches: package_by_component_Main and package_by_component_Secondary
 
-The word _**attempt**_ is not there by chance, but rather to indicate that it is not possible to achieve the _Package by Component_ goal. Let's analyze the following points:
+The word _**attempt**_ is not there by chance, but rather to indicate that it is not possible to achieve the _Package by Component_ goal. For this, the package_by_component_Main branch will be analyzed:
 
 ## Expectation
 
-The goal of the package-by-component approach is ideally to deliver only the component's services through a nice clean interface, hiding the unnecessary implementation details behind the services.
+The goal of the package by component approach is ideally to deliver only the component's services through a nice clean interface, hiding the unnecessary implementation details behind the services.
 
 | Service as an entry point | Visible to the consumer |
 |--|--|
-|![PackagePerComponent-Expectation-EXPECTATION](https://github.com/vanskarner/CleanMovie/assets/39975255/8c1808c1-9003-48aa-8877-5d61698119a8)|![ServiceExposure](https://github.com/vanskarner/CleanMovie/assets/39975255/f8f9e820-a8fb-4ba5-ac91-00b6f0dfc2c0)|
+|![Package By Component- Expectation](https://github.com/vanskarner/CleanMovie/assets/39975255/8c1808c1-9003-48aa-8877-5d61698119a8)|![Service Exposure](https://github.com/vanskarner/CleanMovie/assets/39975255/f8f9e820-a8fb-4ba5-ac91-00b6f0dfc2c0)|
 
 In the package diagram, we observe a part of the project where MovieServices is the entry point to access the movie package services, which must be visible to the consumer as shown in the service exposure image. In the project, the service errors are adapted for use in the app module, as seen [here](https://github.com/vanskarner/CleanMovie/blob/package_by_component_Main/app/src/main/java/com/vanskarner/cleanmovie/ui/errors/ViewErrorTypesModule.java).
 
@@ -28,7 +28,8 @@ However, reality shows that other elements, apart from service, are visible when
 |-|-|
 |![Package By Component - Reality](https://github.com/vanskarner/CleanMovie/assets/39975255/54a6ae9e-bab9-4294-a3a7-78da31ecd340)|![Artifacts that should be hidden](https://github.com/vanskarner/CleanMovie/assets/39975255/1e867171-01e8-4f0b-918d-f5fbb98c4698)|
 
-In the package diagram, we can see that the MovieLocalRepository interface is visible when in fact it should not be, as well as the MovieRemoteRepository interface. You can see the elements that should not be visible in the image marked with a red rectangle.
+In the package diagram, we can see that the MovieLocalRepository interface is visible when in fact it should not be, as well as the MovieRemoteRepository interface. The elements that should not be visible, but because of the context, cannot be hidden, are those in the image marked with a red rectangle.
+
 
 Dagger modules, scopes, qualifiers and other configuration items are exceptions because they relate to the [Main Component](https://github.com/vanskarner/CleanMovie/wiki/Main-Component).
 
