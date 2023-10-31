@@ -44,5 +44,3 @@
 ----------
 #### [The Context Matters](https://github.com/vanskarner/CleanMovie/wiki/The-Context-Matters)
 ----------
-#### [FAQ](https://github.com/vanskarner/CleanMovie/wiki/Frequently-Asked-Questions-(FAQ))
-----------
