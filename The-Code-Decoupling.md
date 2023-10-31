@@ -41,7 +41,7 @@ Grouping of all responsibilities related to a component into a single package, w
 |![ByComponent](https://github.com/vanskarner/CleanMovie/assets/39975255/cb104bb7-1f47-4234-a9b7-0b7c9673c3dd)|
 | In this example, both the business logic and the persistence code reside in a single package, with the purpose of offering services exclusively through an abstraction (interface). This interface can be called **component**, but I also consider it valid to call it **service**, because that is exactly what a component offers. |
 
-The project tries this approach in its branches: [package_by_component_Main](https://github.com/vanskarner/CleanMovie/tree/package_by_component_Main) and [package_by_component_Secondary](https://github.com/vanskarner/CleanMovie/tree/package_by_component_Secondary)
+The project has an attempt at this approach in its branches: [package_by_component_Main](https://github.com/vanskarner/CleanMovie/tree/package_by_component_Main) and [package_by_component_Secondary](https://github.com/vanskarner/CleanMovie/tree/package_by_component_Secondary)
 
 ### Observation
 Although the essence of this approach is to **"Bundle business logic and persistence code into a single component "**, I personally find it more appropriate to say **"Bundle all related responsibilities into a single component, excluding everything related to the user interface and delivery mechanisms "**. I mention this because there could be other concepts besides persistence code that could be contained in that coarse-grained component.
