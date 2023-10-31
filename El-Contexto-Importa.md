@@ -9,7 +9,7 @@ Al referirme al contexto, no estoy hablando de la clase Context del framework de
 
 > El proyecto tiene un intento de este enfoque en su ramas : package_by_component_Main y package_by_component_Secondary
 
-La palabra _**intento**_ no está ahí por casualidad, sino para indicar que no es posible alcanzar el objetivo de _Paquete por Componente_. Analicemos los siguientes puntos:
+La palabra _**intento**_ no está ahí por casualidad, sino para indicar que no es posible alcanzar el objetivo de _Paquete por Componente_. Para abordar este tema, analizaremos la rama package_by_component_Main:
 
 ## Expectativa
 
@@ -28,7 +28,7 @@ Sin embargo, la realidad muestra que otros elementos, aparte del servicio, son v
 |-|-|
 |![PackagePerComponent-Reality](https://github.com/vanskarner/CleanMovie/assets/39975255/267f4b76-e993-4cf5-9a3b-858669c4a4f4)|![Artifacts that should be hidden](https://github.com/vanskarner/CleanMovie/assets/39975255/1e867171-01e8-4f0b-918d-f5fbb98c4698)|
 
-En el diagrama de paquete, podemos ver que la interfaz MovieLocalRepository es visible cuando en realidad no debería serlo, como también sucede con la interfaz MovieRemoteRepository. Se puede ver los elementos que no deberian ser visibles en la imagen marcado con un rectángulo rojo.
+En el diagrama de paquete, podemos ver que la interfaz MovieLocalRepository es visible cuando en realidad no debería serlo, como también sucede con la interfaz MovieRemoteRepository. Estos elementos debido al contexto no se pueden ocultar y están marcados en la imagen con un rectángulo rojo.
 
 Los módulos de dagger, los ámbitos, los calificadores y otros elementos de configuración son excepciones porque se relacionan con el [Componente Main](https://github.com/vanskarner/CleanMovie/wiki/Componente-Main).
 
