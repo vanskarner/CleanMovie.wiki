@@ -90,7 +90,7 @@ Any project has a Main component, which is in charge of establishing the conditi
 
 In this project, the Main component in all the branches is represented by the main package located inside the gradle module "app" and the dependency relationships are represented by the dependency that this package has with the other main packages and dagger modules located in the other components. While the difference of the component in the different branches lies in how this configuration has been arranged. 
 
-This component is also composed of all factories, strategies, global facilities and dependency injection frameworks. Review the [Main Component](https://github.com/vanskarner/CleanMovie/wiki/Componente-Main) section.
+This component is also composed of all factories, strategies, global facilities and dependency injection frameworks. Review the [Main Component](https://github.com/vanskarner/CleanMovie/wiki/Main-Component) section.
 
 # Analysis
 The static analysis tool for Java code called [**JArchitect**](https://www.jarchitect.com/) in its version _2023.1.0_ has been used. This tool offers a set of predefined rules, metrics and graphs useful for analysis, providing a comprehensive view of the state of a project.
