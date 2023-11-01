@@ -1,6 +1,7 @@
 <div align="right" size="1px">
 <a href='https://github.com/vanskarner/CleanMovie/wiki/Home'>English</a>
 </div>
+<br>
 
 ![BannerWiki](https://github.com/vanskarner/CleanMovie/assets/39975255/df9633d2-e3d1-4a80-be0c-01fdcc738f5b)
 
