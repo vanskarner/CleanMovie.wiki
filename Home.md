@@ -1,16 +1,21 @@
+<div align="right" size="1px">
+<a href='https://github.com/vanskarner/CleanMovie/wiki/Inicio'>Spanish</a>
+</div>
+<br>
+
 ![BannerWiki](https://github.com/vanskarner/CleanMovie/assets/39975255/df9633d2-e3d1-4a80-be0c-01fdcc738f5b)
 
-Saludos, soy Luis H. Olazo, autor de este repositorio y responsable de la redacción de cada uno de los temas presentados. Me he basado en el libro del ingeniero Robert C. Martin (Uncle Bob) titulado "Clean Architecture: A Craftsman's Guide to Software Structure and Design" (2017), así como en otras fuentes y mi propia experiencia para este trabajo.
+Greetings, I am Luis H. Olazo, author of this repository and responsible for the writing of each of the topics presented. I have relied on the book by engineer **Robert C. Martin** (Uncle Bob) entitled **"Clean Architecture: A Craftsman's Guide to Software Structure and Design"** (2017), as well as other sources and my own experience for this work.
 
-Aquí te presento un resumen de cada apartado:
+Here is a summary of each section:
 
-- Previous Considerations : Se detalla la herramienta que usamos para visualizar los diagramas UML del proyecto, así como ciertas opciones necesarias a realizar y un breve repaso básico sobre UML necesario para entender los temas posteriores.
-- Architecture Related Resources: Se presentan varios recursos, como libros y artículos a lo largo del tiempo, que ofrecen una perspectiva más amplia sobre el tema. Estos recursos también han servido para el desarrollo del contenido de las otras secciones.
-- Route To Architecture: Aquí se proporciona una explicación detallada de cada gráfico de la portada y se exploran en profundidad los conceptos clave relacionados con la arquitectura limpia, e incluye varios ejemplos.
-- Project Summary: Demostración resumida de los conceptos clave de la arquitectura limpia en un sistema funcional. Se organizan en cuatro ramas que reflejan cómo se ha desacoplado el código e incluye diagramas, pruebas y métricas resultantes del análisis de cada rama.
-- Features of a Clean Modern Architecture: Un pequeño apartado donde humildemente infiero más características necesarias que apunta a una arquitectura limpia moderna.
-- MVC, MVP and MVVM are NOT Architectures: Se argumenta porque no se deberían considerar arquitecturas completas a MVC, MVP y MVVM.
-- The Context Matters: Se expone la importancia de conocer el entorno sobre el cual se desarrollara el proyecto para así escoger las mejores opciones.
-- Conclusiones: Notas y reflexiones finales.
+- Previous Considerations : The tool used to visualize the UML diagrams of the project is detailed, as well as some necessary choices to be made and a brief basic review of UML necessary to understand the following topics.
+- Architecture Related Resources: Several resources are presented, such as books and articles over time, which provide a broader perspective on the topic. These resources have also been used to develop the content of the other sections.
+- Route To Architecture: It provides a detailed explanation of each cover graphic and explores in depth the key concepts related to clean architecture, and includes several examples.
+- Project Summary: Summary demonstration of the key concepts of clean architecture in a functional system. They are organized into four branches reflecting how the code has been decoupled and includes diagrams, tests and metrics resulting from the analysis of each branch.
+- Features of a Clean Modern Architecture: A small section where I humbly infer more necessary features that point to a modern clean architecture.
+- MVC, MVP and MVVM are NOT Architectures: It is argued that MVC, MVP and MVVM should not be considered complete architectures.
+- The Context Matters: The importance of knowing the environment in which the project will be developed in order to choose the best options is explained.
+- Conclusiones: Final notes and reflections.
 
-Si te ha gustado mi enfoque en el desarrollo y comprensión de los principales conceptos de Arquitectura Limpia que he demostrado en este repositorio, te invito a [contactarnos](https://vanskarner.com/) para desarrollar tu próximo proyecto :grin:.
+If you liked my approach in developing and understanding the main concepts about Clean Architecture that I have demonstrated in this repository, I invite you to [contact us](https://vanskarner.com/) to develop your next project 😁.
