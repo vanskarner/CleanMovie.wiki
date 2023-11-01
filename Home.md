@@ -5,14 +5,12 @@ Saludos, soy Luis H. Olazo, autor de este repositorio y responsable de la redacc
 
 Aquí te presento un resumen de cada apartado:
 
-- Previous Considerations : Se detalla la herramienta que usamos para visualizar los diagramas UML del proyecto, ciertas opciones necesarias y una breve repaso básico sobre UML necesario para entender los temas posteriores.
-- Explanation of the Cover Diagram: Se explica cada gráfico de la imagen "Clean Architecture" mostrado en el archivo README.md de la rama principal.
-- Breakdown of the Clean Architecture: Se abordan los principales conceptos de la arquitectura limpia tanto a nivel de diseño como de desarrollo, incluye varios ejemplos.
-- Project Summary: Se presenta la identificación de los conceptos tratados en el apartado Breakdown of the Clean Architecture con respecto al código del proyecto de este repositorio.
-- Features of a Clean Modern Architecture: Un pequeño apartado donde humildemente infiero más características necesarias que apunta a una arquitectura limpia moderna
-- MVC, MVP and MVVM are NOT Architectures: Se argumenta porque no se deberían considerar arquitecturas completas a MVC, MVP y MVVM, asi como tambien datos interesantes.
+- Previous Considerations : Se detalla la herramienta que usamos para visualizar los diagramas UML del proyecto, así como ciertas opciones necesarias a realizar y un breve repaso básico sobre UML necesario para entender los temas posteriores.
+- Architecture Related Resources: Se presentan varios recursos, como libros y artículos a lo largo del tiempo, que ofrecen una perspectiva más amplia sobre el tema. Estos recursos también han servido para el desarrollo del contenido de las otras secciones.
+- Route To Architecture: Aquí se proporciona una explicación detallada de cada gráfico de la portada y se exploran en profundidad los conceptos clave relacionados con la arquitectura limpia, e incluye varios ejemplos.
+- Project Summary: Demostración resumida de los conceptos clave de la arquitectura limpia en un sistema funcional. Se organizan en cuatro ramas que reflejan cómo se ha desacoplado el código e incluye diagramas, pruebas y métricas resultantes del análisis de cada rama.
+- Features of a Clean Modern Architecture: Un pequeño apartado donde humildemente infiero más características necesarias que apunta a una arquitectura limpia moderna.
+- MVC, MVP and MVVM are NOT Architectures: Se argumenta porque no se deberían considerar arquitecturas completas a MVC, MVP y MVVM.
 - The Context Matters: Se expone la importancia de conocer el entorno sobre el cual se desarrollara el proyecto para así escoger las mejores opciones.
-- Improvement NOT Perfection: Se hace énfasis en que puede haber varias soluciones para un mismo problema.
-- FAQ: Respuestas a preguntas frecuentes que probablemente se han planteado en relación al desarrollo, código y algunos conceptos inconclusos.
 
 Si te ha gustado mi enfoque en el desarrollo y comprensión de los principales conceptos de Arquitectura Limpia que he demostrado en este repositorio, te invito a contactar a nuestro experimentado equipo a través de nuestro [sitio web](https://vanskarner.com/). Estaremos encantados de colaborar contigo en tu próximo proyecto.
