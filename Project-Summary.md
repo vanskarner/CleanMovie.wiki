@@ -23,7 +23,7 @@ You can see the diagrams, tests and metrics of this branch [here](https://github
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b" alt="Package By Component - Main" style="display: block; margin: auto;">
 </p>
 
-This branch follows the architectural approach: "Package by Component", and differs from the other branches in the sense that the repositories do not have dependencies to business objects, but instead use simple data structures. This feature eliminates the need for mappings in the Movie component.
+This branch follows the architectural approach: "Package by Component", and differs from the other branches in the sense that the repository changes from being a collection of business objects to a collection of business critical data, where the repository no longer has dependencies to business objects, but instead, to simple data structures. This feature eliminates the need for mappings in the Movie component.
 
 I believe that this branch stands out from the rest of the others and is best suited to the concept of the company's business rules as a small encapsulated set of business rules.
 
