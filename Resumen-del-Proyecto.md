@@ -24,7 +24,7 @@ Puedes ver los diagramas, pruebas y métricas de esta rama [aquí](https://githu
   <img src="https://github.com/vanskarner/CleanMovie/assets/39975255/6d542b6d-1042-4447-be61-e38b3778539b" alt="Package By Component - Main" style="display: block; margin: auto;">
 </p>
 
-Esta rama sigue el enfoque arquitectónico: "Paquete por Componente”, y se distingue de las demás ramas en el sentido de que los repositorios no tienen dependencias hacia los objetos o entidades de negocio, limitándose en su lugar a emplear estructuras de datos simples. Esta particularidad elimina la necesidad de efectuar mapeos en el componente Movie. 
+Esta rama sigue el enfoque arquitectónico: "Paquete por Componente”, y se distingue de las demás ramas en el sentido de que el repositorio pasa de ser una colección de objetos de negocio a ser una colección de datos críticos del negocio, donde ya no tiene dependencias hacia los objetos de negocio, sino en cambio, hacia simples estructuras de datos. Esta particularidad elimina la necesidad de efectuar mapeos en el componente Movie.
 
 Considero que esta rama sobresale ante el resto de las otras y se adapta mejor al concepto de las reglas de negocio de la empresa como un conjunto pequeño encapsulado de reglas comerciales.
 
