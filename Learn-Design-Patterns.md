@@ -9,37 +9,14 @@ It could be considered that the initial resource related to design patterns is t
 
 ```mermaid
 graph TD;
-    CreationalItems["- Abstract Factory
-    - Builder
-    - Factory Method
-    - Prototype
-    - Singleton"]
-    StructuralItems["- Adapter
-    - Bridge
-    - Composite
-    - Decorator
-    - Facade
-    - Flyweight
-    - Proxy"]
-    BehavioralItems["- Chain of Responsibility
-    - Command
-    - Interpreter
-    - Iterator
-    - Mediator
-    - Memento
-    - Observer
-    - State
-    - Strategy
-    - Template Method
-    - Visitor"]
-
     A[Design Patterns] --> B[Creational];
     A --> C[Structural];
     A --> D[Behavioral];
 
-    B --> CreationalItems;
-    C--> StructuralItems;
-    D--> BehavioralItems;
+    B --> CreationalItems["• Abstract Factory<br>• Builder<br>• Factory Method<br>• Prototype<br>• Singleton"];
+    C --> StructuralItems["• Adapter<br>• Bridge<br>• Composite<br>• Decorator<br>• Facade<br>• Flyweight<br>• Proxy"];
+    D --> BehavioralItems["• Chain of Responsibility<br>• Command<br>• Interpreter<br>• Iterator<br>• Mediator<br>• Memento<br>• Observer<br>• State<br>• Strategy<br>• Template Method<br>• Visitor"];
+
 ```
 
 # Other Patterns
